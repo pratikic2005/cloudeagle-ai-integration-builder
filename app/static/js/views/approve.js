@@ -39,7 +39,7 @@ export function approveView(S) {
       </section>
       <section class="block">
         <div class="block-title"><h2>Path to production</h2></div>
-        <p class="block-sub">Customers are asked to act as developers, so each stage adds evidence before the connector touches more real data.</p>
+        <p class="block-sub">Customers aren't asked to act as developers, so each stage adds evidence before the connector touches more real data.</p>
         ${ladder(S)}
       </section>
     </div>
