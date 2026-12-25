@@ -1,0 +1,18 @@
+# Render blueprint: New > Blueprint > pick this repository. Fill in the key values in the dashboard (Gemini, OpenRouter, or both).
+services:
+  - type: web
+    name: integration-builder
+    runtime: docker
+    plan: free
+    healthCheckPath: /healthz
+    envVars:
+      - key: GEMINI_API_KEY
+        sync: false            # you enter it in the dashboard; it is never stored in this repository
+      - key: GEMINI_FREE_TIER_CONFIRMED
+        sync: false            # last 4 characters of the key, after checking the project is on the Free Tier
+      - key: OPENROUTER_API_KEY
+        sync: false            # Nemotron on OpenRouter; only free models are used. Leave empty to use Gemini only
+      - key: APP_PASSWORD
+        generateValue: true    # Render creates a random password; read it in the dashboard and share it with reviewers
+      - key: LIVE_GENERATIONS_PER_HOUR
+        value: "10"

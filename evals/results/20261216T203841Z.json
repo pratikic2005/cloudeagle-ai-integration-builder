@@ -1,0 +1,477 @@
+{
+ "provider": "openrouter-chat-completions",
+ "model": "nvidia/nemotron-3.5-super-vl:free",
+ "run_at": "20261216T203841Z",
+ "results": [
+  {
+   "vendor": "calendly",
+   "case": "E1_both_datasets",
+   "datasets": [
+    "users",
+    "scheduled_events"
+   ],
+   "excluded_evidence": [],
+   "status": "graded_offline_from_saved_output",
+   "provenance": {
+    "attempt_id": "20261216T181030Z-2a9d3e9c",
+    "mode": "replay",
+    "kind": "generate",
+    "label": "Saved Nemotron replay",
+    "provider": "openrouter-chat-completions",
+    "provider_id": "openrouter",
+    "provider_label": "Nemotron",
+    "model_requested": "nvidia/nemotron-3.5-super-vl:free",
+    "model_returned": "nvidia/nemotron-3.5-super-vl:free",
+    "response_id": "gen-1797444630-1ftgNLvOJGN7oqz6s2eU",
+    "finish_reason": "stop",
+    "usage": {
+     "promptTokenCount": 19026,
+     "candidatesTokenCount": 1309,
+     "thoughtsTokenCount": 11921,
+     "totalTokenCount": 32256,
+     "cost": 0
+    },
+    "created_at": "2026-12-16T18:10:30+00:00",
+    "elapsed_s": 155.02,
+    "vendor": "calendly",
+    "datasets": [
+     "users",
+     "scheduled_events"
+    ],
+    "prompt_version": "p4",
+    "evidence_chunks": 123,
+    "pack_hash": "40643d9a480295f8e4bda08f337ce2c1734aecc1eb118667275915dc14f3b05f",
+    "input_fingerprint": "72b1aa90d84d0c5843e8f27c1881affdd48826b4801f9798950880c97920e82b",
+    "artifact": "generations/20261216T181030Z-2a9d3e9c",
+    "tier": "Free model on OpenRouter (id ends in :free); the app refuses non-free models unless explicitly allowed",
+    "output_sha256": "eef0554e393f290ceb7489e8fc34c738e27c07391d349e17b6d923bd77fa46d1",
+    "raw_response_sha256": "9a8ddae7e6af8aadecc296a2c12c812ce26a8ada3e17be1802bd2f8d18acb91f",
+    "replayed_at": "2026-12-16T20:38:40+00:00"
+   },
+   "validation": {
+    "status": "blocked",
+    "error_count": 1,
+    "warning_count": 0,
+    "findings": [
+     {
+      "severity": "error",
+      "code": "PAGINATION_MISMATCH",
+      "where": "pagination.next_token_field",
+      "message": "The specification says next_token_field is 'next_page_token', but the reviewed Calendly paging contract is 'pagination.next_page_token'. A wrong path makes the connector stop after the first page.",
+      "fix": "Use the documented response path, including any parent object."
+     }
+    ]
+   },
+   "passed": false,
+   "grades": [
+    {
+     "criterion": "validation_status",
+     "passed": false,
+     "detail": "blocked (1 errors)"
+    },
+    {
+     "criterion": "endpoint:users",
+     "passed": true,
+     "detail": "got /organization_memberships"
+    },
+    {
+     "criterion": "endpoint:scheduled_events",
+     "passed": true,
+     "detail": "got /scheduled_events"
+    },
+    {
+     "criterion": "context_endpoint",
+     "passed": true,
+     "detail": ""
+    },
+    {
+     "criterion": "events_window_and_org",
+     "passed": true,
+     "detail": "query values ['{organization_uri}', '{window_start}', '{window_end}']"
+    },
+    {
+     "criterion": "required_outputs_mapped",
+     "passed": true,
+     "detail": ""
+    },
+    {
+     "criterion": "no_blocking_unresolved",
+     "passed": true,
+     "detail": ""
+    },
+    {
+     "criterion": "mock_success_run",
+     "passed": false,
+     "detail": "not run"
+    }
+   ],
+   "test": null
+  },
+  {
+   "vendor": "calendly",
+   "case": "E2_users_only",
+   "datasets": [
+    "users"
+   ],
+   "excluded_evidence": [],
+   "status": "graded_offline_from_saved_output",
+   "provenance": {
+    "attempt_id": "20261216T175144Z-193b6138",
+    "mode": "replay",
+    "kind": "generate",
+    "label": "Saved Nemotron replay",
+    "provider": "openrouter-chat-completions",
+    "provider_id": "openrouter",
+    "provider_label": "Nemotron",
+    "model_requested": "nvidia/nemotron-3.5-super-vl:free",
+    "model_returned": "nvidia/nemotron-3.5-super-vl:free",
+    "response_id": "gen-1797443504-Jhs7BUZA8WVEOhoB0Uyx",
+    "finish_reason": "stop",
+    "usage": {
+     "promptTokenCount": 18896,
+     "candidatesTokenCount": 888,
+     "thoughtsTokenCount": 8324,
+     "totalTokenCount": 28108,
+     "cost": 0
+    },
+    "created_at": "2026-12-16T17:51:44+00:00",
+    "elapsed_s": 112.77,
+    "vendor": "calendly",
+    "datasets": [
+     "users"
+    ],
+    "prompt_version": "p4",
+    "evidence_chunks": 123,
+    "pack_hash": "40643d9a480295f8e4bda08f337ce2c1734aecc1eb118667275915dc14f3b05f",
+    "input_fingerprint": "2158646ecd43b2b775bd2b98954314b19f1dbe17f17d4e9ed954f6c5fbf8de43",
+    "artifact": "generations/20261216T175144Z-193b6138",
+    "tier": "Free model on OpenRouter (id ends in :free); the app refuses non-free models unless explicitly allowed",
+    "output_sha256": "4470400fcec029348c7293f54f919bb500d18b1faf7eca6c172abc046860c7a9",
+    "raw_response_sha256": "e02586f0bd569e03f12b6193caa8add2dd66048227d19428d6444f09451cce40",
+    "replayed_at": "2026-12-16T20:38:40+00:00"
+   },
+   "validation": {
+    "status": "blocked",
+    "error_count": 1,
+    "warning_count": 0,
+    "findings": [
+     {
+      "severity": "error",
+      "code": "UNSUPPORTED_CLAIM",
+      "where": "pagination",
+      "message": "Pagination name 'page_token' is not in the cited evidence.",
+      "fix": "",
+      "needle": "`page_token`",
+      "needles": [
+       "`page_token`"
+      ],
+      "cited": [
+       "memberships#pagination"
+      ]
+     }
+    ]
+   },
+   "passed": false,
+   "grades": [
+    {
+     "criterion": "validation_status",
+     "passed": false,
+     "detail": "blocked (1 errors)"
+    },
+    {
+     "criterion": "endpoint:users",
+     "passed": true,
+     "detail": "got /organization_memberships"
+    },
+    {
+     "criterion": "absent:scheduled_events",
+     "passed": true,
+     "detail": ""
+    },
+    {
+     "criterion": "least_privilege:scheduled_events:read",
+     "passed": true,
+     "detail": "scopes ['users:read', 'organizations:read']"
+    },
+    {
+     "criterion": "mock_success_run",
+     "passed": false,
+     "detail": "not run"
+    }
+   ],
+   "test": null
+  },
+  {
+   "vendor": "calendly",
+   "case": "E3_missing_user_fields_evidence",
+   "datasets": [
+    "users",
+    "scheduled_events"
+   ],
+   "excluded_evidence": [
+    "memberships#organizationmembershipuser"
+   ],
+   "status": "pending",
+   "passed": null
+  },
+  {
+   "vendor": "slack",
+   "case": "S1_slack_both_datasets",
+   "datasets": [
+    "users",
+    "channels"
+   ],
+   "excluded_evidence": [],
+   "status": "graded_offline_from_saved_output",
+   "provenance": {
+    "attempt_id": "20261216T203607Z-cfc76ddf",
+    "mode": "replay",
+    "kind": "generate",
+    "label": "Saved Nemotron replay",
+    "provider": "openrouter-chat-completions",
+    "provider_id": "openrouter",
+    "provider_label": "Nemotron",
+    "model_requested": "nvidia/nemotron-3.5-super-vl:free",
+    "model_returned": "nvidia/nemotron-3.5-super-vl:free",
+    "response_id": "gen-1797453368-we8K1VYsA1wnXgdMSgtt",
+    "finish_reason": "stop",
+    "usage": {
+     "promptTokenCount": 19592,
+     "candidatesTokenCount": 1288,
+     "thoughtsTokenCount": 14858,
+     "totalTokenCount": 35738,
+     "cost": 0
+    },
+    "created_at": "2026-12-16T20:36:07+00:00",
+    "elapsed_s": 145.76,
+    "vendor": "slack",
+    "datasets": [
+     "users",
+     "channels"
+    ],
+    "prompt_version": "p4",
+    "evidence_chunks": 62,
+    "pack_hash": "501e4b79fcf32117f6e4ebcc0d0d0bd4a279aea97bf16d08b611d4139d0ab729",
+    "input_fingerprint": "51ff52f61ce6f022dcfe2c088a16ebf28878f0bacf6ab59def2995d19e9c824c",
+    "artifact": "generations/20261216T203607Z-cfc76ddf",
+    "tier": "Free model on OpenRouter (id ends in :free); the app refuses non-free models unless explicitly allowed",
+    "output_sha256": "f092aee8dfde2b1774acf31042f1a3885786b312170ea61d36b4ec6ac76e2e4a",
+    "raw_response_sha256": "b1d71436cdbb0123fc786d2b015a618f764b9dc9affb712265c0a1c0457d1100",
+    "replayed_at": "2026-12-16T20:38:40+00:00"
+   },
+   "validation": {
+    "status": "valid",
+    "error_count": 0,
+    "warning_count": 3,
+    "findings": [
+     {
+      "severity": "warning",
+      "code": "SCOPE_EXTRA",
+      "where": "auth.required_scopes",
+      "message": "'groups:read' is requested but no generated call needs it.",
+      "fix": ""
+     },
+     {
+      "severity": "warning",
+      "code": "SCOPE_EXTRA",
+      "where": "auth.required_scopes",
+      "message": "'im:read' is requested but no generated call needs it.",
+      "fix": ""
+     },
+     {
+      "severity": "warning",
+      "code": "SCOPE_EXTRA",
+      "where": "auth.required_scopes",
+      "message": "'mpim:read' is requested but no generated call needs it.",
+      "fix": ""
+     }
+    ]
+   },
+   "passed": false,
+   "grades": [
+    {
+     "criterion": "validation_status",
+     "passed": true,
+     "detail": "valid (0 errors)"
+    },
+    {
+     "criterion": "endpoint:users",
+     "passed": true,
+     "detail": "got /users.list"
+    },
+    {
+     "criterion": "endpoint:channels",
+     "passed": true,
+     "detail": "got /conversations.list"
+    },
+    {
+     "criterion": "required_outputs_mapped",
+     "passed": true,
+     "detail": ""
+    },
+    {
+     "criterion": "no_blocking_unresolved",
+     "passed": true,
+     "detail": ""
+    },
+    {
+     "criterion": "mock_success_run",
+     "passed": false,
+     "detail": "5 requests, passed=False"
+    }
+   ],
+   "test": {
+    "run_id": "20261216T203840Z-fc7358",
+    "passed": false,
+    "request_count": 5,
+    "dataset_results": {
+     "users": {
+      "dataset": "users",
+      "status": "partial",
+      "record_count": 7,
+      "pages": 3,
+      "invalid_records": [
+       {
+        "index": 0,
+        "missing": [
+         "user_id",
+         "name",
+         "is_admin",
+         "deleted"
+        ]
+       },
+       {
+        "index": 1,
+        "missing": [
+         "user_id",
+         "name",
+         "is_admin",
+         "deleted"
+        ]
+       },
+       {
+        "index": 2,
+        "missing": [
+         "user_id",
+         "name",
+         "is_admin",
+         "deleted"
+        ]
+       },
+       {
+        "index": 3,
+        "missing": [
+         "user_id",
+         "name",
+         "is_admin",
+         "deleted"
+        ]
+       },
+       {
+        "index": 4,
+        "missing": [
+         "user_id",
+         "name",
+         "is_admin",
+         "deleted"
+        ]
+       },
+       {
+        "index": 5,
+        "missing": [
+         "user_id",
+         "name",
+         "is_admin",
+         "deleted"
+        ]
+       },
+       {
+        "index": 6,
+        "missing": [
+         "user_id",
+         "name",
+         "is_admin",
+         "deleted"
+        ]
+       }
+      ],
+      "error": null
+     },
+     "channels": {
+      "dataset": "channels",
+      "status": "partial",
+      "record_count": 6,
+      "pages": 2,
+      "invalid_records": [
+       {
+        "index": 0,
+        "missing": [
+         "channel_id",
+         "name",
+         "created",
+         "is_archived"
+        ]
+       },
+       {
+        "index": 1,
+        "missing": [
+         "channel_id",
+         "name",
+         "created",
+         "is_archived"
+        ]
+       },
+       {
+        "index": 2,
+        "missing": [
+         "channel_id",
+         "name",
+         "created",
+         "is_archived"
+        ]
+       },
+       {
+        "index": 3,
+        "missing": [
+         "channel_id",
+         "name",
+         "created",
+         "is_archived"
+        ]
+       },
+       {
+        "index": 4,
+        "missing": [
+         "channel_id",
+         "name",
+         "created",
+         "is_archived"
+        ]
+       },
+       {
+        "index": 5,
+        "missing": [
+         "channel_id",
+         "name",
+         "created",
+         "is_archived"
+        ]
+       }
+      ],
+      "error": null
+     }
+    }
+   }
+  },
+  {
+   "vendor": "slack",
+   "case": "S2_slack_channels_only",
+   "datasets": [
+    "channels"
+   ],
+   "excluded_evidence": [],
+   "status": "pending",
+   "passed": null
+  }
+ ]
+}

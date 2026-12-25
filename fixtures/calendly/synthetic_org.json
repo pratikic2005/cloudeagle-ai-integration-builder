@@ -1,0 +1,601 @@
+{
+ "vendor": "calendly",
+ "label": "Synthetic organization 'Synth Demo Org'. All names, emails and IDs are fabricated test data.",
+ "base_url": "https://api.calendly.com",
+ "synthetic_token": "synthetic-token-not-a-real-secret-7f3a",
+ "all_scopes": [
+  "users:read",
+  "organizations:read",
+  "scheduled_events:read"
+ ],
+ "window": {
+  "start": "2026-11-16T00:00:00Z",
+  "end": "2026-12-16T00:00:00Z"
+ },
+ "api": {
+  "token_param": "page_token",
+  "end_token": null,
+  "page_body": {
+   "collection": "$records",
+   "pagination": {
+    "count": "$count",
+    "next_page_token": "$next",
+    "previous_page_token": "$prev",
+    "next_page": "$next_url",
+    "previous_page": "$prev_url"
+   }
+  },
+  "headers": {
+   "X-RateLimit-Limit": "500",
+   "X-RateLimit-Remaining": "499",
+   "X-RateLimit-Reset": "60"
+  },
+  "errors": {
+   "not_found": {
+    "status": 404,
+    "body": {
+     "title": "Resource Not Found",
+     "message": "The server could not find the requested resource."
+    }
+   },
+   "method_not_allowed": {
+    "status": 405,
+    "body": {
+     "title": "Method Not Allowed",
+     "message": "Mock API is read-only"
+    }
+   },
+   "unauthenticated": {
+    "status": 401,
+    "body": {
+     "title": "Unauthenticated",
+     "message": "The access token is invalid"
+    }
+   },
+   "insufficient_scope": {
+    "status": 403,
+    "body": {
+     "title": "Insufficient scope",
+     "message": "This operation requires the scopes listed in the 'required_scopes' array.",
+     "required_scopes": [
+      "$scope"
+     ]
+    }
+   },
+   "permission_denied": {
+    "status": 403,
+    "body": {
+     "title": "Permission Denied",
+     "message": "You do not have permission to access this resource."
+    }
+   },
+   "bad_request": {
+    "status": 400,
+    "body": {
+     "title": "Invalid Argument",
+     "message": "The supplied parameters are invalid."
+    }
+   }
+  }
+ },
+ "context_routes": [
+  "GET /users/me"
+ ],
+ "routes": {
+  "GET /users/me": {
+   "scope": "users:read",
+   "single": {
+    "resource": {
+     "uri": "https://api.calendly.com/users/SYNTHUSER0002",
+     "name": "Blake Synth",
+     "slug": "blake",
+     "email": "blake@example.test",
+     "scheduling_url": "https://calendly.com/blake",
+     "timezone": "America/New_York",
+     "avatar_url": null,
+     "created_at": "2025-01-02T10:00:00.000000Z",
+     "updated_at": "2026-06-01T10:00:00.000000Z",
+     "current_organization": "https://api.calendly.com/organizations/SYNTHORG0001",
+     "resource_type": "User",
+     "locale": "en"
+    }
+   }
+  },
+  "GET /organization_memberships": {
+   "scope": "organizations:read",
+   "required_query": {
+    "organization": "https://api.calendly.com/organizations/SYNTHORG0001"
+   },
+   "page_size": 3,
+   "records": [
+    {
+     "uri": "https://api.calendly.com/organization_memberships/SYNTHMEM0001",
+     "role": "owner",
+     "user": {
+      "uri": "https://api.calendly.com/users/SYNTHUSER0001",
+      "name": "Avery Synth",
+      "slug": "avery",
+      "email": "avery@example.test",
+      "scheduling_url": "https://calendly.com/avery",
+      "timezone": "America/New_York",
+      "avatar_url": null,
+      "locale": "en",
+      "created_at": "2024-03-10T08:00:00.000000Z",
+      "updated_at": "2026-06-01T10:00:00.000000Z"
+     },
+     "organization": "https://api.calendly.com/organizations/SYNTHORG0001",
+     "created_at": "2025-01-01T10:00:00.000000Z",
+     "updated_at": "2026-06-01T10:00:00.000000Z"
+    },
+    {
+     "uri": "https://api.calendly.com/organization_memberships/SYNTHMEM0002",
+     "role": "admin",
+     "user": {
+      "uri": "https://api.calendly.com/users/SYNTHUSER0002",
+      "name": "Blake Synth",
+      "slug": "blake",
+      "email": "blake@example.test",
+      "scheduling_url": "https://calendly.com/blake",
+      "timezone": "Europe/London",
+      "avatar_url": null,
+      "locale": "en",
+      "created_at": "2024-03-11T08:00:00.000000Z",
+      "updated_at": "2026-06-01T10:00:00.000000Z"
+     },
+     "organization": "https://api.calendly.com/organizations/SYNTHORG0001",
+     "created_at": "2025-01-02T10:00:00.000000Z",
+     "updated_at": "2026-06-01T10:00:00.000000Z"
+    },
+    {
+     "uri": "https://api.calendly.com/organization_memberships/SYNTHMEM0003",
+     "role": "user",
+     "user": {
+      "uri": "https://api.calendly.com/users/SYNTHUSER0003",
+      "name": "Casey Synth",
+      "slug": "casey",
+      "email": "casey@example.test",
+      "scheduling_url": "https://calendly.com/casey",
+      "timezone": "Asia/Kolkata",
+      "avatar_url": null,
+      "locale": "en",
+      "created_at": "2024-03-12T08:00:00.000000Z",
+      "updated_at": "2026-06-01T10:00:00.000000Z"
+     },
+     "organization": "https://api.calendly.com/organizations/SYNTHORG0001",
+     "created_at": "2025-01-03T10:00:00.000000Z",
+     "updated_at": "2026-06-01T10:00:00.000000Z"
+    },
+    {
+     "uri": "https://api.calendly.com/organization_memberships/SYNTHMEM0004",
+     "role": "user",
+     "user": {
+      "uri": "https://api.calendly.com/users/SYNTHUSER0004",
+      "name": "Devon Synth",
+      "slug": "devon",
+      "email": "devon@example.test",
+      "scheduling_url": "https://calendly.com/devon",
+      "timezone": "America/Chicago",
+      "avatar_url": null,
+      "locale": "en",
+      "created_at": "2024-03-13T08:00:00.000000Z",
+      "updated_at": "2026-06-01T10:00:00.000000Z"
+     },
+     "organization": "https://api.calendly.com/organizations/SYNTHORG0001",
+     "created_at": "2025-01-04T10:00:00.000000Z",
+     "updated_at": "2026-06-01T10:00:00.000000Z"
+    },
+    {
+     "uri": "https://api.calendly.com/organization_memberships/SYNTHMEM0005",
+     "role": "user",
+     "user": {
+      "uri": "https://api.calendly.com/users/SYNTHUSER0005",
+      "name": "Emery Synth",
+      "slug": "emery",
+      "email": "emery@example.test",
+      "scheduling_url": "https://calendly.com/emery",
+      "timezone": "Asia/Tokyo",
+      "avatar_url": null,
+      "locale": "en",
+      "created_at": "2024-03-14T08:00:00.000000Z",
+      "updated_at": "2026-06-01T10:00:00.000000Z"
+     },
+     "organization": "https://api.calendly.com/organizations/SYNTHORG0001",
+     "created_at": "2025-01-05T10:00:00.000000Z",
+     "updated_at": "2026-06-01T10:00:00.000000Z"
+    }
+   ]
+  },
+  "GET /scheduled_events": {
+   "scope": "scheduled_events:read",
+   "required_query": {
+    "organization": "https://api.calendly.com/organizations/SYNTHORG0001"
+   },
+   "window": {
+    "field": "start_time",
+    "min_param": "min_start_time",
+    "max_param": "max_start_time"
+   },
+   "page_size": 4,
+   "records": [
+    {
+     "uri": "https://api.calendly.com/scheduled_events/SYNTHEVT0001",
+     "name": "Kickoff",
+     "status": "active",
+     "start_time": "2026-10-30T15:00:00.000000Z",
+     "end_time": "2026-10-30T16:00:00.000000Z",
+     "event_type": "https://api.calendly.com/event_types/SYNTHET0002",
+     "location": {
+      "type": "zoom",
+      "join_url": "https://example.test/zoom/redacted"
+     },
+     "invitees_counter": {
+      "total": 2,
+      "active": 1,
+      "limit": 3
+     },
+     "created_at": "2026-10-01T09:15:00.000000Z",
+     "updated_at": "2026-10-11T10:00:00.000000Z",
+     "event_memberships": [
+      {
+       "user": "https://api.calendly.com/users/SYNTHUSER0001",
+       "user_email": "avery@example.test",
+       "user_name": "Avery Synth"
+      }
+     ],
+     "event_guests": [],
+     "meeting_notes_plain": "SYNTHETIC NOTE - must never be retrieved"
+    },
+    {
+     "uri": "https://api.calendly.com/scheduled_events/SYNTHEVT0002",
+     "name": "Intro call",
+     "status": "active",
+     "start_time": "2026-11-17T14:00:00.000000Z",
+     "end_time": "2026-11-17T15:00:00.000000Z",
+     "event_type": "https://api.calendly.com/event_types/SYNTHET0003",
+     "location": {
+      "type": "zoom",
+      "join_url": "https://example.test/zoom/redacted"
+     },
+     "invitees_counter": {
+      "total": 2,
+      "active": 1,
+      "limit": 3
+     },
+     "created_at": "2026-10-02T09:15:00.000000Z",
+     "updated_at": "2026-10-12T10:00:00.000000Z",
+     "event_memberships": [
+      {
+       "user": "https://api.calendly.com/users/SYNTHUSER0002",
+       "user_email": "blake@example.test",
+       "user_name": "Blake Synth"
+      }
+     ],
+     "event_guests": [],
+     "meeting_notes_plain": "SYNTHETIC NOTE - must never be retrieved"
+    },
+    {
+     "uri": "https://api.calendly.com/scheduled_events/SYNTHEVT0003",
+     "name": "Demo",
+     "status": "active",
+     "start_time": "2026-11-20T16:30:00.000000Z",
+     "end_time": "2026-11-20T17:30:00.000000Z",
+     "event_type": "https://api.calendly.com/event_types/SYNTHET0001",
+     "location": {
+      "type": "zoom",
+      "join_url": "https://example.test/zoom/redacted"
+     },
+     "invitees_counter": {
+      "total": 2,
+      "active": 1,
+      "limit": 3
+     },
+     "created_at": "2026-10-03T09:15:00.000000Z",
+     "updated_at": "2026-10-13T10:00:00.000000Z",
+     "event_memberships": [
+      {
+       "user": "https://api.calendly.com/users/SYNTHUSER0003",
+       "user_email": "casey@example.test",
+       "user_name": "Casey Synth"
+      }
+     ],
+     "event_guests": [],
+     "meeting_notes_plain": "SYNTHETIC NOTE - must never be retrieved"
+    },
+    {
+     "uri": "https://api.calendly.com/scheduled_events/SYNTHEVT0004",
+     "name": "Renewal review",
+     "status": "active",
+     "start_time": "2026-11-25T09:00:00.000000Z",
+     "end_time": "2026-11-25T10:00:00.000000Z",
+     "event_type": "https://api.calendly.com/event_types/SYNTHET0002",
+     "location": {
+      "type": "zoom",
+      "join_url": "https://example.test/zoom/redacted"
+     },
+     "invitees_counter": {
+      "total": 2,
+      "active": 1,
+      "limit": 3
+     },
+     "created_at": "2026-10-04T09:15:00.000000Z",
+     "updated_at": "2026-10-14T10:00:00.000000Z",
+     "event_memberships": [
+      {
+       "user": "https://api.calendly.com/users/SYNTHUSER0002",
+       "user_email": "blake@example.test",
+       "user_name": "Blake Synth"
+      }
+     ],
+     "event_guests": [],
+     "meeting_notes_plain": "SYNTHETIC NOTE - must never be retrieved"
+    },
+    {
+     "uri": "https://api.calendly.com/scheduled_events/SYNTHEVT0005",
+     "name": "QBR",
+     "status": "canceled",
+     "start_time": "2026-12-01T13:00:00.000000Z",
+     "end_time": "2026-12-01T14:00:00.000000Z",
+     "event_type": "https://api.calendly.com/event_types/SYNTHET0003",
+     "location": {
+      "type": "zoom",
+      "join_url": "https://example.test/zoom/redacted"
+     },
+     "invitees_counter": {
+      "total": 2,
+      "active": 0,
+      "limit": 3
+     },
+     "created_at": "2026-10-05T09:15:00.000000Z",
+     "updated_at": "2026-10-15T10:00:00.000000Z",
+     "event_memberships": [
+      {
+       "user": "https://api.calendly.com/users/SYNTHUSER0004",
+       "user_email": "devon@example.test",
+       "user_name": "Devon Synth"
+      }
+     ],
+     "event_guests": [],
+     "meeting_notes_plain": "SYNTHETIC NOTE - must never be retrieved"
+    },
+    {
+     "uri": "https://api.calendly.com/scheduled_events/SYNTHEVT0006",
+     "name": "Onboarding",
+     "status": "active",
+     "start_time": "2026-12-03T18:00:00.000000Z",
+     "end_time": "2026-12-03T19:00:00.000000Z",
+     "event_type": "https://api.calendly.com/event_types/SYNTHET0001",
+     "location": {
+      "type": "zoom",
+      "join_url": "https://example.test/zoom/redacted"
+     },
+     "invitees_counter": {
+      "total": 2,
+      "active": 1,
+      "limit": 3
+     },
+     "created_at": "2026-10-06T09:15:00.000000Z",
+     "updated_at": "2026-10-16T10:00:00.000000Z",
+     "event_memberships": [
+      {
+       "user": "https://api.calendly.com/users/SYNTHUSER0005",
+       "user_email": "emery@example.test",
+       "user_name": "Emery Synth"
+      }
+     ],
+     "event_guests": [],
+     "meeting_notes_plain": "SYNTHETIC NOTE - must never be retrieved"
+    },
+    {
+     "uri": "https://api.calendly.com/scheduled_events/SYNTHEVT0007",
+     "name": "Support sync",
+     "status": "active",
+     "start_time": "2026-12-09T15:30:00.000000Z",
+     "end_time": "2026-12-09T16:30:00.000000Z",
+     "event_type": "https://api.calendly.com/event_types/SYNTHET0002",
+     "location": {
+      "type": "zoom",
+      "join_url": "https://example.test/zoom/redacted"
+     },
+     "invitees_counter": {
+      "total": 2,
+      "active": 1,
+      "limit": 3
+     },
+     "created_at": "2026-10-07T09:15:00.000000Z",
+     "updated_at": "2026-10-17T10:00:00.000000Z",
+     "event_memberships": [
+      {
+       "user": "https://api.calendly.com/users/SYNTHUSER0001",
+       "user_email": "avery@example.test",
+       "user_name": "Avery Synth"
+      }
+     ],
+     "event_guests": [],
+     "meeting_notes_plain": "SYNTHETIC NOTE - must never be retrieved"
+    },
+    {
+     "uri": "https://api.calendly.com/scheduled_events/SYNTHEVT0008",
+     "name": "Intro call",
+     "status": "active",
+     "start_time": "2026-12-15T11:00:00.000000Z",
+     "end_time": "2026-12-15T12:00:00.000000Z",
+     "event_type": "https://api.calendly.com/event_types/SYNTHET0003",
+     "location": {
+      "type": "zoom",
+      "join_url": "https://example.test/zoom/redacted"
+     },
+     "invitees_counter": {
+      "total": 2,
+      "active": 1,
+      "limit": 3
+     },
+     "created_at": "2026-10-08T09:15:00.000000Z",
+     "updated_at": "2026-10-18T10:00:00.000000Z",
+     "event_memberships": [
+      {
+       "user": "https://api.calendly.com/users/SYNTHUSER0003",
+       "user_email": "casey@example.test",
+       "user_name": "Casey Synth"
+      }
+     ],
+     "event_guests": [],
+     "meeting_notes_plain": "SYNTHETIC NOTE - must never be retrieved"
+    }
+   ]
+  }
+ },
+ "expected": {
+  "users": 5,
+  "scheduled_events": 7,
+  "min_pages": {
+   "users": 2,
+   "scheduled_events": 2
+  },
+  "records": {
+   "users": [
+    {
+     "user_uri": "https://api.calendly.com/users/SYNTHUSER0001",
+     "name": "Avery Synth",
+     "email": "avery@example.test",
+     "role": "owner",
+     "membership_created_at": "2025-01-01T10:00:00.000000Z",
+     "timezone": "America/New_York"
+    },
+    {
+     "user_uri": "https://api.calendly.com/users/SYNTHUSER0002",
+     "name": "Blake Synth",
+     "email": "blake@example.test",
+     "role": "admin",
+     "membership_created_at": "2025-01-02T10:00:00.000000Z",
+     "timezone": "Europe/London"
+    },
+    {
+     "user_uri": "https://api.calendly.com/users/SYNTHUSER0003",
+     "name": "Casey Synth",
+     "email": "casey@example.test",
+     "role": "user",
+     "membership_created_at": "2025-01-03T10:00:00.000000Z",
+     "timezone": "Asia/Kolkata"
+    },
+    {
+     "user_uri": "https://api.calendly.com/users/SYNTHUSER0004",
+     "name": "Devon Synth",
+     "email": "devon@example.test",
+     "role": "user",
+     "membership_created_at": "2025-01-04T10:00:00.000000Z",
+     "timezone": "America/Chicago"
+    },
+    {
+     "user_uri": "https://api.calendly.com/users/SYNTHUSER0005",
+     "name": "Emery Synth",
+     "email": "emery@example.test",
+     "role": "user",
+     "membership_created_at": "2025-01-05T10:00:00.000000Z",
+     "timezone": "Asia/Tokyo"
+    }
+   ],
+   "scheduled_events": [
+    {
+     "event_uri": "https://api.calendly.com/scheduled_events/SYNTHEVT0002",
+     "name": "Intro call",
+     "status": "active",
+     "start_time": "2026-11-17T14:00:00.000000Z",
+     "end_time": "2026-11-17T15:00:00.000000Z",
+     "host_user_uris": [
+      "https://api.calendly.com/users/SYNTHUSER0002"
+     ],
+     "event_type": "https://api.calendly.com/event_types/SYNTHET0003",
+     "invitees_active": 1,
+     "created_at": "2026-10-02T09:15:00.000000Z"
+    },
+    {
+     "event_uri": "https://api.calendly.com/scheduled_events/SYNTHEVT0003",
+     "name": "Demo",
+     "status": "active",
+     "start_time": "2026-11-20T16:30:00.000000Z",
+     "end_time": "2026-11-20T17:30:00.000000Z",
+     "host_user_uris": [
+      "https://api.calendly.com/users/SYNTHUSER0003"
+     ],
+     "event_type": "https://api.calendly.com/event_types/SYNTHET0001",
+     "invitees_active": 1,
+     "created_at": "2026-10-03T09:15:00.000000Z"
+    },
+    {
+     "event_uri": "https://api.calendly.com/scheduled_events/SYNTHEVT0004",
+     "name": "Renewal review",
+     "status": "active",
+     "start_time": "2026-11-25T09:00:00.000000Z",
+     "end_time": "2026-11-25T10:00:00.000000Z",
+     "host_user_uris": [
+      "https://api.calendly.com/users/SYNTHUSER0002"
+     ],
+     "event_type": "https://api.calendly.com/event_types/SYNTHET0002",
+     "invitees_active": 1,
+     "created_at": "2026-10-04T09:15:00.000000Z"
+    },
+    {
+     "event_uri": "https://api.calendly.com/scheduled_events/SYNTHEVT0005",
+     "name": "QBR",
+     "status": "canceled",
+     "start_time": "2026-12-01T13:00:00.000000Z",
+     "end_time": "2026-12-01T14:00:00.000000Z",
+     "host_user_uris": [
+      "https://api.calendly.com/users/SYNTHUSER0004"
+     ],
+     "event_type": "https://api.calendly.com/event_types/SYNTHET0003",
+     "invitees_active": 0,
+     "created_at": "2026-10-05T09:15:00.000000Z"
+    },
+    {
+     "event_uri": "https://api.calendly.com/scheduled_events/SYNTHEVT0006",
+     "name": "Onboarding",
+     "status": "active",
+     "start_time": "2026-12-03T18:00:00.000000Z",
+     "end_time": "2026-12-03T19:00:00.000000Z",
+     "host_user_uris": [
+      "https://api.calendly.com/users/SYNTHUSER0005"
+     ],
+     "event_type": "https://api.calendly.com/event_types/SYNTHET0001",
+     "invitees_active": 1,
+     "created_at": "2026-10-06T09:15:00.000000Z"
+    },
+    {
+     "event_uri": "https://api.calendly.com/scheduled_events/SYNTHEVT0007",
+     "name": "Support sync",
+     "status": "active",
+     "start_time": "2026-12-09T15:30:00.000000Z",
+     "end_time": "2026-12-09T16:30:00.000000Z",
+     "host_user_uris": [
+      "https://api.calendly.com/users/SYNTHUSER0001"
+     ],
+     "event_type": "https://api.calendly.com/event_types/SYNTHET0002",
+     "invitees_active": 1,
+     "created_at": "2026-10-07T09:15:00.000000Z"
+    },
+    {
+     "event_uri": "https://api.calendly.com/scheduled_events/SYNTHEVT0008",
+     "name": "Intro call",
+     "status": "active",
+     "start_time": "2026-12-15T11:00:00.000000Z",
+     "end_time": "2026-12-15T12:00:00.000000Z",
+     "host_user_uris": [
+      "https://api.calendly.com/users/SYNTHUSER0003"
+     ],
+     "event_type": "https://api.calendly.com/event_types/SYNTHET0003",
+     "invitees_active": 1,
+     "created_at": "2026-10-08T09:15:00.000000Z"
+    }
+   ]
+  },
+  "identity": {
+   "users": "user_uri",
+   "scheduled_events": "event_uri"
+  },
+  "must_exclude": {
+   "scheduled_events": [
+    "https://api.calendly.com/scheduled_events/SYNTHEVT0001"
+   ]
+  }
+ }
+}

@@ -1,0 +1,42 @@
+{
+ "status": "output_received",
+ "error": null,
+ "provenance": {
+  "attempt_id": "20261216T165224Z-b6945112",
+  "mode": "live",
+  "label": "Live Gemini",
+  "provider": "google-gemini-developer-api",
+  "model_requested": "gemini-3.1-flash-lite",
+  "model_returned": "gemini-3.1-flash-lite",
+  "response_id": "ycEia62zDZjmz7sP05fOmAM",
+  "finish_reason": "STOP",
+  "usage": {
+   "promptTokenCount": 19885,
+   "candidatesTokenCount": 1665,
+   "totalTokenCount": 25864,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 19885
+    }
+   ],
+   "thoughtsTokenCount": 4314,
+   "serviceTier": "standard"
+  },
+  "created_at": "2026-12-16T16:52:24+00:00",
+  "elapsed_s": 19.67,
+  "vendor": "calendly",
+  "datasets": [
+   "users",
+   "scheduled_events"
+  ],
+  "prompt_version": "p2",
+  "evidence_chunks": 123,
+  "pack_hash": "40643d9a480295f8e4bda08f337ce2c1734aecc1eb118667275915dc14f3b05f",
+  "input_fingerprint": "45f7c7b8d635ed17c626a3ae2ab852b8150e9546d5f9f1055189cf28eed259c8",
+  "artifact": "generations/20261216T165224Z-b6945112",
+  "tier": "Free Tier confirmed by operator for this key (not verifiable by the app)",
+  "output_sha256": "5650a9a73836de67e6bb6933452a81123de82f7a4485413cf2c0ba1ce1f34789",
+  "raw_response_sha256": "f820e90dc98e2ecc628d10500b235dcc5d5417c3e26688b81179a4acf3a03f24"
+ }
+}

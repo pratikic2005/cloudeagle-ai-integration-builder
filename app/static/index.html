@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>Integration Builder</title>
+  <link rel="icon" href="/static/favicon.svg" type="image/svg+xml">
+  <script src="/static/js/theme-init.js"></script>
+  <link rel="preload" href="/static/fonts/geist-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/static/css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#view">Skip to content</a>
+  <div class="app">
+    <header class="topbar" id="topbar"></header>
+    <nav class="rail" id="rail" aria-label="Steps"></nav>
+    <main class="stage"><div class="stage-inner" id="view" tabindex="-1">
+      <div class="skeleton" aria-hidden="true"><i></i><i></i></div>
+    </div></main>
+    <aside class="gate" id="gate" aria-label="Release checks"></aside>
+  </div>
+
+  <div class="toasts" id="toasts" role="status" aria-live="polite"></div>
+
+  <dialog id="evidence" aria-labelledby="evidence-title">
+    <header><div><h2 id="evidence-title"></h2><p id="evidence-source"></p></div>
+      <button class="btn btn-quiet" data-action="close-dialog" data-target="evidence">Close</button></header>
+    <pre id="evidence-body"></pre>
+  </dialog>
+
+  <dialog id="confirm" aria-labelledby="confirm-title">
+    <h2 id="confirm-title"></h2><p id="confirm-text"></p>
+    <footer><button class="btn" data-action="confirm-no">Cancel</button>
+      <button class="btn btn-primary" id="confirm-yes" data-action="confirm-yes">Confirm</button></footer>
+  </dialog>
+
+  <script type="module" src="/static/js/main.js"></script>
+</body>
+</html>

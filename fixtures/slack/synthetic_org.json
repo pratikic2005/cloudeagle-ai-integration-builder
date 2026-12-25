@@ -1,0 +1,697 @@
+{
+ "vendor": "slack",
+ "label": "Synthetic workspace 'Synth Demo Workspace'. All names, emails and IDs are fabricated test data.",
+ "base_url": "https://slack.com/api",
+ "synthetic_token": "xoxb-synthetic-token-not-a-real-secret-9c1e",
+ "all_scopes": [
+  "team:read",
+  "users:read",
+  "channels:read"
+ ],
+ "window": {
+  "start": "2026-11-16T00:00:00Z",
+  "end": "2026-12-16T00:00:00Z"
+ },
+ "api": {
+  "token_param": "cursor",
+  "end_token": "",
+  "page_body": {
+   "ok": true,
+   "records": "$records",
+   "response_metadata": {
+    "next_cursor": "$next"
+   }
+  },
+  "headers": {},
+  "errors": {
+   "not_found": {
+    "status": 200,
+    "body": {
+     "ok": false,
+     "error": "unknown_method"
+    }
+   },
+   "method_not_allowed": {
+    "status": 200,
+    "body": {
+     "ok": false,
+     "error": "method_not_supported_for_channel_type"
+    }
+   },
+   "unauthenticated": {
+    "status": 200,
+    "body": {
+     "ok": false,
+     "error": "invalid_auth"
+    }
+   },
+   "insufficient_scope": {
+    "status": 200,
+    "body": {
+     "ok": false,
+     "error": "missing_scope",
+     "needed": "$scope",
+     "provided": "synthetic"
+    }
+   },
+   "permission_denied": {
+    "status": 200,
+    "body": {
+     "ok": false,
+     "error": "no_permission"
+    }
+   },
+   "bad_request": {
+    "status": 200,
+    "body": {
+     "ok": false,
+     "error": "invalid_cursor"
+    }
+   }
+  }
+ },
+ "context_routes": [
+  "GET /team.info"
+ ],
+ "routes": {
+  "GET /team.info": {
+   "scope": "team:read",
+   "single": {
+    "ok": true,
+    "team": {
+     "id": "TSYNTH0001",
+     "name": "Synth Demo Workspace",
+     "domain": "synth-demo",
+     "email_domain": "example.test",
+     "icon": {
+      "image_default": true
+     }
+    }
+   }
+  },
+  "GET /users.list": {
+   "scope": "users:read",
+   "page_size": 3,
+   "records": [
+    {
+     "id": "USYNTH0001",
+     "team_id": "TSYNTH0001",
+     "name": "avery",
+     "deleted": false,
+     "color": "9f69e7",
+     "real_name": "Avery Synth",
+     "tz": "America/New_York",
+     "tz_label": "Synthetic Time",
+     "tz_offset": 0,
+     "profile": {
+      "real_name": "Avery Synth",
+      "display_name": "avery",
+      "real_name_normalized": "Avery Synth",
+      "display_name_normalized": "avery",
+      "email": "avery@example.test",
+      "phone": "+1 555 0100",
+      "skype": "",
+      "status_text": "SYNTHETIC NOTE",
+      "status_emoji": ":test_tube:",
+      "image_original": "https://example.test/avatar.png",
+      "team": "TSYNTH0001"
+     },
+     "is_admin": true,
+     "is_owner": true,
+     "is_primary_owner": true,
+     "is_restricted": false,
+     "is_ultra_restricted": false,
+     "is_bot": false,
+     "is_app_user": false,
+     "updated": 1765000001,
+     "has_2fa": true
+    },
+    {
+     "id": "USYNTH0002",
+     "team_id": "TSYNTH0001",
+     "name": "blake",
+     "deleted": false,
+     "color": "9f69e7",
+     "real_name": "Blake Synth",
+     "tz": "Europe/London",
+     "tz_label": "Synthetic Time",
+     "tz_offset": 0,
+     "profile": {
+      "real_name": "Blake Synth",
+      "display_name": "blake",
+      "real_name_normalized": "Blake Synth",
+      "display_name_normalized": "blake",
+      "email": "blake@example.test",
+      "phone": "+1 555 0100",
+      "skype": "",
+      "status_text": "SYNTHETIC NOTE",
+      "status_emoji": ":test_tube:",
+      "image_original": "https://example.test/avatar.png",
+      "team": "TSYNTH0001"
+     },
+     "is_admin": true,
+     "is_owner": false,
+     "is_primary_owner": false,
+     "is_restricted": false,
+     "is_ultra_restricted": false,
+     "is_bot": false,
+     "is_app_user": false,
+     "updated": 1765000002,
+     "has_2fa": true
+    },
+    {
+     "id": "USYNTH0003",
+     "team_id": "TSYNTH0001",
+     "name": "casey",
+     "deleted": false,
+     "color": "9f69e7",
+     "real_name": "Casey Synth",
+     "tz": "Asia/Kolkata",
+     "tz_label": "Synthetic Time",
+     "tz_offset": 0,
+     "profile": {
+      "real_name": "Casey Synth",
+      "display_name": "casey",
+      "real_name_normalized": "Casey Synth",
+      "display_name_normalized": "casey",
+      "email": "casey@example.test",
+      "phone": "+1 555 0100",
+      "skype": "",
+      "status_text": "SYNTHETIC NOTE",
+      "status_emoji": ":test_tube:",
+      "image_original": "https://example.test/avatar.png",
+      "team": "TSYNTH0001"
+     },
+     "is_admin": false,
+     "is_owner": false,
+     "is_primary_owner": false,
+     "is_restricted": false,
+     "is_ultra_restricted": false,
+     "is_bot": false,
+     "is_app_user": false,
+     "updated": 1765000003,
+     "has_2fa": true
+    },
+    {
+     "id": "USYNTH0004",
+     "team_id": "TSYNTH0001",
+     "name": "devon",
+     "deleted": true,
+     "color": "9f69e7",
+     "real_name": "Devon Synth",
+     "tz": "America/Los_Angeles",
+     "tz_label": "Synthetic Time",
+     "tz_offset": 0,
+     "profile": {
+      "real_name": "Devon Synth",
+      "display_name": "devon",
+      "real_name_normalized": "Devon Synth",
+      "display_name_normalized": "devon",
+      "email": "devon@example.test",
+      "phone": "+1 555 0100",
+      "skype": "",
+      "status_text": "SYNTHETIC NOTE",
+      "status_emoji": ":test_tube:",
+      "image_original": "https://example.test/avatar.png",
+      "team": "TSYNTH0001"
+     },
+     "is_admin": false,
+     "is_owner": false,
+     "is_primary_owner": false,
+     "is_restricted": false,
+     "is_ultra_restricted": false,
+     "is_bot": false,
+     "is_app_user": false,
+     "updated": 1765000004,
+     "has_2fa": true
+    },
+    {
+     "id": "USYNTH0005",
+     "team_id": "TSYNTH0001",
+     "name": "emery",
+     "deleted": false,
+     "color": "9f69e7",
+     "real_name": "Emery Synth",
+     "tz": "Australia/Sydney",
+     "tz_label": "Synthetic Time",
+     "tz_offset": 0,
+     "profile": {
+      "real_name": "Emery Synth",
+      "display_name": "emery",
+      "real_name_normalized": "Emery Synth",
+      "display_name_normalized": "emery",
+      "email": "emery@example.test",
+      "phone": "+1 555 0100",
+      "skype": "",
+      "status_text": "SYNTHETIC NOTE",
+      "status_emoji": ":test_tube:",
+      "image_original": "https://example.test/avatar.png",
+      "team": "TSYNTH0001"
+     },
+     "is_admin": false,
+     "is_owner": false,
+     "is_primary_owner": false,
+     "is_restricted": false,
+     "is_ultra_restricted": false,
+     "is_bot": false,
+     "is_app_user": false,
+     "updated": 1765000005,
+     "has_2fa": true
+    },
+    {
+     "id": "USYNTH0006",
+     "team_id": "TSYNTH0001",
+     "name": "synthbot",
+     "deleted": false,
+     "color": "9f69e7",
+     "real_name": "Synth Bot",
+     "tz": "America/Los_Angeles",
+     "tz_label": "Synthetic Time",
+     "tz_offset": 0,
+     "profile": {
+      "real_name": "Synth Bot",
+      "display_name": "synthbot",
+      "real_name_normalized": "Synth Bot",
+      "display_name_normalized": "synthbot",
+      "phone": "+1 555 0100",
+      "skype": "",
+      "status_text": "SYNTHETIC NOTE",
+      "status_emoji": ":test_tube:",
+      "image_original": "https://example.test/avatar.png",
+      "team": "TSYNTH0001",
+      "bot_id": "BSYNTH0006"
+     },
+     "is_admin": false,
+     "is_owner": false,
+     "is_primary_owner": false,
+     "is_restricted": false,
+     "is_ultra_restricted": false,
+     "is_bot": true,
+     "is_app_user": false,
+     "updated": 1765000006,
+     "has_2fa": false
+    },
+    {
+     "id": "USYNTH0007",
+     "team_id": "TSYNTH0001",
+     "name": "finley",
+     "deleted": false,
+     "color": "9f69e7",
+     "real_name": "Finley Synth",
+     "tz": "Europe/Berlin",
+     "tz_label": "Synthetic Time",
+     "tz_offset": 0,
+     "profile": {
+      "real_name": "Finley Synth",
+      "display_name": "finley",
+      "real_name_normalized": "Finley Synth",
+      "display_name_normalized": "finley",
+      "email": "finley@example.test",
+      "phone": "+1 555 0100",
+      "skype": "",
+      "status_text": "SYNTHETIC NOTE",
+      "status_emoji": ":test_tube:",
+      "image_original": "https://example.test/avatar.png",
+      "team": "TSYNTH0001"
+     },
+     "is_admin": false,
+     "is_owner": false,
+     "is_primary_owner": false,
+     "is_restricted": false,
+     "is_ultra_restricted": false,
+     "is_bot": false,
+     "is_app_user": false,
+     "updated": 1765000007,
+     "has_2fa": true
+    }
+   ],
+   "page_body": {
+    "ok": true,
+    "members": "$records",
+    "cache_ts": 1765000000,
+    "response_metadata": {
+     "next_cursor": "$next"
+    }
+   }
+  },
+  "GET /conversations.list": {
+   "scope": "channels:read",
+   "page_size": 4,
+   "records": [
+    {
+     "id": "CSYNTH0001",
+     "name": "general",
+     "is_channel": true,
+     "is_group": false,
+     "is_im": false,
+     "created": 1700086400,
+     "creator": "USYNTH0001",
+     "is_archived": false,
+     "is_general": true,
+     "unlinked": 0,
+     "name_normalized": "general",
+     "is_shared": false,
+     "is_ext_shared": false,
+     "is_org_shared": false,
+     "pending_shared": [],
+     "is_pending_ext_shared": false,
+     "is_member": true,
+     "is_private": false,
+     "is_mpim": false,
+     "updated": 1765000000000,
+     "topic": {
+      "value": "SYNTHETIC NOTE",
+      "creator": "",
+      "last_set": 0
+     },
+     "purpose": {
+      "value": "SYNTHETIC NOTE",
+      "creator": "",
+      "last_set": 0
+     },
+     "previous_names": [],
+     "num_members": 7
+    },
+    {
+     "id": "CSYNTH0002",
+     "name": "random",
+     "is_channel": true,
+     "is_group": false,
+     "is_im": false,
+     "created": 1700172800,
+     "creator": "USYNTH0001",
+     "is_archived": false,
+     "is_general": false,
+     "unlinked": 0,
+     "name_normalized": "random",
+     "is_shared": false,
+     "is_ext_shared": false,
+     "is_org_shared": false,
+     "pending_shared": [],
+     "is_pending_ext_shared": false,
+     "is_member": true,
+     "is_private": false,
+     "is_mpim": false,
+     "updated": 1765000000000,
+     "topic": {
+      "value": "SYNTHETIC NOTE",
+      "creator": "",
+      "last_set": 0
+     },
+     "purpose": {
+      "value": "SYNTHETIC NOTE",
+      "creator": "",
+      "last_set": 0
+     },
+     "previous_names": [],
+     "num_members": 6
+    },
+    {
+     "id": "CSYNTH0003",
+     "name": "engineering",
+     "is_channel": true,
+     "is_group": false,
+     "is_im": false,
+     "created": 1700259200,
+     "creator": "USYNTH0002",
+     "is_archived": false,
+     "is_general": false,
+     "unlinked": 0,
+     "name_normalized": "engineering",
+     "is_shared": false,
+     "is_ext_shared": false,
+     "is_org_shared": false,
+     "pending_shared": [],
+     "is_pending_ext_shared": false,
+     "is_member": true,
+     "is_private": false,
+     "is_mpim": false,
+     "updated": 1765000000000,
+     "topic": {
+      "value": "SYNTHETIC NOTE",
+      "creator": "",
+      "last_set": 0
+     },
+     "purpose": {
+      "value": "SYNTHETIC NOTE",
+      "creator": "",
+      "last_set": 0
+     },
+     "previous_names": [],
+     "num_members": 4
+    },
+    {
+     "id": "CSYNTH0004",
+     "name": "old-project",
+     "is_channel": true,
+     "is_group": false,
+     "is_im": false,
+     "created": 1700345600,
+     "creator": "USYNTH0003",
+     "is_archived": true,
+     "is_general": false,
+     "unlinked": 0,
+     "name_normalized": "old-project",
+     "is_shared": false,
+     "is_ext_shared": false,
+     "is_org_shared": false,
+     "pending_shared": [],
+     "is_pending_ext_shared": false,
+     "is_member": true,
+     "is_private": false,
+     "is_mpim": false,
+     "updated": 1765000000000,
+     "topic": {
+      "value": "SYNTHETIC NOTE",
+      "creator": "",
+      "last_set": 0
+     },
+     "purpose": {
+      "value": "SYNTHETIC NOTE",
+      "creator": "",
+      "last_set": 0
+     },
+     "previous_names": [],
+     "num_members": 2
+    },
+    {
+     "id": "CSYNTH0005",
+     "name": "design",
+     "is_channel": true,
+     "is_group": false,
+     "is_im": false,
+     "created": 1700432000,
+     "creator": "USYNTH0005",
+     "is_archived": false,
+     "is_general": false,
+     "unlinked": 0,
+     "name_normalized": "design",
+     "is_shared": false,
+     "is_ext_shared": false,
+     "is_org_shared": false,
+     "pending_shared": [],
+     "is_pending_ext_shared": false,
+     "is_member": true,
+     "is_private": false,
+     "is_mpim": false,
+     "updated": 1765000000000,
+     "topic": {
+      "value": "SYNTHETIC NOTE",
+      "creator": "",
+      "last_set": 0
+     },
+     "purpose": {
+      "value": "SYNTHETIC NOTE",
+      "creator": "",
+      "last_set": 0
+     },
+     "previous_names": [],
+     "num_members": 3
+    },
+    {
+     "id": "CSYNTH0006",
+     "name": "announcements",
+     "is_channel": true,
+     "is_group": false,
+     "is_im": false,
+     "created": 1700518400,
+     "creator": "USYNTH0001",
+     "is_archived": false,
+     "is_general": false,
+     "unlinked": 0,
+     "name_normalized": "announcements",
+     "is_shared": false,
+     "is_ext_shared": false,
+     "is_org_shared": false,
+     "pending_shared": [],
+     "is_pending_ext_shared": false,
+     "is_member": true,
+     "is_private": false,
+     "is_mpim": false,
+     "updated": 1765000000000,
+     "topic": {
+      "value": "SYNTHETIC NOTE",
+      "creator": "",
+      "last_set": 0
+     },
+     "purpose": {
+      "value": "SYNTHETIC NOTE",
+      "creator": "",
+      "last_set": 0
+     },
+     "previous_names": [],
+     "num_members": 7
+    }
+   ],
+   "page_body": {
+    "ok": true,
+    "channels": "$records",
+    "response_metadata": {
+     "next_cursor": "$next"
+    }
+   }
+  }
+ },
+ "expected": {
+  "users": 7,
+  "channels": 6,
+  "min_pages": {
+   "users": 3,
+   "channels": 2
+  },
+  "identity": {
+   "users": "user_id",
+   "channels": "channel_id"
+  },
+  "records": {
+   "users": [
+    {
+     "user_id": "USYNTH0001",
+     "name": "avery",
+     "is_admin": true,
+     "deleted": false,
+     "real_name": "Avery Synth",
+     "is_owner": true,
+     "is_bot": false,
+     "timezone": "America/New_York"
+    },
+    {
+     "user_id": "USYNTH0002",
+     "name": "blake",
+     "is_admin": true,
+     "deleted": false,
+     "real_name": "Blake Synth",
+     "is_owner": false,
+     "is_bot": false,
+     "timezone": "Europe/London"
+    },
+    {
+     "user_id": "USYNTH0003",
+     "name": "casey",
+     "is_admin": false,
+     "deleted": false,
+     "real_name": "Casey Synth",
+     "is_owner": false,
+     "is_bot": false,
+     "timezone": "Asia/Kolkata"
+    },
+    {
+     "user_id": "USYNTH0004",
+     "name": "devon",
+     "is_admin": false,
+     "deleted": true,
+     "real_name": "Devon Synth",
+     "is_owner": false,
+     "is_bot": false,
+     "timezone": "America/Los_Angeles"
+    },
+    {
+     "user_id": "USYNTH0005",
+     "name": "emery",
+     "is_admin": false,
+     "deleted": false,
+     "real_name": "Emery Synth",
+     "is_owner": false,
+     "is_bot": false,
+     "timezone": "Australia/Sydney"
+    },
+    {
+     "user_id": "USYNTH0006",
+     "name": "synthbot",
+     "is_admin": false,
+     "deleted": false,
+     "real_name": "Synth Bot",
+     "is_owner": false,
+     "is_bot": true,
+     "timezone": "America/Los_Angeles"
+    },
+    {
+     "user_id": "USYNTH0007",
+     "name": "finley",
+     "is_admin": false,
+     "deleted": false,
+     "real_name": "Finley Synth",
+     "is_owner": false,
+     "is_bot": false,
+     "timezone": "Europe/Berlin"
+    }
+   ],
+   "channels": [
+    {
+     "channel_id": "CSYNTH0001",
+     "name": "general",
+     "created": 1700086400,
+     "is_archived": false,
+     "num_members": 7,
+     "is_private": false,
+     "creator": "USYNTH0001"
+    },
+    {
+     "channel_id": "CSYNTH0002",
+     "name": "random",
+     "created": 1700172800,
+     "is_archived": false,
+     "num_members": 6,
+     "is_private": false,
+     "creator": "USYNTH0001"
+    },
+    {
+     "channel_id": "CSYNTH0003",
+     "name": "engineering",
+     "created": 1700259200,
+     "is_archived": false,
+     "num_members": 4,
+     "is_private": false,
+     "creator": "USYNTH0002"
+    },
+    {
+     "channel_id": "CSYNTH0004",
+     "name": "old-project",
+     "created": 1700345600,
+     "is_archived": true,
+     "num_members": 2,
+     "is_private": false,
+     "creator": "USYNTH0003"
+    },
+    {
+     "channel_id": "CSYNTH0005",
+     "name": "design",
+     "created": 1700432000,
+     "is_archived": false,
+     "num_members": 3,
+     "is_private": false,
+     "creator": "USYNTH0005"
+    },
+    {
+     "channel_id": "CSYNTH0006",
+     "name": "announcements",
+     "created": 1700518400,
+     "is_archived": false,
+     "num_members": 7,
+     "is_private": false,
+     "creator": "USYNTH0001"
+    }
+   ]
+  }
+ }
+}

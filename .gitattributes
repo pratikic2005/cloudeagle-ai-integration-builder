@@ -1,0 +1,8 @@
+# Normalise line endings for source files, but never touch files whose SHA-256 is checked
+# (captured docs, saved model output): altering a single byte would break provenance and replay.
+* text=auto
+sources/** -text
+generations/** -text
+*.woff2 binary
+*.png binary
+*.jpg binary

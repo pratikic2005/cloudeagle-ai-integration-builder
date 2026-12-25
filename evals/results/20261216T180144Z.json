@@ -1,0 +1,28 @@
+{
+ "provider": "openrouter-chat-completions",
+ "model": "nvidia/nemotron-3.5-super-vl:free",
+ "run_at": "20261216T180144Z",
+ "results": [
+  {
+   "case": "E3_missing_user_fields_evidence",
+   "datasets": [
+    "users",
+    "scheduled_events"
+   ],
+   "excluded_evidence": [
+    "memberships#organizationmembershipuser"
+   ],
+   "status": "live_failed",
+   "passed": false,
+   "error": {
+    "code": "timeout",
+    "message": "No complete answer from OpenRouter within 180 s.",
+    "action": "The host may still be working on it and may have used free quota. Nothing was retried: try again when ready, or pick the other model.",
+    "http_status": null,
+    "attempt_id": "20261216T175844Z-264f7fd6",
+    "artifact": "generations/20261216T175844Z-264f7fd6",
+    "at": "2026-12-16T18:01:44+00:00"
+   }
+  }
+ ]
+}

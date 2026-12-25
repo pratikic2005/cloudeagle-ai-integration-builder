@@ -1,0 +1,62 @@
+/* Sign-in page. Uses the app's tokens (styles.css), so light and dark mode and the brand carry over. */
+
+.auth-body { min-height: 100vh; display: grid; grid-template-rows: auto 1fr; }
+.auth-top { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 18px clamp(16px, 4vw, 40px); }
+
+.auth-main { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 420px); gap: clamp(32px, 7vw, 96px); align-items: center;
+  width: min(1120px, 100%); margin: 0 auto; padding: 8px clamp(16px, 4vw, 40px) 64px; }
+
+/* left: what the product does */
+.auth-pitch h1 { font-size: clamp(30px, 4.4vw, 46px); line-height: 1.07; letter-spacing: -.035em; font-weight: 620; max-width: 14.5em; text-wrap: balance; }
+.auth-lead { margin-top: 16px; max-width: 46ch; color: var(--muted); font-size: 16px; line-height: 1.6; }
+
+.auth-flow { list-style: none; margin: 34px 0 0; padding: 0; display: grid; gap: 0; position: relative; max-width: 380px; }
+.auth-flow::before { content: ""; position: absolute; left: 17px; top: 18px; bottom: 18px; width: 2px; border-radius: 2px;
+  background: linear-gradient(var(--accent-line), var(--line)); }
+.auth-flow li { display: flex; align-items: center; gap: 14px; padding: 9px 0; position: relative; }
+.auth-flow .node { flex: none; display: grid; place-items: center; width: 36px; height: 36px; border-radius: 50%; background: var(--surface);
+  border: 1px solid var(--accent-line); color: var(--accent); box-shadow: var(--shadow); }
+.auth-flow strong { display: block; font-weight: 600; }
+.auth-flow small { display: block; color: var(--muted); font-size: 12.5px; }
+
+/* right: the card */
+.auth-card { position: relative; padding: 30px 28px 24px; background: var(--surface); border: 1px solid var(--line); border-radius: 16px; box-shadow: var(--shadow-lift); }
+.auth-badge { display: grid; place-items: center; width: 42px; height: 42px; margin-bottom: 16px; border-radius: 12px; color: #fff;
+  background: linear-gradient(180deg, var(--btn-hi), var(--btn)); box-shadow: inset 0 1px 0 rgba(255, 255, 255, .25), 0 6px 16px var(--accent-line); }
+.auth-card h2 { font-size: 24px; letter-spacing: -.025em; font-weight: 620; }
+.auth-card > .muted { margin-top: 4px; }
+.auth-card form { display: grid; gap: 16px; margin-top: 22px; }
+
+
+.auth-error { padding: 10px 12px; border-radius: var(--r-md); background: var(--bad-soft); border: 1px solid var(--bad-line); color: var(--bad); font-size: 13px; font-weight: 500; }
+.auth-error[hidden] { display: none; }
+.auth-submit { width: 100%; margin-top: 2px; }
+
+.auth-assure { list-style: none; display: flex; flex-wrap: wrap; gap: 6px 14px; margin: 20px 0 0; padding: 16px 0 0; border-top: 1px solid var(--line); color: var(--muted); font-size: 12.5px; }
+.auth-assure li { display: inline-flex; align-items: center; gap: 6px; }
+.auth-assure li::before { content: ""; width: 6px; height: 6px; border-radius: 50%; background: var(--ok); }
+
+/* motion: one entrance, a shake on a wrong password, a settle on success */
+.auth-card { animation: rise .55s var(--ease) both; }
+.auth-pitch h1, .auth-lead { animation: rise .55s var(--ease) both; }
+.auth-lead { animation-delay: .06s; }
+.auth-flow li { animation: rise .5s var(--ease) both; }
+.auth-flow li:nth-child(1) { animation-delay: .14s; } .auth-flow li:nth-child(2) { animation-delay: .2s; }
+.auth-flow li:nth-child(3) { animation-delay: .26s; } .auth-flow li:nth-child(4) { animation-delay: .32s; }
+.auth-card.done { transform: translateY(-4px) scale(.99); opacity: .0; transition: transform .5s var(--ease), opacity .5s .08s; }
+
+@media (max-width: 860px) {
+  .auth-main { grid-template-columns: minmax(0, 1fr); gap: 36px; align-items: start; padding-bottom: 40px; }
+  .auth-card { order: -1; max-width: 460px; width: 100%; margin: 0 auto; }
+  .auth-pitch { max-width: 460px; margin: 0 auto; width: 100%; }
+}
+@media (max-width: 480px) { .auth-card { padding: 24px 20px 20px; } .brand small { display: none; } }
+@media (prefers-reduced-motion: reduce) {
+  .auth-card, .auth-pitch h1, .auth-lead, .auth-flow li { animation: none; }
+  .auth-card.done { transition: none; }
+}
+.auth-submit { display: inline-flex; align-items: center; justify-content: center; gap: 8px; width: 100%; text-decoration: none; }
+.auth-note { margin-top: 10px; }
+.auth-card .auth-submit { margin-top: 18px; }
+.auth-card .auth-error { margin-top: 16px; }
+.auth-card .auth-error:not([hidden]) + .auth-submit { margin-top: 10px; }

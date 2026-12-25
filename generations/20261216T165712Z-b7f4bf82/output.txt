@@ -1,0 +1,272 @@
+{
+  "vendor": "calendly",
+  "base_url": "https://api.calendly.com",
+  "auth": {
+    "scheme": "bearer",
+    "header": "Authorization",
+    "token_prefix": "Bearer",
+    "required_scopes": [
+      "users:read",
+      "organizations:read",
+      "scheduled_events:read"
+    ],
+    "evidence": [
+      "me#authentication",
+      "memberships#authentication",
+      "events#authentication"
+    ]
+  },
+  "pagination": {
+    "style": "page_token",
+    "token_param": "page_token",
+    "next_token_field": "pagination.next_page_token",
+    "records_field": "collection",
+    "evidence": [
+      "memberships#query-parameters",
+      "memberships#200",
+      "memberships#pagination",
+      "events#query-parameters",
+      "events#200",
+      "events#pagination"
+    ]
+  },
+  "rate_limit": {
+    "status_code": 429,
+    "reset_header": "X-RateLimit-Reset",
+    "retry_after_header": "Retry-After",
+    "evidence": [
+      "rate_limits#behavior-when-rate-limits-are-exceeded"
+    ]
+  },
+  "context": [
+    {
+      "name": "organization_uri",
+      "method": "GET",
+      "path": "https://api.calendly.com/users/me",
+      "extract": "resource.current_organization",
+      "required_scope": "users:read",
+      "evidence": [
+        "me#get-current-user",
+        "me#200",
+        "me#user"
+      ]
+    }
+  ],
+  "datasets": [
+    {
+      "dataset": "users",
+      "method": "GET",
+      "path": "https://api.calendly.com/organization_memberships",
+      "query": [
+        {
+          "param": "organization",
+          "value": "{organization_uri}",
+          "evidence": [
+            "memberships#list-organization-memberships",
+            "memberships#query-parameters"
+          ]
+        }
+      ],
+      "required_scope": "organizations:read",
+      "access_note": "This endpoint requires administrative permissions and returns all memberships for the specified organization.",
+      "fields": [
+        {
+          "output": "user_uri",
+          "source": "user.uri",
+          "evidence": [
+            "memberships#list-organization-memberships",
+            "memberships#200",
+            "memberships#organizationmembership",
+            "memberships#organizationmembershipuser"
+          ]
+        },
+        {
+          "output": "name",
+          "source": "user.name",
+          "evidence": [
+            "memberships#list-organization-memberships",
+            "memberships#200",
+            "memberships#organizationmembership",
+            "memberships#organizationmembershipuser"
+          ]
+        },
+        {
+          "output": "email",
+          "source": "user.email",
+          "evidence": [
+            "memberships#list-organization-memberships",
+            "memberships#200",
+            "memberships#organizationmembership",
+            "memberships#organizationmembershipuser"
+          ]
+        },
+        {
+          "output": "role",
+          "source": "role",
+          "evidence": [
+            "memberships#list-organization-memberships",
+            "memberships#200",
+            "memberships#organizationmembership"
+          ]
+        },
+        {
+          "output": "membership_created_at",
+          "source": "created_at",
+          "evidence": [
+            "memberships#list-organization-memberships",
+            "memberships#200",
+            "memberships#organizationmembership"
+          ]
+        },
+        {
+          "output": "timezone",
+          "source": "user.timezone",
+          "evidence": [
+            "memberships#list-organization-memberships",
+            "memberships#200",
+            "memberships#organizationmembership",
+            "memberships#organizationmembershipuser"
+          ]
+        }
+      ],
+      "evidence": [
+        "memberships#list-organization-memberships",
+        "memberships#query-parameters",
+        "memberships#200",
+        "memberships#organizationmembership",
+        "memberships#organizationmembershipuser"
+      ]
+    },
+    {
+      "dataset": "scheduled_events",
+      "method": "GET",
+      "path": "https://api.calendly.com/scheduled_events",
+      "query": [
+        {
+          "param": "organization",
+          "value": "{organization_uri}",
+          "evidence": [
+            "events#list-events",
+            "events#query-parameters"
+          ]
+        },
+        {
+          "param": "min_start_time",
+          "value": "{window_start}",
+          "evidence": [
+            "events#list-events",
+            "events#query-parameters"
+          ]
+        },
+        {
+          "param": "max_start_time",
+          "value": "{window_end}",
+          "evidence": [
+            "events#list-events",
+            "events#query-parameters"
+          ]
+        }
+      ],
+      "required_scope": "scheduled_events:read",
+      "access_note": "This endpoint requires organization administrator or owner privileges to retrieve events for the organization.",
+      "fields": [
+        {
+          "output": "event_uri",
+          "source": "uri",
+          "evidence": [
+            "events#list-events",
+            "events#200",
+            "events#event"
+          ]
+        },
+        {
+          "output": "name",
+          "source": "name",
+          "evidence": [
+            "events#list-events",
+            "events#200",
+            "events#event"
+          ]
+        },
+        {
+          "output": "status",
+          "source": "status",
+          "evidence": [
+            "events#list-events",
+            "events#200",
+            "events#event"
+          ]
+        },
+        {
+          "output": "start_time",
+          "source": "start_time",
+          "evidence": [
+            "events#list-events",
+            "events#200",
+            "events#event"
+          ]
+        },
+        {
+          "output": "end_time",
+          "source": "end_time",
+          "evidence": [
+            "events#list-events",
+            "events#200",
+            "events#event"
+          ]
+        },
+        {
+          "output": "host_user_uris",
+          "source": "event_memberships[].user",
+          "evidence": [
+            "events#list-events",
+            "events#200",
+            "events#event",
+            "events#eventeventmembershipsitems"
+          ]
+        },
+        {
+          "output": "event_type",
+          "source": "event_type",
+          "evidence": [
+            "events#list-events",
+            "events#200",
+            "events#event"
+          ]
+        },
+        {
+          "output": "invitees_active",
+          "source": "invitees_counter.active",
+          "evidence": [
+            "events#list-events",
+            "events#200",
+            "events#event",
+            "events#eventinviteescounter"
+          ]
+        },
+        {
+          "output": "created_at",
+          "source": "created_at",
+          "evidence": [
+            "events#list-events",
+            "events#200",
+            "events#event"
+          ]
+        }
+      ],
+      "evidence": [
+        "events#list-events",
+        "events#query-parameters",
+        "events#200",
+        "events#event",
+        "events#eventeventmembershipsitems",
+        "events#eventinviteescounter"
+      ]
+    }
+  ],
+  "unresolved": [],
+  "assumptions": [
+    "The 'current_organization' string field returned by GET /users/me is a valid organization URI that can be used for filtering.",
+    "The 'event_memberships' list in the 'scheduled_events' response contains the organizational users hosting the event, meeting the 'host_user_uris' requirement."
+  ]
+}

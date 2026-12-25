@@ -1,0 +1,45 @@
+{
+ "status": "output_received",
+ "error": null,
+ "provenance": {
+  "attempt_id": "20261216T204636Z-43ef71e2",
+  "mode": "live",
+  "kind": "generate",
+  "label": "Live Gemini",
+  "provider": "google-gemini-developer-api",
+  "provider_id": "gemini",
+  "provider_label": "Gemini",
+  "model_requested": "gemini-3.1-flash-lite",
+  "model_returned": "gemini-3.1-flash-lite",
+  "response_id": "rPgia9-DGrXn694Pp4_WwAg",
+  "finish_reason": "STOP",
+  "usage": {
+   "promptTokenCount": 21773,
+   "candidatesTokenCount": 1605,
+   "totalTokenCount": 26849,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 21773
+    }
+   ],
+   "thoughtsTokenCount": 3471,
+   "serviceTier": "standard"
+  },
+  "created_at": "2026-12-16T20:46:36+00:00",
+  "elapsed_s": 13.39,
+  "vendor": "slack",
+  "datasets": [
+   "users",
+   "channels"
+  ],
+  "prompt_version": "p4",
+  "evidence_chunks": 62,
+  "pack_hash": "501e4b79fcf32117f6e4ebcc0d0d0bd4a279aea97bf16d08b611d4139d0ab729",
+  "input_fingerprint": "2ac3d6dbaa32e3a2a2b95930d9d4d7fbdc7371df4bff660eb09b8a7ce474c6d0",
+  "artifact": "generations/20261216T204636Z-43ef71e2",
+  "tier": "Free Tier confirmed by operator for this key (not verifiable by the app)",
+  "output_sha256": "4ed00c92365862a342a3acfb4743bf4963e3281a0cd27fa27feec9a459349949",
+  "raw_response_sha256": "6093f406b8876841e700e1c69eaff6155638d02c102c48902c77864773e026fe"
+ }
+}

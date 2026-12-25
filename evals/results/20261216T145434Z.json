@@ -1,0 +1,38 @@
+{
+ "provider": "google-gemini-developer-api",
+ "model": "gemini-3.1-flash-lite",
+ "run_at": "20261216T145434Z",
+ "results": [
+  {
+   "case": "E1_both_datasets",
+   "datasets": [
+    "users",
+    "scheduled_events"
+   ],
+   "excluded_evidence": [],
+   "status": "pending",
+   "passed": null
+  },
+  {
+   "case": "E2_users_only",
+   "datasets": [
+    "users"
+   ],
+   "excluded_evidence": [],
+   "status": "pending",
+   "passed": null
+  },
+  {
+   "case": "E3_missing_user_fields_evidence",
+   "datasets": [
+    "users",
+    "scheduled_events"
+   ],
+   "excluded_evidence": [
+    "memberships#organizationmembershipuser"
+   ],
+   "status": "pending",
+   "passed": null
+  }
+ ]
+}

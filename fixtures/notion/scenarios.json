@@ -1,0 +1,126 @@
+{
+ "success": {
+  "label": "Normal responses",
+  "description": "Every request responds normally.",
+  "inject": []
+ },
+ "rate_limit_once": {
+  "label": "Simulated rate limit (recovers)",
+  "description": "Page 2 of the user list returns HTTP 429 once with Retry-After: 2.",
+  "inject": [
+   {
+    "route": "GET /users",
+    "calls": [
+     2
+    ],
+    "status": 429,
+    "headers": {
+     "Retry-After": "2"
+    },
+    "body": {
+     "object": "error",
+     "status": 429,
+     "code": "rate_limited",
+     "message": "You have been rate limited. Please try again in a few minutes.",
+     "additional_data": {
+      "rate_limit_reason": "public_api_request_rate_limit",
+      "retry_after": "2"
+     }
+    }
+   }
+  ]
+ },
+ "rate_limit_persistent": {
+  "label": "Simulated rate limit (persistent)",
+  "description": "The user list returns HTTP 429 from page 2 onward; the retry budget is exhausted and results are partial.",
+  "inject": [
+   {
+    "route": "GET /users",
+    "calls": "from:2",
+    "status": 429,
+    "headers": {
+     "Retry-After": "30"
+    },
+    "body": {
+     "object": "error",
+     "status": 429,
+     "code": "rate_limited",
+     "message": "You have been rate limited. Please try again in a few minutes.",
+     "additional_data": {
+      "rate_limit_reason": "public_api_request_rate_limit",
+      "retry_after": "30"
+     }
+    }
+   }
+  ]
+ },
+ "service_overload": {
+  "label": "Notion overloaded (persistent HTTP 529)",
+  "description": "The user list answers HTTP 529 'service_overload' from page 2 onward. Notion says to retry it like a 429; the retry budget runs out and page 1 is kept as a partial result.",
+  "inject": [
+   {
+    "route": "GET /users",
+    "calls": "from:2",
+    "status": 529,
+    "headers": {
+     "Retry-After": "30"
+    },
+    "body": {
+     "object": "error",
+     "status": 529,
+     "code": "service_overload",
+     "message": "Notion is temporarily overloaded."
+    }
+   }
+  ]
+ },
+ "missing_field": {
+  "label": "Record missing a required field",
+  "description": "One user record arrives without its type.",
+  "inject": [],
+  "mutate": [
+   {
+    "route": "GET /users",
+    "index": 4,
+    "delete": "type"
+   }
+  ]
+ },
+ "timeout": {
+  "label": "Vendor timeout (persistent)",
+  "description": "The user list times out from page 2 onward; page 1 is kept as a partial result.",
+  "inject": [
+   {
+    "route": "GET /users",
+    "calls": "from:2",
+    "raise": "timeout"
+   }
+  ]
+ },
+ "bad_json_shape": {
+  "label": "Unexpected response shape",
+  "description": "Page 2 of the user list is valid JSON but a list instead of an object.",
+  "inject": [
+   {
+    "route": "GET /users",
+    "calls": [
+     2
+    ],
+    "status": 200,
+    "raw_body": "[\"unexpected\"]"
+   }
+  ]
+ },
+ "duplicate_row": {
+  "label": "Duplicate row (same count)",
+  "description": "One user is returned twice and another is lost, so the count still matches.",
+  "inject": [],
+  "mutate": [
+   {
+    "route": "GET /users",
+    "index": 5,
+    "replace_with": 1
+   }
+  ]
+ }
+}

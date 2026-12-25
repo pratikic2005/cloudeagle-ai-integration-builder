@@ -1,0 +1,36 @@
+{
+ "status": "failed",
+ "error": {
+  "code": "timeout",
+  "message": "No complete answer from OpenRouter within 180 s.",
+  "action": "The host may still be working on it and may have used free quota. Nothing was retried: try again when ready, or pick the other model.",
+  "http_status": null
+ },
+ "provenance": {
+  "attempt_id": "20261216T175844Z-264f7fd6",
+  "mode": "live",
+  "kind": "generate",
+  "label": "Live Nemotron",
+  "provider": "openrouter-chat-completions",
+  "provider_id": "openrouter",
+  "provider_label": "Nemotron",
+  "model_requested": "nvidia/nemotron-3.5-super-vl:free",
+  "model_returned": null,
+  "response_id": null,
+  "finish_reason": null,
+  "usage": null,
+  "created_at": "2026-12-16T17:58:44+00:00",
+  "elapsed_s": 180,
+  "vendor": "calendly",
+  "datasets": [
+   "users",
+   "scheduled_events"
+  ],
+  "prompt_version": "p4",
+  "evidence_chunks": 122,
+  "pack_hash": "a2e82307b59d8d441eea8dbc8da94c93e2d2f1b0cf89071e0cce33e1645a2eb5",
+  "input_fingerprint": "6db8baae676e16238158ff065798d4cc748de18c65ab68f1f275fb82e82171cf",
+  "artifact": "generations/20261216T175844Z-264f7fd6",
+  "tier": "Free model on OpenRouter (id ends in :free); the app refuses non-free models unless explicitly allowed"
+ }
+}

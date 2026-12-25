@@ -1,0 +1,497 @@
+{
+ "vendor": "slack",
+ "method": "HTTPS GET of official per-page Markdown (<page>.md)",
+ "retrieved_at": "2026-12-16T20:17:24+00:00",
+ "pages": [
+  {
+   "key": "users_list",
+   "url": "https://docs.slack.dev/reference/methods/users.list.md",
+   "final_url": "https://docs.slack.dev/reference/methods/users.list.md",
+   "content_type": "text/markdown; charset=utf-8",
+   "bytes": 13072,
+   "sha256": "cf348b4a3d8889df3ab4a89fe36898eeae77ac141961d4c96e2aa304766d21b7",
+   "retrieved_at": "2026-12-16T20:17:24+00:00"
+  },
+  {
+   "key": "conversations_list",
+   "url": "https://docs.slack.dev/reference/methods/conversations.list.md",
+   "final_url": "https://docs.slack.dev/reference/methods/conversations.list.md",
+   "content_type": "text/markdown; charset=utf-8",
+   "bytes": 14185,
+   "sha256": "2fce394292578681ddc8393d462a6b9190bef73b59551c5c930c02a4eeb90a1b",
+   "retrieved_at": "2026-12-16T20:17:24+00:00"
+  },
+  {
+   "key": "team_info",
+   "url": "https://docs.slack.dev/reference/methods/team.info.md",
+   "final_url": "https://docs.slack.dev/reference/methods/team.info.md",
+   "content_type": "text/markdown; charset=utf-8",
+   "bytes": 10559,
+   "sha256": "96ec44ac5d98babc5dec7e31d7bf5b01161e4800cb2e34fc5bc226a376cdf99f",
+   "retrieved_at": "2026-12-16T20:17:24+00:00"
+  },
+  {
+   "key": "web_api",
+   "url": "https://docs.slack.dev/apis/web-api.md",
+   "final_url": "https://docs.slack.dev/apis/web-api.md",
+   "content_type": "text/markdown; charset=utf-8",
+   "bytes": 9599,
+   "sha256": "c85e668b2db2831752444a80d356770b48611ad4e3d9df8aad6531503f1ec61a",
+   "retrieved_at": "2026-12-16T20:17:24+00:00"
+  },
+  {
+   "key": "pagination",
+   "url": "https://docs.slack.dev/apis/web-api/pagination.md",
+   "final_url": "https://docs.slack.dev/apis/web-api/pagination.md",
+   "content_type": "text/markdown; charset=utf-8",
+   "bytes": 10882,
+   "sha256": "90aa9b30603c2078e10e6c2d2d63db54f54333efb5a7a9fef449bd03b7366376",
+   "retrieved_at": "2026-12-16T20:17:24+00:00"
+  },
+  {
+   "key": "rate_limits",
+   "url": "https://docs.slack.dev/apis/web-api/rate-limits.md",
+   "final_url": "https://docs.slack.dev/apis/web-api/rate-limits.md",
+   "content_type": "text/markdown; charset=utf-8",
+   "bytes": 11657,
+   "sha256": "e8d58689384afbf38ca54b8dc4012cca721122b826d3c9a9a3924774878ee6e8",
+   "retrieved_at": "2026-12-16T20:17:24+00:00"
+  }
+ ],
+ "chunks": [
+  {
+   "id": "users_list#users-list-method",
+   "doc": "users_list",
+   "url": "https://docs.slack.dev/reference/methods/users.list.md",
+   "heading": "users.list method",
+   "text": "# users.list method\nDocsCall generator"
+  },
+  {
+   "id": "users_list#facts-facts",
+   "doc": "users_list",
+   "url": "https://docs.slack.dev/reference/methods/users.list.md",
+   "heading": "Facts {#facts}",
+   "text": "## Facts {#facts}\n**Description**Lists all users in a Slack team.\n\n**Method Access**\n\n**HTTP**\n\n```\nGET https://slack.com/api/users.list\n```\n\n**Slack CLI**\n\n[![slack-cli](https://docs.slack.dev/img/logos/slack-cli.png)](/tools/slack-cli)\n\n```\nslack api users.list\n```\n\n**JavaScript**\n\n[![bolt-js](https://docs.slack.dev/img/logos/bolt-js-logo.svg)](/tools/bolt-js)\n\n```\napp.client.users.list\n```\n\n**Python**\n\n[![bolt-py](https://docs.slack.dev/img/logos/bolt-py-logo.svg)](/tools/bolt-python)\n\n```\napp.client.users_list\n```\n\n**Java**\n\n[![bolt-java](https://docs.slack.dev/img/logos/bolt-java-logo.svg)](/tools/java-slack-sdk/guides/getting-started-with-bolt)\n\n```\napp.client().usersList\n```\n\n**Scopes**\n\nBot token:\n\n[`users:read`](https://docs.slack.dev/reference/scopes/users.read.md)\n\nUser token:\n\n[`users:read`](https://docs.slack.dev/reference/scopes/users.read.md)\n\n**Content types**\n\n`application/x-www-form-urlencoded`\n\n**Rate Limits**[Tier 2: 20+ per minute](https://docs.slack.dev/apis/web-api/rate-limits.md)"
+  },
+  {
+   "id": "users_list#arguments-arguments",
+   "doc": "users_list",
+   "url": "https://docs.slack.dev/reference/methods/users.list.md",
+   "heading": "Arguments {#arguments}",
+   "text": "## Arguments {#arguments}\n"
+  },
+  {
+   "id": "users_list#required-arguments",
+   "doc": "users_list",
+   "url": "https://docs.slack.dev/reference/methods/users.list.md",
+   "heading": "Required arguments",
+   "text": "### Required arguments\n**`token`**`string`Required\n\nAuthentication token bearing required scopes. Tokens should be passed as an HTTP Authorization header or alternatively, as a POST parameter.\n\n_Example:_ `xxxx-xxxxxxxxx-xxxx`"
+  },
+  {
+   "id": "users_list#optional-arguments",
+   "doc": "users_list",
+   "url": "https://docs.slack.dev/reference/methods/users.list.md",
+   "heading": "Optional arguments",
+   "text": "### Optional arguments\n**`cursor`**`string`Optional\n\nPaginate through collections of data by setting the `cursor` parameter to a `next_cursor` attribute returned by a previous request's `response_metadata`. Default value fetches the first \"page\" of the collection. See [pagination](https://docs.slack.dev/apis/web-api/pagination.md) for more detail.\n\n_Example:_ `dXNlcjpVMDYxTkZUVDI=`\n\n**`include_locale`**`boolean`Optional\n\nSet this to `true` to receive the locale for users. Defaults to `false`\n\n**`limit`**`number`Optional\n\nThe maximum number of items to return. Fewer than the requested number of items may be returned, even if the end of the users list hasn't been reached. Providing no `limit` value will result in Slack attempting to deliver you the entire result set. If the collection is too large you may experience `limit_required` or HTTP 500 errors.\n\n0\n\n_Example:_ `20`\n\n**`team_id`**`string`Optional\n\nencoded team id to list users in, required if org token is used"
+  },
+  {
+   "id": "users_list#usage-info-usage-info",
+   "doc": "users_list",
+   "url": "https://docs.slack.dev/reference/methods/users.list.md",
+   "heading": "Usage info {#usage-info}",
+   "text": "## Usage info {#usage-info}\nThis method returns a list of all users in the workspace. This includes both invited users and deleted/deactivated users.\n\nThe `team_id` is only relevant when using an org-level token. This field will be ignored if the API call is sent using a workspace-level token.\n\n* * *"
+  },
+  {
+   "id": "users_list#response-response",
+   "doc": "users_list",
+   "url": "https://docs.slack.dev/reference/methods/users.list.md",
+   "heading": "Response {#response}",
+   "text": "## Response {#response}\n#### Typical success response\n\n```json\n{\n  \"ok\": true,\n  \"members\": [\n    {\n      \"id\": \"W012A3CDE\",\n      \"team_id\": \"T012AB3C4\",\n      \"name\": \"spengler\",\n      \"deleted\": false,\n      \"color\": \"9f69e7\",\n      \"real_name\": \"spengler\",\n      \"tz\": \"America/Los_Angeles\",\n      \"tz_label\": \"Pacific Daylight Time\",\n      \"tz_offset\": -25200,\n      \"profile\": {\n        \"avatar_hash\": \"ge3b51ca72de\",\n        \"status_text\": \"Print is dead\",\n        \"status_emoji\": \":books:\",\n        \"real_name\": \"Egon Spengler\",\n        \"display_name\": \"spengler\",\n        \"real_name_normalized\": \"Egon Spengler\",\n        \"display_name_normalized\": \"spengler\",\n        \"email\": \"spengler@ghostbusters.example.com\",\n        \"image_24\": \"https://.../avatar/e3b51ca72dee4ef87916ae2b9240df50.jpg\",\n        \"image_32\": \"https://.../avatar/e3b51ca72dee4ef87916ae2b9240df50.jpg\",\n        \"image_48\": \"https://.../avatar/e3b51ca72dee4ef87916ae2b9240df50.jpg\",\n        \"image_72\": \"https://.../avatar/e3b51ca72dee4ef87916ae2b9240df50.jpg\",\n        \"image_192\": \"https://.../avatar/e3b51ca72dee4ef87916ae2b9240df50.jpg\",\n        \"image_512\": \"https://.../avatar/e3b51ca72dee4ef87916ae2b9240df50.jpg\",\n        \"team\": \"T012AB3C4\"\n      },\n      \"is_admin\": true,\n      \"is_owner\": false,\n      \"is_primary_owner\": false,\n      \"is_restricted\": false,\n      \"is_ultra_restricted\": false,\n      \"is_bot\": false,\n      \"updated\": 1502138686,\n      \"is_app_user\": false,\n      \"has_2fa\": false\n    },\n    {\n      \"id\": \"W07QCRPA4\",\n      \"team_id\": \"T0G9PQBBK\",\n      \"name\": \"glinda\",\n      \"deleted\": false,\n      \"color\": \"9f69e7\",\n      \"real_name\": \"Glinda Southgood\",\n      \"tz\": \"America/Los_Angeles\",\n      \"tz_label\": \"Pacific Daylight Time\",\n      \"tz_offset\": -25200,\n      \"profile\": {\n        \"avatar_hash\": \"8fbdd10b41c6\",\n        \"image_24\": \"https://a.slack-edge.com...png\",\n        \"image_32\": \"https://a.slack-edge.com...png\",\n        \"image_48\": \"https://a.slack-edge.com...png\",\n        \"image_72\": \"https://a.slack-edge.com...png\",\n        \"image_192\": \"https://a.slack-edge.com...png\",\n        \"image_512\": \"https://a.slack-edge.com...png\",\n        \"image_1024\": \"https://a.slack-edge.com...png\",\n        \"image_original\": \"https://a.slack-edge.com...png\",\n        \"first_name\": \"Glinda\",\n        \"last_name\": \"Southgood\",\n        \"title\": \"Glinda the Good\",\n        \"phone\": \"\",\n        \"skype\": \"\",\n        \"real_name\": \"Glinda Southgood\",\n        \"real_name_normalized\": \"Glinda Southgood\",\n        \"display_name\": \"Glinda the Fairly Good\",\n        \"display_name_normalized\": \"Glinda the Fairly Good\",\n        \"email\": \"glenda@south.oz.coven\"\n      },\n      \"is_admin\": true,\n      \"is_owner\": false,\n      \"is_primary_owner\": false,\n      \"is_restricted\": false,\n      \"is_ultra_restricted\": false,\n      \"is_bot\": false,\n      \"updated\": 1480527098,\n      \"has_2fa\": false\n    }\n  ],\n  \"cache_ts\": 1498777272,\n  \"response_metadata\": {\n    \"next_cursor\": \"dXNlcjpVMEc5V0ZYTlo=\"\n  }\n}\n```\n\n#### Typical error response\n\n```json\n{\n  \"ok\": false,\n  \"error\": \"invalid_cursor\"\n}\n```\n\nReturns a list of [paginated](https://docs.slack.dev/apis/web-api/pagination.md) [user objects](https://docs.slack.dev/reference/objects/user-object.md), in no particular order."
+  },
+  {
+   "id": "users_list#profile-profile",
+   "doc": "users_list",
+   "url": "https://docs.slack.dev/reference/methods/users.list.md",
+   "heading": "Profile {#profile}",
+   "text": "## Profile {#profile}\nThe profile hash contains as much information as the user has supplied in the default profile fields: `first_name`, `last_name`, `real_name`, `email`, `skype`, and the `image_*` fields. Data that has not been supplied may not be present at all, may be null or may contain an empty string (`\"\"`).\n\nA user's custom profile fields may be discovered using [`users.profile.get`](https://docs.slack.dev/reference/methods/users.profile.get.md)."
+  },
+  {
+   "id": "users_list#email-addresses-email-addresses",
+   "doc": "users_list",
+   "url": "https://docs.slack.dev/reference/methods/users.list.md",
+   "heading": "Email addresses {#email-addresses}",
+   "text": "## Email addresses {#email-addresses}\nAccessing Email Addresses\n\nThe [`users:read.email`](https://docs.slack.dev/reference/scopes/users.read.email.md) OAuth scope is now required to access the `email` field in user objects returned by the [`users.list`](https://docs.slack.dev/reference/methods/users.list.md) and [`users.info`](https://docs.slack.dev/reference/methods/users.info.md) web API methods. [`users:read`](https://docs.slack.dev/reference/scopes/users.read.md) is no longer a sufficient scope for this data field. [Learn more](https://docs.slack.dev/changelog/2017-04-narrowing-email-access.md).\n\nApps created after January 4th, 2017 must request _both_ the `users:read` and `users:read.email` OAuth permission scopes when using the [OAuth app installation flow](https://docs.slack.dev/authentication/installing-with-oauth.md) to enable access to the `email` field of user objects returned by this method."
+  },
+  {
+   "id": "users_list#pagination-pagination",
+   "doc": "users_list",
+   "url": "https://docs.slack.dev/reference/methods/users.list.md",
+   "heading": "Pagination {#pagination}",
+   "text": "### Pagination {#pagination}\nThis method uses cursor-based pagination to make it easier to incrementally collect information. To begin pagination, specify a `limit` value under `1000`. We recommend no more than `200` results at a time.\n\nResponses will include a top-level `response_metadata` attribute containing a `next_cursor` value. By using this value as a `cursor` parameter in a subsequent request, along with `limit`, you may navigate through the collection page by virtual page.\n\nSee [pagination](https://docs.slack.dev/apis/web-api/pagination.md) for more information."
+  },
+  {
+   "id": "users_list#presence-presence",
+   "doc": "users_list",
+   "url": "https://docs.slack.dev/reference/methods/users.list.md",
+   "heading": "Presence {#presence}",
+   "text": "## Presence {#presence}\nRetrieving a workspace's presence with this method is now deprecated. Use [`users.getPresence`](https://docs.slack.dev/reference/methods/users.getpresence.md) or [presence subscriptions](https://docs.slack.dev/apis/web-api/user-presence-and-status.md#subscriptions) instead."
+  },
+  {
+   "id": "users_list#errors-errors",
+   "doc": "users_list",
+   "url": "https://docs.slack.dev/reference/methods/users.list.md",
+   "heading": "Errors {#errors}",
+   "text": "## Errors {#errors}\nThis table lists the expected errors that this method could return. However, other errors can be returned in the case where the service is down or other unexpected factors affect processing. Callers should always check the value of the `ok` parameter in the response.\n\nError\n\nDescription\n\n`access_denied`\n\nAccess to a resource specified in the request is denied.\n\n`accesslimited`\n\nAccess to this method is limited on the current network\n\n`account_inactive`\n\nAuthentication token is for a deleted user or workspace when using a `bot` token.\n\n`deprecated_endpoint`\n\nThe endpoint has been deprecated.\n\n`ekm_access_denied`\n\nAdministrators have suspended the ability to post a message.\n\n`enterprise_is_restricted`\n\nThe method cannot be called from an Enterprise.\n\n`fatal_error`\n\nThe server could not complete your operation(s) without encountering a catastrophic error. It's possible some aspect of the operation succeeded before the error was raised.\n\n`internal_error`\n\nThe server could not complete your operation(s) without encountering an error, likely due to a transient issue on our end. It's possible some aspect of the operation succeeded before the error was raised.\n\n`invalid_arg_name`\n\nThe method was passed an argument whose name falls outside the bounds of accepted or expected values. This includes very long names and names with non-alphanumeric characters other than `_`. If you get this error, it is typically an indication that you have made a _very_ malformed API call.\n\n`invalid_arguments`\n\nThe method was called with invalid arguments.\n\n`invalid_array_arg`\n\nThe method was passed an array as an argument. Please only input valid strings.\n\n`invalid_auth`\n\nSome aspect of authentication cannot be validated. Either the provided token is invalid or the request originates from an IP address disallowed from making the request.\n\n`invalid_charset`\n\nThe method was called via a `POST` request, but the `charset` specified in the `Content-Type` header was invalid. Valid charset names are: `utf-8` `iso-8859-1`.\n\n`invalid_cursor`\n\nValue passed for `cursor` was not valid or is no longer valid.\n\n`invalid_form_data`\n\nThe method was called via a `POST` request with `Content-Type` `application/x-www-form-urlencoded` or `multipart/form-data`, but the form data was either missing or syntactically invalid.\n\n`invalid_post_type`\n\nThe method was called via a `POST` request, but the specified `Content-Type` was invalid. Valid types are: `application/json` `application/x-www-form-urlencoded` `multipart/form-data` `text/plain`.\n\n`limit_required`\n\nFor large teams a limit is required.\n\n`method_deprecated`\n\nThe method has been deprecated.\n\n`missing_argument`\n\nA required argument is missing.\n\n`missing_post_type`\n\nThe method was called via a `POST` request and included a data payload, but the request did not include a `Content-Type` header.\n\n`missing_scope`\n\nThe token used is not granted the specific scope permissions required to complete this request.\n\n`no_permission`\n\nThe workspace token used in this request does not have the permissions necessary to complete the request. Make sure your app is a member of the conversation it's attempting to post a message to.\n\n`not_allowed_token_type`\n\nThe token type used in this request is not allowed.\n\n`not_authed`\n\nNo authentication token provided.\n\n`org_login_required`\n\nThe workspace is undergoing an enterprise migration and will not be available until migration is complete.\n\n`ratelimited`\n\nThe request has been ratelimited. Refer to the `Retry-After` header for when to retry the request.\n\n`request_timeout`\n\nThe method was called via a `POST` request, but the `POST` data was either missing or truncated.\n\n`service_unavailable`\n\nThe service is temporarily unavailable\n\n`team_access_not_granted`\n\nThe token used is not granted the specific workspace access required to complete this request.\n\n`team_added_to_org`\n\nThe workspace associated with your request is currently undergoing migration to an Enterprise Organization. Web API and other platform operations will be intermittently unavailable until the transition is complete.\n\n`token_expired`\n\nAuthentication token has expired\n\n`token_revoked`\n\nAuthentication token is for a deleted user or workspace or the app has been removed when using a `user` token.\n\n`two_factor_setup_required`\n\nTwo factor setup is required."
+  },
+  {
+   "id": "conversations_list#conversations-list-method",
+   "doc": "conversations_list",
+   "url": "https://docs.slack.dev/reference/methods/conversations.list.md",
+   "heading": "conversations.list method",
+   "text": "# conversations.list method\nDocsCall generator"
+  },
+  {
+   "id": "conversations_list#facts-facts",
+   "doc": "conversations_list",
+   "url": "https://docs.slack.dev/reference/methods/conversations.list.md",
+   "heading": "Facts {#facts}",
+   "text": "## Facts {#facts}\n**Description**Lists all channels in a Slack team.\n\n**Method Access**\n\n**HTTP**\n\n```\nGET https://slack.com/api/conversations.list\n```\n\n**Slack CLI**\n\n[![slack-cli](https://docs.slack.dev/img/logos/slack-cli.png)](/tools/slack-cli)\n\n```\nslack api conversations.list\n```\n\n**JavaScript**\n\n[![bolt-js](https://docs.slack.dev/img/logos/bolt-js-logo.svg)](/tools/bolt-js)\n\n```\napp.client.conversations.list\n```\n\n**Python**\n\n[![bolt-py](https://docs.slack.dev/img/logos/bolt-py-logo.svg)](/tools/bolt-python)\n\n```\napp.client.conversations_list\n```\n\n**Java**\n\n[![bolt-java](https://docs.slack.dev/img/logos/bolt-java-logo.svg)](/tools/java-slack-sdk/guides/getting-started-with-bolt)\n\n```\napp.client().conversationsList\n```\n\n**Scopes**\n\nBot token:\n\n[`channels:read`](https://docs.slack.dev/reference/scopes/channels.read.md)[`groups:read`](https://docs.slack.dev/reference/scopes/groups.read.md)[`im:read`](https://docs.slack.dev/reference/scopes/im.read.md)[`mpim:read`](https://docs.slack.dev/reference/scopes/mpim.read.md)\n\nUser token:\n\n[`channels:read`](https://docs.slack.dev/reference/scopes/channels.read.md)[`groups:read`](https://docs.slack.dev/reference/scopes/groups.read.md)[`im:read`](https://docs.slack.dev/reference/scopes/im.read.md)[`mpim:read`](https://docs.slack.dev/reference/scopes/mpim.read.md)\n\n**Content types**\n\n`application/x-www-form-urlencoded`\n\n**Rate Limits**[Tier 2: 20+ per minute](https://docs.slack.dev/apis/web-api/rate-limits.md)"
+  },
+  {
+   "id": "conversations_list#arguments-arguments",
+   "doc": "conversations_list",
+   "url": "https://docs.slack.dev/reference/methods/conversations.list.md",
+   "heading": "Arguments {#arguments}",
+   "text": "## Arguments {#arguments}\n"
+  },
+  {
+   "id": "conversations_list#required-arguments",
+   "doc": "conversations_list",
+   "url": "https://docs.slack.dev/reference/methods/conversations.list.md",
+   "heading": "Required arguments",
+   "text": "### Required arguments\n**`token`**`string`Required\n\nAuthentication token bearing required scopes. Tokens should be passed as an HTTP Authorization header or alternatively, as a POST parameter.\n\n_Example:_ `xxxx-xxxxxxxxx-xxxx`"
+  },
+  {
+   "id": "conversations_list#optional-arguments",
+   "doc": "conversations_list",
+   "url": "https://docs.slack.dev/reference/methods/conversations.list.md",
+   "heading": "Optional arguments",
+   "text": "### Optional arguments\n**`cursor`**`string`Optional\n\nPaginate through collections of data by setting the `cursor` parameter to a `next_cursor` attribute returned by a previous request's `response_metadata`. Default value fetches the first \"page\" of the collection. See [pagination](https://docs.slack.dev/apis/web-api/pagination.md) for more detail.\n\n_Example:_ `dXNlcjpVMDYxTkZUVDI=`\n\n**`exclude_archived`**`boolean`Optional\n\nSet to `true` to exclude archived channels from the list.\n\n_Default:_ `false`\n\n_Example:_ `true`\n\n**`limit`**`number`Optional\n\nThe maximum number of items to return. Fewer than the requested number of items may be returned, even if the end of the list hasn't been reached. Must be an integer under 1000.\n\n_Default:_ `100`\n\n_Example:_ `20`\n\n**`team_id`**`string`Optional\n\nencoded team id to list channels in, required if token belongs to org-wide app\n\n**`types`**`string`Optional\n\nMix and match channel types by providing a comma-separated list of any combination of `public_channel`, `private_channel`, `mpim`, `im`\n\n_Default:_ `public_channel`\n\n_Example:_ `public_channel,private_channel`"
+  },
+  {
+   "id": "conversations_list#usage-info-usage-info",
+   "doc": "conversations_list",
+   "url": "https://docs.slack.dev/reference/methods/conversations.list.md",
+   "heading": "Usage info {#usage-info}",
+   "text": "## Usage info {#usage-info}\nThis [Conversations API](https://docs.slack.dev/apis/web-api/using-the-conversations-api.md) method returns a list of all [channel-like conversations](https://docs.slack.dev/reference/objects/conversation-object.md) in a workspace. The \"channels\" returned depend on what the calling token has access to and the directives placed in the `types` parameter.\n\nThe `team_id` is only relevant when using an org-level token. This field will be ignored if the API call is sent using a workspace-level token. When paginating, any filters used in the request are applied _after_ retrieving a virtual page's `limit`. For example, using `exclude_archived=true` when `limit=20` on a virtual page that would contain 15 archived channels will return you the virtual page with only `5` results. Additional results are available from the next `cursor` value.\n\n* * *"
+  },
+  {
+   "id": "conversations_list#response-response",
+   "doc": "conversations_list",
+   "url": "https://docs.slack.dev/reference/methods/conversations.list.md",
+   "heading": "Response {#response}",
+   "text": "## Response {#response}\n#### Typical success response with only public channels\n\n```json\n{\n  \"ok\": true,\n  \"channels\": [\n    {\n      \"id\": \"C012AB3CD\",\n      \"name\": \"general\",\n      \"is_channel\": true,\n      \"is_group\": false,\n      \"is_im\": false,\n      \"created\": 1449252889,\n      \"creator\": \"U012A3CDE\",\n      \"is_archived\": false,\n      \"is_general\": true,\n      \"unlinked\": 0,\n      \"name_normalized\": \"general\",\n      \"is_shared\": false,\n      \"is_ext_shared\": false,\n      \"is_org_shared\": false,\n      \"pending_shared\": [],\n      \"is_pending_ext_shared\": false,\n      \"is_member\": true,\n      \"is_private\": false,\n      \"is_mpim\": false,\n      \"updated\": 1678229664302,\n      \"topic\": {\n        \"value\": \"Company-wide announcements and work-based matters\",\n        \"creator\": \"\",\n        \"last_set\": 0\n      },\n      \"purpose\": {\n        \"value\": \"This channel is for team-wide communication and announcements. All team members are in this channel.\",\n        \"creator\": \"\",\n        \"last_set\": 0\n      },\n      \"previous_names\": [],\n      \"num_members\": 4\n    },\n    {\n      \"id\": \"C061EG9T2\",\n      \"name\": \"random\",\n      \"is_channel\": true,\n      \"is_group\": false,\n      \"is_im\": false,\n      \"created\": 1449252889,\n      \"creator\": \"U061F7AUR\",\n      \"is_archived\": false,\n      \"is_general\": false,\n      \"unlinked\": 0,\n      \"name_normalized\": \"random\",\n      \"is_shared\": false,\n      \"is_ext_shared\": false,\n      \"is_org_shared\": false,\n      \"pending_shared\": [],\n      \"is_pending_ext_shared\": false,\n      \"is_member\": true,\n      \"is_private\": false,\n      \"is_mpim\": false,\n      \"updated\": 1678229664302,\n      \"topic\": {\n        \"value\": \"Non-work banter and water cooler conversation\",\n        \"creator\": \"\",\n        \"last_set\": 0\n      },\n      \"purpose\": {\n        \"value\": \"A place for non-work-related flimflam, faffing, hodge-podge or jibber-jabber you'd prefer to keep out of more focused work-related channels.\",\n        \"creator\": \"\",\n        \"last_set\": 0\n      },\n      \"previous_names\": [],\n      \"num_members\": 4\n    }\n  ],\n  \"response_metadata\": {\n    \"next_cursor\": \"dGVhbTpDMDYxRkE1UEI=\"\n  }\n}\n```\n\n#### Example response when mixing different conversation types together, like im and mpim\n\n```json\n{\n  \"ok\": true,\n  \"channels\": [\n    {\n      \"id\": \"G0AKFJBEU\",\n      \"name\": \"mpdm-mr.banks--slactions-jackson--beforebot-1\",\n      \"is_channel\": false,\n      \"is_group\": true,\n      \"is_im\": false,\n      \"created\": 1493657761,\n      \"creator\": \"U061F7AUR\",\n      \"is_archived\": false,\n      \"is_general\": false,\n      \"unlinked\": 0,\n      \"name_normalized\": \"mpdm-mr.banks--slactions-jackson--beforebot-1\",\n      \"is_shared\": false,\n      \"is_ext_shared\": false,\n      \"is_org_shared\": false,\n      \"pending_shared\": [],\n      \"is_pending_ext_shared\": false,\n      \"is_member\": true,\n      \"is_private\": true,\n      \"is_mpim\": true,\n      \"is_open\": true,\n      \"updated\": 1678229664302,\n      \"topic\": {\n        \"value\": \"Group messaging\",\n        \"creator\": \"U061F7AUR\",\n        \"last_set\": 1493657761\n      },\n      \"purpose\": {\n        \"value\": \"Group messaging with: @mr.banks @slactions-jackson @beforebot\",\n        \"creator\": \"U061F7AUR\",\n        \"last_set\": 1493657761\n      },\n      \"priority\": 0\n    },\n    {\n      \"id\": \"D0C0F7S8Y\",\n      \"created\": 1498500348,\n      \"is_im\": true,\n      \"is_org_shared\": false,\n      \"user\": \"U0BS9U4SV\",\n      \"is_user_deleted\": false,\n      \"priority\": 0\n    },\n    {\n      \"id\": \"D0BSHH4AD\",\n      \"created\": 1498511030,\n      \"is_im\": true,\n      \"is_org_shared\": false,\n      \"user\": \"U0C0NS9HN\",\n      \"is_user_deleted\": false,\n      \"priority\": 0\n    }\n  ],\n  \"response_metadata\": {\n    \"next_cursor\": \"aW1faWQ6RDBCSDk1RExI\"\n  }\n}\n```\n\n#### Typical error response\n\n```json\n{\n  \"ok\": false,\n  \"error\": \"invalid_auth\"\n}\n```\n\nReturns a list of limited channel-like [conversation objects](https://docs.slack.dev/reference/objects/conversation-object.md). To get a full [conversation object](https://docs.slack.dev/reference/objects/conversation-object.md), call the [`conversations.info`](https://docs.slack.dev/reference/methods/conversations.info.md) method.\n\nUse [`conversations.members`](https://docs.slack.dev/reference/methods/conversations.members.md) to retrieve and traverse membership.\n\nSee [conversation object](https://docs.slack.dev/reference/objects/conversation-object.md) for more detail on returned fields.\n\nSome fields in the response, like `unread_count` and `unread_count_display`, are included for DM conversations only."
+  },
+  {
+   "id": "conversations_list#pagination-pagination",
+   "doc": "conversations_list",
+   "url": "https://docs.slack.dev/reference/methods/conversations.list.md",
+   "heading": "Pagination {#pagination}",
+   "text": "### Pagination {#pagination}\nThis method uses cursor-based pagination to make it easier to incrementally collect information. To begin pagination, specify a `limit` value under `1000`. We recommend no more than `200` results at a time.\n\nResponses will include a top-level `response_metadata` attribute containing a `next_cursor` value. By using this value as a `cursor` parameter in a subsequent request, along with `limit`, you may navigate through the collection page by virtual page.\n\nSee [pagination](https://docs.slack.dev/apis/web-api/pagination.md) for more information."
+  },
+  {
+   "id": "conversations_list#errors-errors",
+   "doc": "conversations_list",
+   "url": "https://docs.slack.dev/reference/methods/conversations.list.md",
+   "heading": "Errors {#errors}",
+   "text": "## Errors {#errors}\nThis table lists the expected errors that this method could return. However, other errors can be returned in the case where the service is down or other unexpected factors affect processing. Callers should always check the value of the `ok` parameter in the response.\n\nError\n\nDescription\n\n`access_denied`\n\nAccess to a resource specified in the request is denied.\n\n`accesslimited`\n\nAccess to this method is limited on the current network\n\n`account_inactive`\n\nAuthentication token is for a deleted user or workspace when using a `bot` token.\n\n`deprecated_endpoint`\n\nThe endpoint has been deprecated.\n\n`ekm_access_denied`\n\nAdministrators have suspended the ability to post a message.\n\n`enterprise_is_restricted`\n\nThe method cannot be called from an Enterprise.\n\n`fatal_error`\n\nThe server could not complete your operation(s) without encountering a catastrophic error. It's possible some aspect of the operation succeeded before the error was raised.\n\n`internal_error`\n\nThe server could not complete your operation(s) without encountering an error, likely due to a transient issue on our end. It's possible some aspect of the operation succeeded before the error was raised.\n\n`invalid_arg_name`\n\nThe method was passed an argument whose name falls outside the bounds of accepted or expected values. This includes very long names and names with non-alphanumeric characters other than `_`. If you get this error, it is typically an indication that you have made a _very_ malformed API call.\n\n`invalid_arguments`\n\nThe method was called with invalid arguments.\n\n`invalid_array_arg`\n\nThe method was passed an array as an argument. Please only input valid strings.\n\n`invalid_auth`\n\nSome aspect of authentication cannot be validated. Either the provided token is invalid or the request originates from an IP address disallowed from making the request.\n\n`invalid_charset`\n\nThe method was called via a `POST` request, but the `charset` specified in the `Content-Type` header was invalid. Valid charset names are: `utf-8` `iso-8859-1`.\n\n`invalid_cursor`\n\nValue passed for `cursor` was not valid or is no longer valid.\n\n`invalid_form_data`\n\nThe method was called via a `POST` request with `Content-Type` `application/x-www-form-urlencoded` or `multipart/form-data`, but the form data was either missing or syntactically invalid.\n\n`invalid_limit`\n\nValue passed for `limit` is not understood.\n\n`invalid_post_type`\n\nThe method was called via a `POST` request, but the specified `Content-Type` was invalid. Valid types are: `application/json` `application/x-www-form-urlencoded` `multipart/form-data` `text/plain`.\n\n`invalid_types`\n\nValue passed for `type` could not be used based on the method's capabilities or the permission scopes granted to the used token.\n\n`method_deprecated`\n\nThe method has been deprecated.\n\n`method_not_supported_for_channel_type`\n\nThis type of conversation cannot be used with this method.\n\n`missing_argument`\n\nA required argument is missing.\n\n`missing_post_type`\n\nThe method was called via a `POST` request and included a data payload, but the request did not include a `Content-Type` header.\n\n`missing_scope`\n\nThe calling token is not granted the necessary scopes to complete this operation.\n\n`no_permission`\n\nThe workspace token used in this request does not have the permissions necessary to complete the request. Make sure your app is a member of the conversation it's attempting to post a message to.\n\n`not_allowed_token_type`\n\nThe token type used in this request is not allowed.\n\n`not_authed`\n\nNo authentication token provided.\n\n`org_login_required`\n\nThe workspace is undergoing an enterprise migration and will not be available until migration is complete.\n\n`ratelimited`\n\nThe request has been ratelimited. Refer to the `Retry-After` header for when to retry the request.\n\n`request_timeout`\n\nThe method was called via a `POST` request, but the `POST` data was either missing or truncated.\n\n`service_unavailable`\n\nThe service is temporarily unavailable\n\n`team_access_not_granted`\n\nThe token used is not granted the specific workspace access required to complete this request.\n\n`team_added_to_org`\n\nThe workspace associated with your request is currently undergoing migration to an Enterprise Organization. Web API and other platform operations will be intermittently unavailable until the transition is complete.\n\n`token_expired`\n\nAuthentication token has expired\n\n`token_revoked`\n\nAuthentication token is for a deleted user or workspace or the app has been removed when using a `user` token.\n\n`two_factor_setup_required`\n\nTwo factor setup is required."
+  },
+  {
+   "id": "team_info#team-info-method",
+   "doc": "team_info",
+   "url": "https://docs.slack.dev/reference/methods/team.info.md",
+   "heading": "team.info method",
+   "text": "# team.info method\nDocsCall generator"
+  },
+  {
+   "id": "team_info#facts-facts",
+   "doc": "team_info",
+   "url": "https://docs.slack.dev/reference/methods/team.info.md",
+   "heading": "Facts {#facts}",
+   "text": "## Facts {#facts}\n**Description**Gets information about the current team.\n\n**Method Access**\n\n**HTTP**\n\n```\nGET https://slack.com/api/team.info\n```\n\n**Slack CLI**\n\n[![slack-cli](https://docs.slack.dev/img/logos/slack-cli.png)](/tools/slack-cli)\n\n```\nslack api team.info\n```\n\n**JavaScript**\n\n[![bolt-js](https://docs.slack.dev/img/logos/bolt-js-logo.svg)](/tools/bolt-js)\n\n```\napp.client.team.info\n```\n\n**Python**\n\n[![bolt-py](https://docs.slack.dev/img/logos/bolt-py-logo.svg)](/tools/bolt-python)\n\n```\napp.client.team_info\n```\n\n**Java**\n\n[![bolt-java](https://docs.slack.dev/img/logos/bolt-java-logo.svg)](/tools/java-slack-sdk/guides/getting-started-with-bolt)\n\n```\napp.client().teamInfo\n```\n\n**Scopes**\n\nBot token:\n\n[`team:read`](https://docs.slack.dev/reference/scopes/team.read.md)\n\nUser token:\n\n[`team:read`](https://docs.slack.dev/reference/scopes/team.read.md)\n\n**Content types**\n\n`application/x-www-form-urlencoded`\n\n`application/json`\n\n**Rate Limits**[Tier 3: 50+ per minute](https://docs.slack.dev/apis/web-api/rate-limits.md)"
+  },
+  {
+   "id": "team_info#arguments-arguments",
+   "doc": "team_info",
+   "url": "https://docs.slack.dev/reference/methods/team.info.md",
+   "heading": "Arguments {#arguments}",
+   "text": "## Arguments {#arguments}\n"
+  },
+  {
+   "id": "team_info#required-arguments",
+   "doc": "team_info",
+   "url": "https://docs.slack.dev/reference/methods/team.info.md",
+   "heading": "Required arguments",
+   "text": "### Required arguments\n**`token`**`string`Required\n\nAuthentication token bearing required scopes. Tokens should be passed as an HTTP Authorization header or alternatively, as a POST parameter.\n\n_Example:_ `xxxx-xxxxxxxxx-xxxx`"
+  },
+  {
+   "id": "team_info#optional-arguments",
+   "doc": "team_info",
+   "url": "https://docs.slack.dev/reference/methods/team.info.md",
+   "heading": "Optional arguments",
+   "text": "### Optional arguments\n**`domain`**`string`Optional\n\nQuery by domain instead of team (only when team is null). This only works for domains in the same enterprise as the querying team token. This also expects the domain to belong to a team and not the enterprise itself. This is the value set up for the 'Joining This Workspace' workspace setting. If it contains more than one domain, the field will contain multiple comma-separated domain values. If no domain is set, the field is empty.\n\n**`team`**`string`Optional\n\nTeam to get info about; if omitted, will return information about the current team.\n\n**`include_slackbot_availability`**`boolean`Optional\n\nInclude advisory Slackbot availability for the returned workspace or organization. Only applies to a single team in the caller's own workspace or organization; omitted for external teams. Does not guarantee individual eligibility, remaining usage, or access to a particular app.\n\n_Default:_ `false`"
+  },
+  {
+   "id": "team_info#usage-info-usage-info",
+   "doc": "team_info",
+   "url": "https://docs.slack.dev/reference/methods/team.info.md",
+   "heading": "Usage info {#usage-info}",
+   "text": "## Usage info {#usage-info}\nThis method provides information about your team."
+  },
+  {
+   "id": "team_info#check-slackbot-availability-slackbot-availability",
+   "doc": "team_info",
+   "url": "https://docs.slack.dev/reference/methods/team.info.md",
+   "heading": "Check Slackbot availability {#slackbot-availability}",
+   "text": "### Check Slackbot availability {#slackbot-availability}\nSet `include_slackbot_availability=true` to include the `team.slackbot_availability` response field. This option uses the existing [`team:read`](https://docs.slack.dev/reference/scopes/team.read.md) scope; installations without that scope must [reauthorize](https://docs.slack.dev/authentication/installing-with-oauth.md) before using this API method.\n\nThe field describes the workspace or organization returned by the request. The response includes the field only for your own workspace or organization, including a workspace selected by the `team` or `domain` parameter within your organization. External teams, including Slack Connect teams, omit the field.\n\nValue\n\nMeaning\n\n`available`\n\nThe workspace or organization normally has access to Slackbot.\n\n`restricted`\n\nAn admin has limited Slackbot access to certain people or workspaces.\n\n`unavailable`\n\nSlackbot is unavailable because of the plan, an admin setting, or another access restriction.\n\n`unknown`\n\nSlack could not determine availability. Do not treat this value as confirmation that Slackbot is unavailable.\n\nThis result is advisory. It does not guarantee individual eligibility, remaining usage, or access to a particular app; access checks when someone uses Slackbot still apply.\n\nIf you omit the option or set it to `false`, the response omits the field. The field is also omitted from bulk responses.\n\nFor installation-time guidance, see the [Slackbot availability warning in the OAuth response](https://docs.slack.dev/reference/methods/oauth.v2.access.md#slackbot-availability).\n\n* * *"
+  },
+  {
+   "id": "team_info#response-response",
+   "doc": "team_info",
+   "url": "https://docs.slack.dev/reference/methods/team.info.md",
+   "heading": "Response {#response}",
+   "text": "## Response {#response}\n#### Typical success response\n\n```json\n{\n  \"ok\": true,\n  \"team\": {\n    \"id\": \"T12345\",\n    \"name\": \"My Team\",\n    \"domain\": \"example\",\n    \"email_domain\": \"example.com\",\n    \"icon\": {\n      \"image_34\": \"https://...\",\n      \"image_44\": \"https://...\",\n      \"image_68\": \"https://...\",\n      \"image_88\": \"https://...\",\n      \"image_102\": \"https://...\",\n      \"image_132\": \"https://...\",\n      \"image_default\": true\n    },\n    \"enterprise_id\": \"E1234A12AB\",\n    \"enterprise_name\": \"Umbrella Corporation\"\n  }\n}\n```\n\n#### Success response when requesting advisory Slackbot availability for your own workspace.\n\n```json\n{\n  \"ok\": true,\n  \"team\": {\n    \"id\": \"T123ABC456\",\n    \"name\": \"Example workspace\",\n    \"domain\": \"example\",\n    \"slackbot_availability\": \"available\"\n  }\n}\n```\n\n#### Typical error response\n\n```json\n{\n  \"ok\": false,\n  \"error\": \"invalid_auth\"\n}\n```"
+  },
+  {
+   "id": "team_info#team-icon-team-icon",
+   "doc": "team_info",
+   "url": "https://docs.slack.dev/reference/methods/team.info.md",
+   "heading": "Team Icon {#team-icon}",
+   "text": "## Team Icon {#team-icon}\nIf a team has not yet set a custom icon, the value of `team.icon.image_default` will be `true`.\n\nIf the team belongs to an [Enterprise organization](https://docs.slack.dev/enterprise.md), the `enterprise_id` and `enterprise_name` fields will indicate the owning enterprise organization."
+  },
+  {
+   "id": "team_info#errors-errors",
+   "doc": "team_info",
+   "url": "https://docs.slack.dev/reference/methods/team.info.md",
+   "heading": "Errors {#errors}",
+   "text": "## Errors {#errors}\nThis table lists the expected errors that this method could return. However, other errors can be returned in the case where the service is down or other unexpected factors affect processing. Callers should always check the value of the `ok` parameter in the response.\n\nError\n\nDescription\n\n`access_denied`\n\nAccess to a resource specified in the request is denied.\n\n`accesslimited`\n\nAccess to this method is limited on the current network\n\n`account_inactive`\n\nAuthentication token is for a deleted user or workspace when using a `bot` token.\n\n`deprecated_endpoint`\n\nThe endpoint has been deprecated.\n\n`ekm_access_denied`\n\nAdministrators have suspended the ability to post a message.\n\n`enterprise_is_restricted`\n\nThe method cannot be called from an Enterprise.\n\n`enterprise_not_found`\n\nThe `enterprise` was not found.\n\n`fail_to_get_teams_for_restricted_user`\n\nFailed to get teams for restricted user.\n\n`fatal_error`\n\nThe server could not complete your operation(s) without encountering a catastrophic error. It's possible some aspect of the operation succeeded before the error was raised.\n\n`internal_error`\n\nThe server could not complete your operation(s) without encountering an error, likely due to a transient issue on our end. It's possible some aspect of the operation succeeded before the error was raised.\n\n`invalid_arg_name`\n\nThe method was passed an argument whose name falls outside the bounds of accepted or expected values. This includes very long names and names with non-alphanumeric characters other than `_`. If you get this error, it is typically an indication that you have made a _very_ malformed API call.\n\n`invalid_arguments`\n\nThe method was called with invalid arguments.\n\n`invalid_array_arg`\n\nThe method was passed an array as an argument. Please only input valid strings.\n\n`invalid_auth`\n\nSome aspect of authentication cannot be validated. Either the provided token is invalid or the request originates from an IP address disallowed from making the request.\n\n`invalid_charset`\n\nThe method was called via a `POST` request, but the `charset` specified in the `Content-Type` header was invalid. Valid charset names are: `utf-8` `iso-8859-1`.\n\n`invalid_form_data`\n\nThe method was called via a `POST` request with `Content-Type` `application/x-www-form-urlencoded` or `multipart/form-data`, but the form data was either missing or syntactically invalid.\n\n`invalid_post_type`\n\nThe method was called via a `POST` request, but the specified `Content-Type` was invalid. Valid types are: `application/json` `application/x-www-form-urlencoded` `multipart/form-data` `text/plain`.\n\n`method_deprecated`\n\nThe method has been deprecated.\n\n`missing_argument`\n\nA required argument was not provided. The response's `arg` field names the missing argument. Arguments sent in a JSON body are ignored by methods that don't list `application/json` as a content type.\n\n`missing_post_type`\n\nThe method was called via a `POST` request and included a data payload, but the request did not include a `Content-Type` header.\n\n`missing_scope`\n\nThe token used is not granted the specific scope permissions required to complete this request.\n\n`missing_user`\n\nThe `user` was not found.\n\n`no_permission`\n\nThe workspace token used in this request does not have the permissions necessary to complete the request. Make sure your app is a member of the conversation it's attempting to post a message to.\n\n`not_allowed_token_type`\n\nThe token type used in this request is not allowed.\n\n`not_authed`\n\nNo authentication token provided.\n\n`org_login_required`\n\nThe workspace is undergoing an enterprise migration and will not be available until migration is complete.\n\n`org_not_found`\n\nThe `org` was not found.\n\n`ratelimited`\n\nThe request has been ratelimited. Refer to the `Retry-After` header for when to retry the request.\n\n`request_timeout`\n\nThe method was called via a `POST` request, but the `POST` data was either missing or truncated.\n\n`service_unavailable`\n\nThe service is temporarily unavailable\n\n`team_access_not_granted`\n\nThe token used is not granted the specific workspace access required to complete this request.\n\n`team_added_to_org`\n\nThe workspace associated with your request is currently undergoing migration to an Enterprise Organization. Web API and other platform operations will be intermittently unavailable until the transition is complete.\n\n`team_not_found`\n\nThe `team` was not found.\n\n`team_not_on_enterprise`\n\nCannot query team by domain because team is not on an enterprise.\n\n`token_expired`\n\nAuthentication token has expired\n\n`token_revoked`\n\nAuthentication token is for a deleted user or workspace or the app has been removed when using a `user` token.\n\n`two_factor_setup_required`\n\nTwo factor setup is required.\n\n`user_not_found`\n\nThe `user` was not found."
+  },
+  {
+   "id": "web_api#slack-web-api",
+   "doc": "web_api",
+   "url": "https://docs.slack.dev/apis/web-api.md",
+   "heading": "Slack Web API",
+   "text": "# Slack Web API\nThe Slack Web API is an interface for querying information _from_ and enacting change _in_ a Slack workspace.\n\nUse it for individual queries, or as part of a more complex tapestry of platform features in a Slack app.\n\n[Web API methods](https://docs.slack.dev/reference/methods.md)\n\n* * *"
+  },
+  {
+   "id": "web_api#basic-overview-basics",
+   "doc": "web_api",
+   "url": "https://docs.slack.dev/apis/web-api.md",
+   "heading": "Basic overview {#basics}",
+   "text": "## Basic overview {#basics}\n*   The Web API is a collection of [HTTP RPC-style methods](https://docs.slack.dev/reference/methods.md), all with URLs in the form `https://slack.com/api/METHOD_FAMILY.method`.\n*   While it's not a REST API, those familiar with REST should be at home with its foundations in HTTP.\n*   Use HTTPS, SSL, and TLS v1.2 or above when calling all methods. [Learn more about our SSL and TLS requirements](#ssl).\n*   Each method has a series of arguments informing the execution of your intentions.\n*   Pass arguments as:\n    *   GET querystring parameters,\n    *   POST parameters presented as `application/x-www-form-urlencoded`, or\n    *   a mix of both GET and POST parameters\n*   Don't send a request body with GET or HEAD requests. Starting February 17th, 2027, these requests return an HTTP `400` error (HTTP `403` once enforced at the CloudFront edge). [Learn more in the changelog entry](https://docs.slack.dev/changelog/2026-11-get-head-requests-with-body.md).\n*   [Most write methods](#posting_json) allow arguments with `application/json` attributes.\n*   Some methods, such as [`chat.postMessage`](https://docs.slack.dev/reference/methods/chat.postmessage.md) and [`dialog.open`](https://docs.slack.dev/reference/methods/dialog.open.md), feature arguments that accept an associative JSON array. However, these methods can be difficult to properly construct when using a `application/x-www-form-urlencoded` Content-type, so we strongly recommend using [JSON-encoded bodies](#posting_json) instead."
+  },
+  {
+   "id": "web_api#post-bodies-post-bodies",
+   "doc": "web_api",
+   "url": "https://docs.slack.dev/apis/web-api.md",
+   "heading": "POST bodies {#post-bodies}",
+   "text": "### POST bodies {#post-bodies}\nWhen sending a HTTP POST, you may present your arguments as either standard POST parameters, or you may use JSON instead.\n\n#### URL-encoded bodies {#url-encoded-bodies}\n\nWhen sending URL-encoded data, set your HTTP `Content-type` header to `application/x-www-form-urlencoded` and present your key/value pairs according to [RFC-3986](https://tools.ietf.org/html/rfc3986).\n\nFor example, a POST request to the [`conversations.create`](https://docs.slack.dev/reference/methods/conversations.create.md) method might look something like this:\n\n```http\nPOST /api/conversations.create\nContent-type: application/x-www-form-urlencoded\ntoken=xoxp-xxxxxxxxx-xxxx&name=something-urgent\n```\n\n#### JSON-encoded bodies {#posting_json}\n\nFor [write methods that support JSON](#posting_json), you may alternatively send your HTTP POST data as `Content-type: application/json`.\n\nThere are some ground rules:\n\n*   You must explicitly set the `Content-type` HTTP header to `application/json`. We won't interpret your POST body as such without it.\n*   You must transmit your `token` as a bearer token in the `Authorization` HTTP header.\n*   You cannot send your token as part of the query string or as an attribute in your posted JSON.\n*   Do not mix arguments between query string, URL-encoded POST body, and JSON attributes. Choose one approach per request.\n*   Providing an explicitly `null` value for an attribute will result in whichever default behavior is assigned to it.\n\nFor example, to send the same request above to the `conversations.create` method with a JSON POST body, send something like this:\n\n```http\nPOST /api/conversations.create\nContent-type: application/json\nAuthorization: Bearer xoxp-xxxxxxxxx-xxxx\n{\"name\":\"something-urgent\"}\n```\n\nNote how we present the token with the string `Bearer` pre-pended to it, indicating the [OAuth 2.0](https://docs.slack.dev/authentication.md) authentication scheme. Consult your favorite HTTP tool or library's manual for further detail on setting HTTP headers.\n\nHere's a more complicated example — posting a message with [menus](https://docs.slack.dev/legacy/legacy-messaging/legacy-adding-menus-to-messages.md) using [`chat.postMessage`](https://docs.slack.dev/reference/methods/chat.postmessage.md):\n\n```nohighlight\nPOST /api/chat.postMessage\nContent-type: application/json\nAuthorization: Bearer xoxp-xxxxxxxxx-xxxx\n{\"channel\":\"C123ABC456\",\"text\":\"I hope the tour went well, Mr. Wonka.\",\"attachments\":[{\"text\":\"Who wins the lifetime supply of chocolate?\",\"fallback\":\"You could be telling the computer exactly what it can do with a lifetime supply of chocolate.\",\"color\":\"#3AA3E3\",\"attachment_type\":\"default\",\"callback_id\":\"select_simple_1234\",\"actions\":[{\"name\":\"winners_list\",\"text\":\"Who should win?\",\"type\":\"select\",\"data_source\":\"users\"}]}]}\n```\n\nThe `attachments` argument is sent a straightforward JSON array.\n\nHere's how to do that with [cURL](https://curl.haxx.se/):\n\n```bash\n\ncurl -X POST -H 'Authorization: Bearer xoxb-1234-56789abcdefghijklmnop' \\\n-H 'Content-type: application/json' \\\n--data '{\"channel\":\"C123ABC456\",\"text\":\"I hope the tour went well, Mr. Wonka.\",\"attachments\": [{\"text\":\"Who wins the lifetime supply of chocolate?\",\"fallback\":\"You could be telling the computer exactly what it can do with a lifetime supply of chocolate.\",\"color\":\"#3AA3E3\",\"attachment_type\":\"default\",\"callback_id\":\"select_simple_1234\",\"actions\":[{\"name\":\"winners_list\",\"text\":\"Who should win?\",\"type\":\"select\",\"data_source\":\"users\"}]}]}' \\\nhttps://slack.com/api/chat.postMessage<\n\n```\n\n#### Errors specific to passing JSON {#JSON-errors}\n\nIf the posted JSON is invalid, you'll receive one of the following errors in response:\n\n*   `invalid_json`: The JSON you've included in your POST body cannot be parsed. This might be because it's actually not JSON, or perhaps you did not correctly set your HTTP `Content-type` header. Ensure your JSON attribute keys are strings wrapped with double-quote (`\"`) characters.\n*   `json_not_object`: We could understand that your code was JSON-like enough to parse it, but it's not actually a JSON hash of attribute key/value pairs. Perhaps you sent us an array, or just a string or a number.\n\nIn both cases, you'll need to revise your JSON or how you're transmitting your data to resolve the error condition."
+  },
+  {
+   "id": "web_api#evaluating-responses-responses",
+   "doc": "web_api",
+   "url": "https://docs.slack.dev/apis/web-api.md",
+   "heading": "Evaluating responses {#responses}",
+   "text": "## Evaluating responses {#responses}\nAll Web API responses contain a JSON object, which will always contain a top-level boolean property `ok` that indicates success or failure.\n\nFor failure results, the `error` property will contain a short machine-readable error code. In the case of problematic calls that could still be completed successfully, `ok` will be `true` and the `warning` property will contain a short machine-readable warning code (or comma-separated list of them, in the case of multiple warnings). See the following examples:\n\n```json\n{\n    \"ok\": true,\n    \"stuff\": \"This is good\"\n}\n```\n\n```json\n{\n    \"ok\": false,\n    \"error\": \"something_bad\"\n}\n```\n\n```json\n{\n    \"ok\": true,\n    \"warning\": \"something_problematic\",\n    \"stuff\": \"Your requested information\"\n}\n```\n\nOther properties are defined in the documentation for each relevant method. There's a lot of \"stuff\" to unpack, including [these types](https://docs.slack.dev/reference/objects.md) and other method or domain-specific curiosities."
+  },
+  {
+   "id": "web_api#authentication-authentication",
+   "doc": "web_api",
+   "url": "https://docs.slack.dev/apis/web-api.md",
+   "heading": "Authentication {#authentication}",
+   "text": "## Authentication {#authentication}\nAuthenticate your Web API requests by providing a [bearer token](https://docs.slack.dev/authentication/tokens.md), which identifies a single user or bot user relationship.\n\n[Register your application](https://api.slack.com/apps) with Slack to obtain credentials for use with our [OAuth 2.0](https://docs.slack.dev/authentication/installing-with-oauth.md) implementation, which allows you to negotiate tokens on behalf of users and workspaces.\n\nWe prefer tokens to be sent in the `Authorization` HTTP header of your outbound requests. However, you may also pass tokens in all Web API calls as a POST body parameter called `token`. Tokens cannot be sent as a query parameter.\n\nTreat tokens with care\n\nNever share tokens with other users or applications. Do not publish tokens in public code repositories. [Review token safety tips](https://docs.slack.dev/concepts/security.md)."
+  },
+  {
+   "id": "web_api#https-ssl-and-tls-ssl",
+   "doc": "web_api",
+   "url": "https://docs.slack.dev/apis/web-api.md",
+   "heading": "HTTPS, SSL, and TLS {#ssl}",
+   "text": "## HTTPS, SSL, and TLS {#ssl}\nSlack requires HTTPS, SSL, and TLS v1.2 or above. The platform and the Web API are governed by the same rules. [Learn more about our deprecation of early TLS versions](https://docs.slack.dev/changelog/2019-07-deprecate-early-tls-versions.md). Stay safe and secure.\n\nAll TLS connections must use the [SNI extension](https://en.wikipedia.org/wiki/Server_Name_Indication).\n\nSlack uses certificates issued by publicly trusted certificate authorities, including DigiCert, Let's Encrypt, and Amazon Trust Services. These certificates can be rotated or reissued by a different authority at any time without notice, and Slack doesn't support pinning certificates, intermediates, or certificate authorities. Rely on the default system trust store instead, so that a certificate rotation doesn't interrupt your app."
+  },
+  {
+   "id": "web_api#methods-methods",
+   "doc": "web_api",
+   "url": "https://docs.slack.dev/apis/web-api.md",
+   "heading": "Methods {#methods}",
+   "text": "## Methods {#methods}\nWith over 200 methods, surely there's one right for you. You can find them all in the [reference](https://docs.slack.dev/reference/methods.md), where you can filter by method family."
+  },
+  {
+   "id": "pagination#pagination",
+   "doc": "pagination",
+   "url": "https://docs.slack.dev/apis/web-api/pagination.md",
+   "heading": "Pagination",
+   "text": "# Pagination\nThroughout the Slack platform, you'll encounter collections of _things_. Lists of users. Arrays of channels. A pride of lion emoji.\n\nWhen you call an [API method](https://docs.slack.dev/reference/methods.md) to retrieve most of these collections, they're returned to you in portions. Check out more detail below on pagination in API methods, including how to use them and which methods follow the pattern.\n\nMost methods that support pagination use a cursor-based approach. However, some older methods use varied versions of pagination.\n\nThe individual documentation for each API method is your source of truth for which pattern the method follows."
+  },
+  {
+   "id": "pagination#cursor-based-pagination-cursors",
+   "doc": "pagination",
+   "url": "https://docs.slack.dev/apis/web-api/pagination.md",
+   "heading": "Cursor-based pagination {#cursors}",
+   "text": "## Cursor-based pagination {#cursors}\nFor larger collections like channel and user lists, Slack API methods return results using a cursor-based approach.\n\nCursors are like pointers. Pointers point at things: they reference a specific iota, a place in the list where your last request left off. They help avoid loading an entire set just to give you a slice.\n\nA cursor-paginated method returns two things: a portion of the total set of results, and a **cursor** that points to the next portion of the results.\n\nCursor-based pagination is spreading across the platform quickly and is mandatory on some methods.\n\nPlease paginate along with us."
+  },
+  {
+   "id": "pagination#just-the-facts-facts",
+   "doc": "pagination",
+   "url": "https://docs.slack.dev/apis/web-api/pagination.md",
+   "heading": "Just the facts {#facts}",
+   "text": "### Just the facts {#facts}\n*   Cursor-paginated methods accept `cursor` and `limit` parameters.\n*   If you don't pass a `cursor` parameter, but **do** pass a `limit` parameter, the default value retrieves the first portion (or \"page\") of results.\n*   Paginated responses include a top-level `response_metadata` object that includes a `next_cursor` _when there are additional results to be retrieved_.\n*   On your next call to the same method, set the `cursor` parameter equal to the `next_cursor` value you received on the last request to retrieve the next portion of the collection.\n*   An empty, null, or non-existent `next_cursor` in the response indicates no further results.\n*   The `limit` parameter sets a _maximum_ number of results to return per call.\n*   Provide sensible `limit` values. We recommend `100`\\-`200` results at a time.\n*   The `limit` parameter maximum is `1000` and subject to change and may vary per method.\n*   It's possible to receive _fewer_ results than your specified `limit`, even when there are additional results to retrieve. Avoid the temptation to check the size of results against the limit to conclude the results have been completely returned. Instead, check the `next_cursor` value in the `response_metadata` object to make sure that it's empty, null, or non-existent."
+  },
+  {
+   "id": "pagination#walkthrough-walkthrough",
+   "doc": "pagination",
+   "url": "https://docs.slack.dev/apis/web-api/pagination.md",
+   "heading": "Walkthrough {#walkthrough}",
+   "text": "### Walkthrough {#walkthrough}\nWhen accessing the first virtual page of a paginated collection — for instance making a [`users.list`](https://docs.slack.dev/reference/methods/users.list.md) request for the first time — you'll receive a `response_metadata` attribute containing a cursor for your next request.\n\nHere's an example request to `users.list`, where we limit our list of users to `2` users per \"page\", making it easier to test on a workspace with a low number of users.\n\n```http\nGET https://slack.com/api/users.list?limit=2\nAuthorization: Bearer xoxb-1234-5678-90123\n```\n\nIn return, we get our typical `users.list` response, limited to `2` results. Skip down to the bottom to see the `response_metadata`, containing cursor information on the next page of results.\n\n```json\n{\n    \"ok\": true,\n    \"members\": [\n        {\n            \"id\": \"USLACKBOT\",\n            \"team_id\": \"T0123ABC456\",\n            \"name\": \"slackbot\",\n            \"deleted\": false,\n            \"color\": \"757575\",\n            \"real_name\": \"slackbot\",\n            \"tz\": null,\n            \"tz_label\": \"Pacific Daylight Time\",\n            \"tz_offset\": -25200,\n            \"profile\": {\n                \"first_name\": \"slackbot\",\n                \"last_name\": \"\",\n                \"image_24\": \"https:\\/\\/a.slack-edge.com...png\",\n                \"image_32\": \"https:\\/\\/a.slack-edge.com...png\",\n                \"image_48\": \"https:\\/\\/a.slack-edge.com...png\",\n                \"image_72\": \"https:\\/\\/a.slack-edge.com...png\",\n                \"image_192\": \"https:\\/\\/a.slack-edge.com...png\",\n                \"image_512\": \"https:\\/\\/a.slack-edge.com...png\",\n                \"avatar_hash\": \"sv1444671949\",\n                \"always_active\": true,\n                \"real_name\": \"slackbot\",\n                \"real_name_normalized\": \"slackbot\",\n                \"fields\": null\n            },\n            \"is_admin\": false,\n            \"is_owner\": false,\n            \"is_primary_owner\": false,\n            \"is_restricted\": false,\n            \"is_ultra_restricted\": false,\n            \"is_bot\": false,\n            \"updated\": 0\n        },\n        {\n            \"id\": \"W0123ABC456\",\n            \"team_id\": \"T0123ABC456\",\n            \"name\": \"glinda\",\n            \"deleted\": false,\n            \"color\": \"9f69e7\",\n            \"real_name\": \"Glinda Southgood\",\n            \"tz\": \"America\\/Los_Angeles\",\n            \"tz_label\": \"Pacific Daylight Time\",\n            \"tz_offset\": -25200,\n            \"profile\": {\n                \"avatar_hash\": \"8fbdd10b41c6\",\n                \"image_24\": \"https:\\/\\/a.slack-edge.com...png\",\n                \"image_32\": \"https:\\/\\/a.slack-edge.com...png\",\n                \"image_48\": \"https:\\/\\/a.slack-edge.com...png\",\n                \"image_72\": \"https:\\/\\/a.slack-edge.com...png\",\n                \"image_192\": \"https:\\/\\/a.slack-edge.com...png\",\n                \"image_512\": \"https:\\/\\/a.slack-edge.com...png\",\n                \"image_1024\": \"https:\\/\\/a.slack-edge.com...png\",\n                \"image_original\": \"https:\\/\\/a.slack-edge.com...png\",\n                \"first_name\": \"Glinda\",\n                \"last_name\": \"Southgood\",\n                \"title\": \"Glinda the Good\",\n                \"phone\": \"\",\n                \"skype\": \"\",\n                \"real_name\": \"Glinda Southgood\",\n                \"real_name_normalized\": \"Glinda Southgood\",\n                \"email\": \"glenda@south.oz.coven\"\n            },\n            \"is_admin\": true,\n            \"is_owner\": true,\n            \"is_primary_owner\": true,\n            \"is_restricted\": false,\n            \"is_ultra_restricted\": false,\n            \"is_bot\": false,\n            \"updated\": 1480527098,\n            \"has_2fa\": false\n        }\n    ],\n    \"cache_ts\": 1498777272,\n    \"response_metadata\": {\n        \"next_cursor\": \"dXNlcjpVMEc5V0ZYTlo=\"\n    }\n}\n```\n\nWithin `response_metadata` you'll note `next_cursor`, a string pointing at the next page of results. To retrieve the next page of results, provide this value as the `cursor` parameter to the paginated method.\n\nCursor strings typically end with the `=` character\n\nWhen presenting this value as a URL or POST parameter, it _must_ be encoded as `%3D`.\n\nWe issue our request for the next page of no more than 2 results like this:\n\n```http\nGET https://slack.com/api/users.list?limit=2&cursor=dXNlcjpVMEc5V0ZYTlo%3D\nAuthorization: Bearer xoxb-1234-5678-90123\n```\n\nAnd (_spoiler alert_): we only get one result back. This workspace actually only has three users. We've reached the end of our pagination journey and there are no more results to retrieve. Our `next_cursor` becomes but an empty string:\n\n```json\n{\n    \"ok\": true\n    \"members\": [\n        // that one last member\n    ],\n    \"cache_ts\": 1498777272,\n    \"response_metadata\": {\n        \"next_cursor\": \"\"\n    }\n}\n```\n\nYou'll know that there are no further results to retrieve when a `next_cursor` field contains an empty string (`\"\"`). You're not even paginating at all if you receive no `response_metadata` or its `next_cursor` value.\n\nCursors expire and are meant to be used within a reasonable amount of time. You should have no trouble pausing between [rate limiting](https://docs.slack.dev/apis/web-api/rate-limits.md) windows, but do not persist cursors for hours or days.\n\nEnhanced rate limiting conditions are provided when using cursor-based pagination."
+  },
+  {
+   "id": "pagination#error-conditions-errors",
+   "doc": "pagination",
+   "url": "https://docs.slack.dev/apis/web-api/pagination.md",
+   "heading": "Error conditions {#errors}",
+   "text": "### Error conditions {#errors}\nCurrently, the only error specific to pagination that you might encounter is:\n\n*   `invalid_cursor` - Returned when navigating a paginated collection and providing a `cursor` value that just does not compute — either it's gibberish, somehow encoded wrong, or of too great a vintage.\n\nInvalid `limit` values are currently magically adjusted to something sensible. We recommend providing reasonable values for best results, as with most parameters."
+  },
+  {
+   "id": "pagination#methods-supporting-cursor-based-pagination-methods",
+   "doc": "pagination",
+   "url": "https://docs.slack.dev/apis/web-api/pagination.md",
+   "heading": "Methods supporting cursor-based pagination {#methods}",
+   "text": "### Methods supporting cursor-based pagination {#methods}\nWe're adding cursor-based pagination to almost every collection-yielding method.\n\nToday, cursor-based pagination is supported by these methods:\n\n*   [`conversations.history`](https://docs.slack.dev/reference/methods/conversations.history.md)\n*   [`conversations.list`](https://docs.slack.dev/reference/methods/conversations.list.md)\n*   [`conversations.members`](https://docs.slack.dev/reference/methods/conversations.members.md)\n*   [`conversations.replies`](https://docs.slack.dev/reference/methods/conversations.replies.md)\n*   [`files.info`](https://docs.slack.dev/reference/methods/files.info.md)\n*   [`reactions.list`](https://docs.slack.dev/reference/methods/reactions.list.md)\n*   [`stars.list`](https://docs.slack.dev/reference/methods/stars.list.md)\n*   [`users.list`](https://docs.slack.dev/reference/methods/users.list.md)\n*   `groups.list` (_deprecated_)\n*   `im.list` (_deprecated_)\n*   `mpim.list` (_deprecated_)\n\n* * *"
+  },
+  {
+   "id": "pagination#classic-pagination-classic",
+   "doc": "pagination",
+   "url": "https://docs.slack.dev/apis/web-api/pagination.md",
+   "heading": "Classic pagination {#classic}",
+   "text": "## Classic pagination {#classic}\nYou'll find a variety of other _pseudo_ and _real_ pagination schemes through a few other Web API methods.\n\nEach of those API methods detail their pagination strategy."
+  },
+  {
+   "id": "pagination#timeline-methods-timeline",
+   "doc": "pagination",
+   "url": "https://docs.slack.dev/apis/web-api/pagination.md",
+   "heading": "Timeline methods {#timeline}",
+   "text": "### Timeline methods {#timeline}\nThese methods are more positional than page oriented and allow you to navigate through time with `oldest`, `latest`, and a special `inclusive` parameter.\n\nThey're all deprecated too!\n\n*   `channels.history`\n*   `groups.history`\n*   `im.history`\n*   `mpim.history`"
+  },
+  {
+   "id": "pagination#traditional-paging-traditional-paging",
+   "doc": "pagination",
+   "url": "https://docs.slack.dev/apis/web-api/pagination.md",
+   "heading": "Traditional paging {#traditional-paging}",
+   "text": "### Traditional paging {#traditional-paging}\nThese methods use some form of archaic numeric-based `page` and `count` or other limiting parameters.\n\n*   [`files.list`](https://docs.slack.dev/reference/methods/files.list.md)\n*   [`search.all`](https://docs.slack.dev/reference/methods/search.all.md)\n*   [`search.files`](https://docs.slack.dev/reference/methods/search.files.md)\n*   [`search.messages`](https://docs.slack.dev/reference/methods/search.messages.md)"
+  },
+  {
+   "id": "rate_limits#rate-limits",
+   "doc": "rate_limits",
+   "url": "https://docs.slack.dev/apis/web-api/rate-limits.md",
+   "heading": "Rate limits",
+   "text": "# Rate limits\nSlack platform features and APIs rely on rate limits to help provide a predictably pleasant experience for users.\n\nThe details of how and when rate limiting works _differs_ between features. This article gives an overview of the rate limits you're likely to encounter for Slack platform features, and then notes how the limits apply to each feature."
+  },
+  {
+   "id": "rate_limits#overview-overview",
+   "doc": "rate_limits",
+   "url": "https://docs.slack.dev/apis/web-api/rate-limits.md",
+   "heading": "Overview {#overview}",
+   "text": "## Overview {#overview}\nBroadly, you'll encounter limits like these, applied on a \"_per API method per workspace/team per app_\" basis.\n\nFeature/API\n\nLimit\n\nNotes\n\nWeb API Tier 1\n\n1+ per minute\n\nAccess tier 1 methods infrequently. A small amount of burst behavior is tolerated.\n\nWeb API Tier 2\n\n20+ per minute\n\nMost methods allow at least 20 requests per minute, while allowing for occasional bursts of more requests.\n\nWeb API Tier 3\n\n50+ per minute\n\nTier 3 methods allow a larger number of requests and are typically attached to methods with paginating collections of conversations or users. Sporadic bursts are welcome.\n\nWeb API Tier 4\n\n100+ per minute\n\nEnjoy a large request quota for Tier 4 methods, including generous burst behavior.\n\nWeb API Special Tier\n\n_Varies_\n\nRate limiting conditions are unique for methods with this tier. For example, [`chat.postMessage`](https://docs.slack.dev/reference/methods/chat.postmessage.md) generally allows posting one message per second per channel, while also maintaining a workspace-wide limit. Consult the method's documentation to better understand its rate limiting conditions.\n\nPosting messages\n\n1 per second\n\nShort bursts >1 allowed. If you attempt bursts, there is no guarantee that messages will be stored or displayed to users. If the burst exceeds available limits, users will see an error message indicating that some messages from your app are not being displayed.\n\nIncoming webhooks\n\n1 per second\n\nShort bursts >1 allowed.\n\nEvents API events\n\n30,000 deliveries per workspace/team per app per 60 minutes\n\nLarger bursts are sometimes allowed.\n\nWorkflow triggers: event triggers\n\n10,000 per hour\n\nWorkflow triggers: webhook triggers\n\n10 per minute\n\nWorkflow steps: AI summary\n\nAt the overall team level: 150 requests per minute, and a burst of 300 requests is allowed; per workflow: 1 request per hour, and a burst of 10 requests is allowed\n\nAI Generate step\n\n*   100 requests per day per workflow\n  \n*   10 requests per hour per workflow for workflows with a message trigger\n  \n*   50 requests per day for prompt test runs\n\nRead on for more details on how rate limits are applied to different Slack features and APIs."
+  },
+  {
+   "id": "rate_limits#burst-limiting-burst-limiting",
+   "doc": "rate_limits",
+   "url": "https://docs.slack.dev/apis/web-api/rate-limits.md",
+   "heading": "Burst limiting {#burst-limiting}",
+   "text": "## Burst limiting {#burst-limiting}\nYou'll see mentions of burst tolerance in the chart above; burst limits are similar to rate limits. While a rate limit defines the maximum requests allowed in a specific timeframe (typically per minute), a burst limit defines the maximum rate of requests allowed concurrently.\n\nSlack does not share precise burst limits externally, because these numbers are subject to change and we don't want you to to build your app with a specific burst capacity in mind only to have to change it later. However, we do recommend you design your apps with a limit of 1 request per second for any given API call, knowing that we'll allow it to go over this limit as long as this is only a temporary burst.\n\n\"Why even have burst limits?\" you might ask. Slack is primarily a communication tool for humans. We try to detect apps acting spammy, unintentionally or not, and quiet them down to avoid hindering users' ability to communicate and use their workspace's archive.\n\n* * *"
+  },
+  {
+   "id": "rate_limits#web-api-rate-limiting-web",
+   "doc": "rate_limits",
+   "url": "https://docs.slack.dev/apis/web-api/rate-limits.md",
+   "heading": "Web API rate limiting {#web}",
+   "text": "## Web API rate limiting {#web}\nYour app's requests to the [Web API](https://docs.slack.dev/apis/web-api.md) are evaluated per method, per workspace. Rate limit windows are per minute.\n\nEach [Web API method](https://docs.slack.dev/reference/methods.md) is assigned one of four _rate limit tiers_, listed [above](#overview). Tier 1 accepts the fewest requests and Tier 4 the most. There's also a `special` tier for rate-limiting behavior that's unique to a method.\n\nAll Slack plans receive the same rate limit tier for each method.\n\nThe _Facts_ section of each method's reference documentation will indicate its rate limit tier. Check out the [`conversations.list` documentation](https://docs.slack.dev/reference/methods/conversations.list.md) for an example of a Tier 2 method. Each tier's limits are subject to change."
+  },
+  {
+   "id": "rate_limits#apps-outside-the-slack-marketplace-non-marketplace",
+   "doc": "rate_limits",
+   "url": "https://docs.slack.dev/apis/web-api/rate-limits.md",
+   "heading": "Apps outside the Slack Marketplace {#non-marketplace}",
+   "text": "### Apps outside the Slack Marketplace {#non-marketplace}\n[Unlisted apps](https://docs.slack.dev/app-management/distribution.md#app-types) that aren't approved for the [Slack Marketplace](https://docs.slack.dev/slack-marketplace.md) get Tier 1 limits and at most 15 messages per request from [`conversations.history`](https://docs.slack.dev/reference/methods/conversations.history.md#non-marketplace-rate-limits) and [`conversations.replies`](https://docs.slack.dev/reference/methods/conversations.replies.md#non-marketplace-rate-limits). [Internal apps](https://docs.slack.dev/app-management/distribution.md#app-types) and Marketplace-approved apps aren't affected. Each method's page explains which installs the limits apply to."
+  },
+  {
+   "id": "rate_limits#pagination-limitation-pagination",
+   "doc": "rate_limits",
+   "url": "https://docs.slack.dev/apis/web-api/rate-limits.md",
+   "heading": "Pagination limitation {#pagination}",
+   "text": "### Pagination limitation {#pagination}\nFor methods supporting [cursored pagination](https://docs.slack.dev/apis/web-api/pagination.md), the rate limit given applies when you're _using_ pagination. If you're not, you'll receive stricter rate limits—for example, you'll be allowed to make fewer requests if you attempt to fetch all of [`users.list`](https://docs.slack.dev/reference/methods/users.list.md) without pagination."
+  },
+  {
+   "id": "rate_limits#responding-to-rate-limiting-conditions-headers",
+   "doc": "rate_limits",
+   "url": "https://docs.slack.dev/apis/web-api/rate-limits.md",
+   "heading": "Responding to rate limiting conditions {#headers}",
+   "text": "## Responding to rate limiting conditions {#headers}\nIf you exceed a rate limit when using any of our HTTP-based APIs (including incoming webhooks), Slack will return a `HTTP 429 Too Many Requests` error, and a `Retry-After` HTTP header containing the number of seconds until you can retry.\n\nFor example, if your app exceeds the rate limit of `conversations.info`, you might receive a raw HTTP response like this:\n\n```nohighlight\nHTTP/1.1 429 Too Many Requests\nRetry-After: 30\n```\n\nThis response instructs your app to wait 30 seconds before attempting to call `conversations.info` with any [token](https://docs.slack.dev/authentication/tokens.md) awarded to your app from this workspace. By evaluating the `Retry-After` header you can wait for the indicated number of seconds before retrying the same request or continuing to use that method for this workspace.\n\nCalls to other methods on behalf of this workspace are not restricted. Calls to the same method for other workspaces for this app are also not restricted."
+  },
+  {
+   "id": "rate_limits#limits-when-posting-messages-posting-messages",
+   "doc": "rate_limits",
+   "url": "https://docs.slack.dev/apis/web-api/rate-limits.md",
+   "heading": "Limits when posting messages {#posting-messages}",
+   "text": "## Limits when posting messages {#posting-messages}\nIn general, apps may post no more than one message per second per channel, whether a message is posted via [`chat.postMessage`](https://docs.slack.dev/reference/methods/chat.postmessage.md), an incoming webhook, or one of the many other ways to send messages in to Slack. We allow bursts over that limit for short periods. However, if your app continues to exceed its allowance over longer periods of time, we will begin rate limiting.\n\nIf you go over these limits while using the [Real Time Messaging API](https://docs.slack.dev/legacy/legacy-rtm-api.md) you will receive an error message as a reply. If you continue to send messages, your app will be disconnected. Continuing to send messages after exceeding a rate limit runs the risk of your app being permanently disabled.\n\nWhat if your app requires a higher volume of messaging? Other services provide an interface for logging, searching, aggregating, and archiving messages at higher throughputs. These include [Papertrail](https://papertrailapp.com/), [Loggly](https://www.loggly.com/), [Splunk](http://www.splunk.com/) and [LogStash](http://logstash.net/)."
+  },
+  {
+   "id": "rate_limits#profile-update-rate-limits-profile-updates",
+   "doc": "rate_limits",
+   "url": "https://docs.slack.dev/apis/web-api/rate-limits.md",
+   "heading": "Profile update rate limits {#profile_updates}",
+   "text": "## Profile update rate limits {#profile_updates}\nUpdate a user's profile, including custom status, sparingly. Special [rate limit](https://docs.slack.dev/apis/web-api/rate-limits.md) rules apply when updating profile data with [`users.profile.set`](https://docs.slack.dev/reference/methods/users.profile.set.md). A token may update a single user's profile no more than **10** times per minute. And a single token may only set **30** user profiles per minute. Some burst behavior is allowed."
+  },
+  {
+   "id": "rate_limits#events-api-events",
+   "doc": "rate_limits",
+   "url": "https://docs.slack.dev/apis/web-api/rate-limits.md",
+   "heading": "Events API {#events}",
+   "text": "## Events API {#events}\nEvent deliveries to your server via the Events API currently max out at 30,000 per workspace/team per app per 60 minutes.\n\nWhen a workspace generates more than 30,000 events, you'll receive an informative event called [`app_rate_limited`](https://docs.slack.dev/reference/events/app_rate_limited.md), describing the workspace and timestamp when rate limiting began.\n\n```json\n{\n    \"token\": \"Jhj5dZrVaK7ZwHHjRyZWjbDl\",\n    \"type\": \"app_rate_limited\",\n    \"team_id\": \"T123456\",\n    \"minute_rate_limited\": 1518467820,\n    \"api_app_id\": \"A123456\"\n}\n```\n\nLearn more about [Events API rate limiting](https://docs.slack.dev/apis/events-api.md#rate-limiting) and our tolerance for [delivery failures](https://docs.slack.dev/apis/events-api.md#failure-limits)."
+  },
+  {
+   "id": "rate_limits#rtm-apis-legacy-rtm",
+   "doc": "rate_limits",
+   "url": "https://docs.slack.dev/apis/web-api/rate-limits.md",
+   "heading": "RTM APIs (legacy) {#rtm}",
+   "text": "## RTM APIs (legacy) {#rtm}\n"
+  },
+  {
+   "id": "rate_limits#message-delivery-rtm-message-delivery",
+   "doc": "rate_limits",
+   "url": "https://docs.slack.dev/apis/web-api/rate-limits.md",
+   "heading": "Message delivery {#rtm-message-delivery}",
+   "text": "### Message delivery {#rtm-message-delivery}\nMessage delivery to your app is not rate limited over RTM. You'll receive every event the connecting token is allowed to see. You may receive more events than you can come up with, so we recommend decoupling your processing of events from the receiving of them."
+  },
+  {
+   "id": "rate_limits#posting-messages-rtm-posting-messages",
+   "doc": "rate_limits",
+   "url": "https://docs.slack.dev/apis/web-api/rate-limits.md",
+   "heading": "Posting messages {#rtm-posting-messages}",
+   "text": "### Posting messages {#rtm-posting-messages}\nRate limits _do_ apply to posting messages or other write events to the Real Time Messaging websocket. Please limit writes to 1 per second.\n\nIf you sustain writes beyond these limits when using our [Real Time Messaging API](https://docs.slack.dev/legacy/legacy-rtm-api.md) you will receive an [error message](https://docs.slack.dev/legacy/legacy-rtm-api.md#errors) as a reply. If you continue to send messages your app will be disconnected.\n\nThe message server will disconnect any client that sends a message longer than 16 kilobytes. This includes all parts of the message, including JSON syntax, not just the message text. Clients should limit messages sent to channels to 4000 characters, which will always be under 16k bytes even with a message comprised solely of non-BMP Unicode characters at 4 bytes each. If the message is longer a client should prompt to split the message into multiple messages, create a snippet or create a post."
+  },
+  {
+   "id": "rate_limits#obtaining-websocket-urls-rtm-websocket-urls",
+   "doc": "rate_limits",
+   "url": "https://docs.slack.dev/apis/web-api/rate-limits.md",
+   "heading": "Obtaining websocket URLs {#rtm-websocket-urls}",
+   "text": "### Obtaining websocket URLs {#rtm-websocket-urls}\nRate limits also apply to the [`rtm.start`](https://docs.slack.dev/reference/methods/rtm.start.md) and [`rtm.connect`](https://docs.slack.dev/reference/methods/rtm.connect.md) methods for obtaining the URL needed to connect to a websocket.\n\nLimit requests to these methods to no more than 1 per minute, with some bursting behavior allowed. If you enter rate limit conditions when trying to fetch websocket URLs, you won't be able to reconnect until the window passes."
+  },
+  {
+   "id": "rate_limits#other-functionality-other",
+   "doc": "rate_limits",
+   "url": "https://docs.slack.dev/apis/web-api/rate-limits.md",
+   "heading": "Other functionality {#other}",
+   "text": "## Other functionality {#other}\nWe reserve the right to rate limit other functionality to prevent abuse, spam, denial-of-service attacks, or other security issues. Where possible we'll return a descriptive error message, but the nature of this type of rate limiting often prevents us from providing more information."
+  }
+ ]
+}

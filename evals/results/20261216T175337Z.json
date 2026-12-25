@@ -1,0 +1,96 @@
+{
+ "provider": "openrouter-chat-completions",
+ "model": "nvidia/nemotron-3.5-super-vl:free",
+ "run_at": "20261216T175337Z",
+ "results": [
+  {
+   "case": "E2_users_only",
+   "datasets": [
+    "users"
+   ],
+   "excluded_evidence": [],
+   "status": "live",
+   "provenance": {
+    "attempt_id": "20261216T175144Z-193b6138",
+    "mode": "live",
+    "kind": "generate",
+    "label": "Live Nemotron",
+    "provider": "openrouter-chat-completions",
+    "provider_id": "openrouter",
+    "provider_label": "Nemotron",
+    "model_requested": "nvidia/nemotron-3.5-super-vl:free",
+    "model_returned": "nvidia/nemotron-3.5-super-vl:free",
+    "response_id": "gen-1797443504-Jhs7BUZA8WVEOhoB0Uyx",
+    "finish_reason": "stop",
+    "usage": {
+     "promptTokenCount": 18896,
+     "candidatesTokenCount": 888,
+     "thoughtsTokenCount": 8324,
+     "totalTokenCount": 28108,
+     "cost": 0
+    },
+    "created_at": "2026-12-16T17:51:44+00:00",
+    "elapsed_s": 112.77,
+    "vendor": "calendly",
+    "datasets": [
+     "users"
+    ],
+    "prompt_version": "p4",
+    "evidence_chunks": 123,
+    "pack_hash": "40643d9a480295f8e4bda08f337ce2c1734aecc1eb118667275915dc14f3b05f",
+    "input_fingerprint": "2158646ecd43b2b775bd2b98954314b19f1dbe17f17d4e9ed954f6c5fbf8de43",
+    "artifact": "generations/20261216T175144Z-193b6138",
+    "tier": "Free model on OpenRouter (id ends in :free); the app refuses non-free models unless explicitly allowed",
+    "output_sha256": "4470400fcec029348c7293f54f919bb500d18b1faf7eca6c172abc046860c7a9",
+    "raw_response_sha256": "e02586f0bd569e03f12b6193caa8add2dd66048227d19428d6444f09451cce40"
+   },
+   "validation": {
+    "status": "blocked",
+    "error_count": 1,
+    "warning_count": 0,
+    "findings": [
+     {
+      "severity": "error",
+      "code": "UNSUPPORTED_CLAIM",
+      "where": "pagination",
+      "message": "Pagination name 'page_token' is not in the cited evidence.",
+      "fix": "",
+      "needle": "`page_token`",
+      "cited": [
+       "memberships#pagination"
+      ]
+     }
+    ]
+   },
+   "passed": false,
+   "grades": [
+    {
+     "criterion": "validation_status",
+     "passed": false,
+     "detail": "blocked (1 errors)"
+    },
+    {
+     "criterion": "endpoint:users",
+     "passed": true,
+     "detail": "got /organization_memberships"
+    },
+    {
+     "criterion": "absent:scheduled_events",
+     "passed": true,
+     "detail": ""
+    },
+    {
+     "criterion": "least_privilege:scheduled_events:read",
+     "passed": true,
+     "detail": "scopes ['users:read', 'organizations:read']"
+    },
+    {
+     "criterion": "mock_success_run",
+     "passed": false,
+     "detail": "not run"
+    }
+   ],
+   "test": null
+  }
+ ]
+}

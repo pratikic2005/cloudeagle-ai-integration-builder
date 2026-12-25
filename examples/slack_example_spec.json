@@ -1,0 +1,79 @@
+{
+  "vendor": "slack",
+  "base_url": "https://slack.com/api",
+  "auth": {
+    "scheme": "bearer",
+    "header": "Authorization",
+    "token_prefix": "Bearer",
+    "required_scopes": ["team:read", "users:read", "channels:read"],
+    "evidence": ["web_api#authentication-authentication", "web_api#basic-overview-basics", "users_list#facts-facts", "conversations_list#facts-facts", "team_info#facts-facts"]
+  },
+  "pagination": {
+    "style": "page_token",
+    "token_param": "cursor",
+    "next_token_field": "response_metadata.next_cursor",
+    "evidence": ["pagination#just-the-facts-facts", "users_list#pagination-pagination"]
+  },
+  "rate_limit": {
+    "status_code": 429,
+    "reset_header": null,
+    "retry_after_header": "Retry-After",
+    "evidence": ["rate_limits#responding-to-rate-limiting-conditions-headers"]
+  },
+  "context": [
+    {
+      "name": "team_id",
+      "method": "GET",
+      "path": "/team.info",
+      "extract": "team.id",
+      "required_scope": "team:read",
+      "evidence": ["team_info#facts-facts", "team_info#response-response"]
+    }
+  ],
+  "datasets": [
+    {
+      "dataset": "users",
+      "method": "GET",
+      "path": "/users.list",
+      "records_field": "members",
+      "query": [],
+      "required_scope": "users:read",
+      "access_note": "Any bot or user token with users:read. Returns every user in the workspace, including invited, deactivated and bot users.",
+      "fields": [
+        {"output": "user_id", "source": "id", "evidence": ["users_list#response-response"]},
+        {"output": "name", "source": "name", "evidence": ["users_list#response-response"]},
+        {"output": "is_admin", "source": "is_admin", "evidence": ["users_list#response-response"]},
+        {"output": "deleted", "source": "deleted", "evidence": ["users_list#response-response"]},
+        {"output": "real_name", "source": "real_name", "evidence": ["users_list#response-response"]},
+        {"output": "is_owner", "source": "is_owner", "evidence": ["users_list#response-response"]},
+        {"output": "is_bot", "source": "is_bot", "evidence": ["users_list#response-response"]},
+        {"output": "timezone", "source": "tz", "evidence": ["users_list#response-response"]}
+      ],
+      "evidence": ["users_list#facts-facts", "users_list#usage-info-usage-info", "users_list#response-response"]
+    },
+    {
+      "dataset": "channels",
+      "method": "GET",
+      "path": "/conversations.list",
+      "records_field": "channels",
+      "query": [],
+      "required_scope": "channels:read",
+      "access_note": "Any bot or user token with channels:read. With the default types this returns every public channel in the workspace, archived ones included.",
+      "fields": [
+        {"output": "channel_id", "source": "id", "evidence": ["conversations_list#response-response"]},
+        {"output": "name", "source": "name", "evidence": ["conversations_list#response-response"]},
+        {"output": "created", "source": "created", "evidence": ["conversations_list#response-response"]},
+        {"output": "is_archived", "source": "is_archived", "evidence": ["conversations_list#response-response"]},
+        {"output": "num_members", "source": "num_members", "evidence": ["conversations_list#response-response"]},
+        {"output": "is_private", "source": "is_private", "evidence": ["conversations_list#response-response"]},
+        {"output": "creator", "source": "creator", "evidence": ["conversations_list#response-response"]}
+      ],
+      "evidence": ["conversations_list#facts-facts", "conversations_list#usage-info-usage-info", "conversations_list#response-response"]
+    }
+  ],
+  "unresolved": [],
+  "assumptions": [
+    "Email addresses are not collected: they are excluded by policy and would need the additional users:read.email scope.",
+    "Only public channels are listed (the documented default for types); private channels need groups:read."
+  ]
+}

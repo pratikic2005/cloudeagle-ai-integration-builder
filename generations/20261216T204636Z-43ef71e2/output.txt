@@ -1,0 +1,215 @@
+{
+  "vendor": "slack",
+  "base_url": "https://slack.com/api",
+  "auth": {
+    "scheme": "bearer",
+    "header": "Authorization",
+    "token_prefix": "Bearer",
+    "required_scopes": [
+      "users:read",
+      "channels:read",
+      "groups:read",
+      "im:read",
+      "mpim:read",
+      "team:read"
+    ],
+    "evidence": [
+      "users_list#facts-facts",
+      "conversations_list#facts-facts",
+      "team_info#facts-facts",
+      "web_api#authentication"
+    ]
+  },
+  "pagination": {
+    "style": "page_token",
+    "token_param": "cursor",
+    "next_token_field": "response_metadata.next_cursor",
+    "evidence": [
+      "pagination#cursor-based-pagination-cursors",
+      "pagination#just-the-facts-facts",
+      "pagination#walkthrough-walkthrough"
+    ]
+  },
+  "rate_limit": {
+    "status_code": 429,
+    "reset_header": null,
+    "retry_after_header": "Retry-After",
+    "evidence": [
+      "rate_limits#responding-to-rate-limiting-conditions-headers"
+    ]
+  },
+  "context": [
+    {
+      "name": "team_id",
+      "method": "GET",
+      "path": "/team.info",
+      "extract": "team.id",
+      "required_scope": "team:read",
+      "evidence": [
+        "team_info#facts-facts",
+        "team_info#response-response"
+      ]
+    }
+  ],
+  "datasets": [
+    {
+      "dataset": "users",
+      "method": "GET",
+      "path": "/users.list",
+      "records_field": "members",
+      "query": [
+        {
+          "param": "team_id",
+          "value": "{team_id}",
+          "evidence": [
+            "users_list#optional-arguments"
+          ]
+        }
+      ],
+      "required_scope": "users:read",
+      "access_note": "Lists all users in a Slack team. Accessible by those with users:read scope.",
+      "fields": [
+        {
+          "output": "user_id",
+          "source": "id",
+          "evidence": [
+            "users_list#response-response"
+          ]
+        },
+        {
+          "output": "name",
+          "source": "name",
+          "evidence": [
+            "users_list#response-response"
+          ]
+        },
+        {
+          "output": "is_admin",
+          "source": "is_admin",
+          "evidence": [
+            "users_list#response-response"
+          ]
+        },
+        {
+          "output": "deleted",
+          "source": "deleted",
+          "evidence": [
+            "users_list#response-response"
+          ]
+        },
+        {
+          "output": "real_name",
+          "source": "real_name",
+          "evidence": [
+            "users_list#response-response"
+          ]
+        },
+        {
+          "output": "is_owner",
+          "source": "is_owner",
+          "evidence": [
+            "users_list#response-response"
+          ]
+        },
+        {
+          "output": "is_bot",
+          "source": "is_bot",
+          "evidence": [
+            "users_list#response-response"
+          ]
+        },
+        {
+          "output": "timezone",
+          "source": "tz",
+          "evidence": [
+            "users_list#response-response"
+          ]
+        }
+      ],
+      "evidence": [
+        "users_list#facts-facts",
+        "users_list#response-response"
+      ]
+    },
+    {
+      "dataset": "channels",
+      "method": "GET",
+      "path": "/conversations.list",
+      "records_field": "channels",
+      "query": [
+        {
+          "param": "team_id",
+          "value": "{team_id}",
+          "evidence": [
+            "conversations_list#optional-arguments"
+          ]
+        }
+      ],
+      "required_scope": "channels:read",
+      "access_note": "Lists all channel-like conversations. Accessible by those with channels:read, groups:read, im:read, and mpim:read scopes.",
+      "fields": [
+        {
+          "output": "channel_id",
+          "source": "id",
+          "evidence": [
+            "conversations_list#response-response"
+          ]
+        },
+        {
+          "output": "name",
+          "source": "name",
+          "evidence": [
+            "conversations_list#response-response"
+          ]
+        },
+        {
+          "output": "created",
+          "source": "created",
+          "evidence": [
+            "conversations_list#response-response"
+          ]
+        },
+        {
+          "output": "is_archived",
+          "source": "is_archived",
+          "evidence": [
+            "conversations_list#response-response"
+          ]
+        },
+        {
+          "output": "num_members",
+          "source": "num_members",
+          "evidence": [
+            "conversations_list#response-response"
+          ]
+        },
+        {
+          "output": "is_private",
+          "source": "is_private",
+          "evidence": [
+            "conversations_list#response-response"
+          ]
+        },
+        {
+          "output": "creator",
+          "source": "creator",
+          "evidence": [
+            "conversations_list#response-response"
+          ]
+        }
+      ],
+      "evidence": [
+        "conversations_list#facts-facts",
+        "conversations_list#response-response"
+      ]
+    }
+  ],
+  "unresolved": [],
+  "assumptions": [
+    "The 'tz' field in the user object corresponds to the user's timezone.",
+    "The 'id' field in the user and conversation objects uniquely identify the record as user_id and channel_id.",
+    "The 'created' field is a Unix timestamp in seconds.",
+    "Endpoints return the entire workspace entity set when called with an authorized token.",
+    "The 'team_id' context is optional unless using an org-wide app token, but is safely included in API calls to satisfy organization scoping."
+  ]
+}

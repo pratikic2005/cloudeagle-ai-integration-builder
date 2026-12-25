@@ -1,0 +1,111 @@
+{
+  "vendor": "slack",
+  "display_name": "Slack",
+  "supplied_source": "https://docs.slack.dev/apis/web-api/",
+  "allowed_doc_hosts": ["docs.slack.dev", "api.slack.com"],
+  "api_base_url": "https://slack.com/api",
+  "secret_ref": "SLACK_BOT_TOKEN",
+  "pages": [
+    {"key": "users_list", "title": "users.list", "url": "https://docs.slack.dev/reference/methods/users.list.md"},
+    {"key": "conversations_list", "title": "conversations.list", "url": "https://docs.slack.dev/reference/methods/conversations.list.md"},
+    {"key": "team_info", "title": "team.info", "url": "https://docs.slack.dev/reference/methods/team.info.md"},
+    {"key": "web_api", "title": "Web API basics", "url": "https://docs.slack.dev/apis/web-api.md"},
+    {"key": "pagination", "title": "Pagination", "url": "https://docs.slack.dev/apis/web-api/pagination.md"},
+    {"key": "rate_limits", "title": "Rate limits", "url": "https://docs.slack.dev/apis/web-api/rate-limits.md"}
+  ],
+  "approved_read_endpoints": [
+    "GET /team.info",
+    "GET /users.list",
+    "GET /conversations.list"
+  ],
+  "endpoint_scopes": {
+    "GET /team.info": "team:read",
+    "GET /users.list": "users:read",
+    "GET /conversations.list": "channels:read"
+  },
+  "evidence_forms": ["backtick", "json_key"],
+  "records_field": "per_dataset",
+  "pagination": {
+    "token_param": "cursor",
+    "next_token_field": "response_metadata.next_cursor",
+    "end_values": [null, ""],
+    "missing_is_end": true
+  },
+  "error_envelope": {
+    "ok_field": "ok",
+    "error_field": "error",
+    "scopes_field": "needed",
+    "kinds": {
+      "not_authed": "unauthenticated", "invalid_auth": "unauthenticated", "account_inactive": "unauthenticated",
+      "token_revoked": "unauthenticated", "token_expired": "unauthenticated",
+      "missing_scope": "forbidden", "no_permission": "forbidden", "not_allowed_token_type": "forbidden",
+      "access_denied": "forbidden", "ekm_access_denied": "forbidden",
+      "ratelimited": "rate_limited",
+      "invalid_cursor": "bad_request", "invalid_arguments": "bad_request", "invalid_limit": "bad_request",
+      "unknown_method": "not_found",
+      "internal_error": "server_error", "fatal_error": "server_error", "service_unavailable": "server_error"
+    }
+  },
+  "denied_fields": ["email", "phone", "skype", "status_text", "status_emoji", "image_original", "purpose", "topic"],
+  "denied_query_params": ["user_email"],
+  "context_values": {
+    "team_id": "ID of the Slack workspace the token belongs to"
+  },
+  "datasets": {
+    "users": {
+      "label": "Users",
+      "icon": "users",
+      "admin_description": "Everyone in your Slack workspace, including deactivated accounts, guests and bots, with their admin status.",
+      "meaning": "Every user of the workspace (not just the token owner), including deactivated accounts and bots. One record per user.",
+      "required_outputs": {
+        "user_id": "Stable unique identifier of the user",
+        "name": "The user's username",
+        "is_admin": "Whether the user is a workspace admin",
+        "deleted": "Whether the account has been deactivated"
+      },
+      "optional_outputs": {
+        "real_name": "The user's full name",
+        "is_owner": "Whether the user is a workspace owner",
+        "is_bot": "Whether the user is a bot",
+        "timezone": "The user's time zone"
+      }
+    },
+    "channels": {
+      "label": "Channels",
+      "icon": "hash",
+      "admin_description": "Public channels in your workspace, with when they were created and whether they are archived.",
+      "meaning": "Every public channel in the workspace, archived ones included. One record per channel.",
+      "required_outputs": {
+        "channel_id": "Stable unique identifier of the channel",
+        "name": "Channel name, without the leading #",
+        "created": "When the channel was created (Unix time in seconds)",
+        "is_archived": "Whether the channel is archived"
+      },
+      "optional_outputs": {
+        "num_members": "Number of members in the channel",
+        "is_private": "Whether the channel is private",
+        "creator": "User ID of the person who created the channel"
+      }
+    }
+  },
+  "credential_presets": {
+    "full": {"label": "Bot token with team:read, users:read, channels:read",
+             "scopes": ["team:read", "users:read", "channels:read"]},
+    "missing_channels_scope": {"label": "Bot token missing channels:read (simulated misconfiguration)",
+                               "scopes": ["team:read", "users:read"]}
+  },
+  "ui": {
+    "tagline": "Users and channels",
+    "scope_note": "Whole workspace. A bot token is enough; no admin token is needed. Email addresses are excluded by policy because they need the extra users:read.email scope.",
+    "context_check": "Workspace context resolved",
+    "token_help": "Add the scopes {scopes} to the Slack app under OAuth & Permissions, reinstall it to the workspace, store the new bot token in the {secret_ref} secret, then retest.",
+    "lab_docs": ["users_list", "conversations_list"],
+    "lab_presets": [
+      {"ids": ["users_list#response-response"], "title": "Hide the users.list response",
+       "text": "The model can no longer prove which keys a user record has. The connector should be blocked."},
+      {"ids": ["conversations_list#response-response"], "title": "Hide the conversations.list response",
+       "text": "Channel fields lose their evidence. The connector should be blocked."}
+    ]
+  },
+  "notes": "Slack Web API. RPC-style GET methods under https://slack.com/api, bearer bot token, cursor pagination via response_metadata.next_cursor (empty string on the last page), errors reported as HTTP 200 with ok=false."
+}

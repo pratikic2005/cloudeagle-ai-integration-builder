@@ -1,0 +1,83 @@
+{
+  "vendor": "calendly",
+  "base_url": "https://api.calendly.com",
+  "auth": {
+    "scheme": "bearer",
+    "header": "Authorization",
+    "token_prefix": "Bearer",
+    "required_scopes": ["users:read", "organizations:read", "scheduled_events:read"],
+    "evidence": ["memberships#authentication", "scopes#scope-catalog", "pat#personal-access-tokens"]
+  },
+  "pagination": {
+    "style": "page_token",
+    "token_param": "page_token",
+    "next_token_field": "pagination.next_page_token",
+    "records_field": "collection",
+    "evidence": ["memberships#query-parameters", "memberships#pagination", "events#pagination"]
+  },
+  "rate_limit": {
+    "status_code": 429,
+    "reset_header": "X-RateLimit-Reset",
+    "retry_after_header": "Retry-After",
+    "evidence": ["rate_limits#behavior-when-rate-limits-are-exceeded"]
+  },
+  "context": [
+    {
+      "name": "organization_uri",
+      "method": "GET",
+      "path": "/users/me",
+      "extract": "resource.current_organization",
+      "required_scope": "users:read",
+      "evidence": ["me#get-current-user", "me#200", "me#user"]
+    }
+  ],
+  "datasets": [
+    {
+      "dataset": "users",
+      "method": "GET",
+      "path": "/organization_memberships",
+      "query": [
+        {"param": "organization", "value": "{organization_uri}", "evidence": ["memberships#query-parameters"]}
+      ],
+      "required_scope": "organizations:read",
+      "access_note": "Lists memberships for all users in the organization when filtered by organization.",
+      "fields": [
+        {"output": "user_uri", "source": "user.uri", "evidence": ["memberships#organizationmembership", "memberships#organizationmembershipuser"]},
+        {"output": "name", "source": "user.name", "evidence": ["memberships#organizationmembership", "memberships#organizationmembershipuser"]},
+        {"output": "email", "source": "user.email", "evidence": ["memberships#organizationmembership", "memberships#organizationmembershipuser"]},
+        {"output": "role", "source": "role", "evidence": ["memberships#organizationmembership"]},
+        {"output": "membership_created_at", "source": "created_at", "evidence": ["memberships#organizationmembership"]},
+        {"output": "timezone", "source": "user.timezone", "evidence": ["memberships#organizationmembership", "memberships#organizationmembershipuser"]}
+      ],
+      "evidence": ["memberships#list-organization-memberships"]
+    },
+    {
+      "dataset": "scheduled_events",
+      "method": "GET",
+      "path": "/scheduled_events",
+      "query": [
+        {"param": "organization", "value": "{organization_uri}", "evidence": ["events#query-parameters"]},
+        {"param": "min_start_time", "value": "{window_start}", "evidence": ["events#query-parameters"]},
+        {"param": "max_start_time", "value": "{window_end}", "evidence": ["events#query-parameters"]}
+      ],
+      "required_scope": "scheduled_events:read",
+      "access_note": "Organization-wide listing requires an admin/owner token; without 'organization' only the caller's own events are returned.",
+      "fields": [
+        {"output": "event_uri", "source": "uri", "evidence": ["events#event"]},
+        {"output": "name", "source": "name", "evidence": ["events#event"]},
+        {"output": "status", "source": "status", "evidence": ["events#event"]},
+        {"output": "start_time", "source": "start_time", "evidence": ["events#event"]},
+        {"output": "end_time", "source": "end_time", "evidence": ["events#event"]},
+        {"output": "host_user_uris", "source": "event_memberships[].user", "evidence": ["events#event", "events#eventeventmembershipsitems"]},
+        {"output": "event_type", "source": "event_type", "evidence": ["events#event"]},
+        {"output": "invitees_active", "source": "invitees_counter.active", "evidence": ["events#event", "events#eventinviteescounter"]}
+      ],
+      "evidence": ["events#list-events"]
+    }
+  ],
+  "unresolved": [],
+  "assumptions": [
+    "Example specification hand-authored from the captured docs; not model output.",
+    "Page size left at the documented default (20); no documented maximum was found."
+  ]
+}

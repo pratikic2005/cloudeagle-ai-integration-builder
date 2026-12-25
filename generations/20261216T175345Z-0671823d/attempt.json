@@ -1,0 +1,64 @@
+{
+ "status": "output_received",
+ "error": null,
+ "provenance": {
+  "attempt_id": "20261216T175345Z-0671823d",
+  "mode": "live",
+  "kind": "repair",
+  "label": "Live Nemotron, fix 1",
+  "provider": "openrouter-chat-completions",
+  "provider_id": "openrouter",
+  "provider_label": "Nemotron",
+  "model_requested": "nvidia/nemotron-3.5-super-vl:free",
+  "model_returned": "nvidia/nemotron-3.5-super-vl:free",
+  "response_id": "gen-1797443625-D2grKnGxXgcwjGZ6foHx",
+  "finish_reason": "stop",
+  "usage": {
+   "promptTokenCount": 20687,
+   "candidatesTokenCount": 1103,
+   "thoughtsTokenCount": 1759,
+   "totalTokenCount": 23549,
+   "cost": 0
+  },
+  "created_at": "2026-12-16T17:53:45+00:00",
+  "elapsed_s": 31.32,
+  "vendor": "calendly",
+  "datasets": [
+   "users",
+   "scheduled_events"
+  ],
+  "prompt_version": "p4",
+  "evidence_chunks": 123,
+  "pack_hash": "40643d9a480295f8e4bda08f337ce2c1734aecc1eb118667275915dc14f3b05f",
+  "input_fingerprint": "8663faf2d67a8118cb579584003255f1636715eda00f5bbc562e8fe249a51986",
+  "artifact": "generations/20261216T175345Z-0671823d",
+  "tier": "Free model on OpenRouter (id ends in :free); the app refuses non-free models unless explicitly allowed",
+  "output_sha256": "809b766f7dceeffc91182c51d00c494352e4322cb4396812148f6052ab27a1d3",
+  "raw_response_sha256": "31322496c0dacf962f63693143b3717caeb33d0bf707922221ac47580ca5b92e",
+  "repair": {
+   "round": 1,
+   "of": "20261216T165809Z-a786f176",
+   "parent_output_sha256": "63b4f065c3055f90603228cd2cb727d8e996d08a55a0e76a14c92bd6d2a96a00",
+   "parent_spec_hash": "9556283e74897da98b41db444a571b0fbfe0e5d4c42953f9a2410d4b9f4867b8",
+   "parent_error_count": 1,
+   "findings": [
+    {
+     "code": "UNSUPPORTED_CLAIM",
+     "where": "context[0]",
+     "message": "Extract path segment 'resource' is not in the cited evidence."
+    }
+   ],
+   "changes": [
+    {
+     "path": "context[organization_uri].evidence",
+     "kind": "evidence",
+     "added": [
+      "me#200"
+     ],
+     "removed": []
+    }
+   ],
+   "only_evidence_changed": true
+  }
+ }
+}

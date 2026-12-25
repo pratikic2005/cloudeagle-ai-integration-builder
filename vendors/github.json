@@ -1,0 +1,32 @@
+{
+  "vendor": "github",
+  "display_name": "GitHub",
+  "supplied_source": "https://docs.github.com/en/rest",
+  "allowed_doc_hosts": ["docs.github.com"],
+  "api_base_url": "https://api.github.com",
+  "secret_ref": "GITHUB_TOKEN",
+  "auth_style": "bearer",
+  "pages": [
+    {"key": "users", "url": "https://docs.github.com/en/rest/users/users"},
+    {"key": "repos", "url": "https://docs.github.com/en/rest/repos/repos"},
+    {"key": "issues", "url": "https://docs.github.com/en/rest/issues/issues"},
+    {"key": "pulls", "url": "https://docs.github.com/en/rest/pulls/pulls"},
+    {"key": "pagination", "url": "https://docs.github.com/en/rest/using-the-rest-api/using-pagination-in-the-rest-api"},
+    {"key": "rate_limits", "url": "https://docs.github.com/en/rest/using-the-rest-api/rate-limits-for-the-rest-api"},
+    {"key": "auth", "url": "https://docs.github.com/en/rest/authentication/authenticating-to-the-rest-api"}
+  ],
+  "approved_read_endpoints": [
+    "GET /orgs/{org}/members",
+    "GET /orgs/{org}/repos",
+    "GET /repos/{owner}/{repo}/issues",
+    "GET /repos/{owner}/{repo}/pulls",
+    "GET /repos/{owner}/{repo}/commits"
+  ],
+  "pagination_style": "link_header",
+  "denied_fields": ["email", "emails", "avatar_url", "gravatar_id"],
+  "denied_query_params": [],
+  "context_values": {
+    "org": "GitHub organization name"
+  },
+  "notes": "GitHub REST API profile. Uses Link header pagination (RFC 8288)."
+}

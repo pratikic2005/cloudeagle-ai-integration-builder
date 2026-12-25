@@ -1,0 +1,85 @@
+{
+ "status": "output_received",
+ "error": null,
+ "provenance": {
+  "attempt_id": "20261216T204652Z-6d1f696e",
+  "mode": "live",
+  "kind": "repair",
+  "label": "Live Gemini, fix 1",
+  "provider": "google-gemini-developer-api",
+  "provider_id": "gemini",
+  "provider_label": "Gemini",
+  "model_requested": "gemini-3.1-flash-lite",
+  "model_returned": "gemini-3.1-flash-lite",
+  "response_id": "vPgia8boHuj70PoP14vbwAY",
+  "finish_reason": "STOP",
+  "usage": {
+   "promptTokenCount": 23722,
+   "candidatesTokenCount": 1622,
+   "totalTokenCount": 27497,
+   "cachedContentTokenCount": 20706,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 23722
+    }
+   ],
+   "cacheTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 20706
+    }
+   ],
+   "thoughtsTokenCount": 2153,
+   "serviceTier": "standard"
+  },
+  "created_at": "2026-12-16T20:46:52+00:00",
+  "elapsed_s": 9.62,
+  "vendor": "slack",
+  "datasets": [
+   "users",
+   "channels"
+  ],
+  "prompt_version": "p4",
+  "evidence_chunks": 62,
+  "pack_hash": "501e4b79fcf32117f6e4ebcc0d0d0bd4a279aea97bf16d08b611d4139d0ab729",
+  "input_fingerprint": "729a589be47c8117f5d63cc687d61d3f95f7a3f14be703210d8301f62dec9d2c",
+  "artifact": "generations/20261216T204652Z-6d1f696e",
+  "tier": "Free Tier confirmed by operator for this key (not verifiable by the app)",
+  "output_sha256": "36e609f8761c3c1d298bf4a4ac6692183bcca4596f1b4de69acd38e893e139ae",
+  "raw_response_sha256": "c5b3a26f1342db0f1970fc01b197bc59f521c539aa0892bdf7acb677de59b425",
+  "repair": {
+   "round": 1,
+   "of": "20261216T204636Z-43ef71e2",
+   "parent_output_sha256": "4ed00c92365862a342a3acfb4743bf4963e3281a0cd27fa27feec9a459349949",
+   "parent_spec_hash": "7f7153c86967f70a6ec44675e49f503a173d2fb3e41429f58cb64be4bc4d9466",
+   "parent_error_count": 2,
+   "findings": [
+    {
+     "code": "EVIDENCE_NOT_PROVIDED",
+     "where": "auth",
+     "message": "Cites evidence that was not in the documentation provided: web_api#authentication"
+    },
+    {
+     "code": "UNSUPPORTED_CLAIM",
+     "where": "auth",
+     "message": "Cited evidence does not mention bearer authentication."
+    }
+   ],
+   "changes": [
+    {
+     "path": "auth.evidence",
+     "kind": "evidence",
+     "added": [
+      "web_api#authentication-authentication",
+      "web_api#post-bodies-post-bodies"
+     ],
+     "removed": [
+      "web_api#authentication"
+     ]
+    }
+   ],
+   "only_evidence_changed": true
+  }
+ }
+}

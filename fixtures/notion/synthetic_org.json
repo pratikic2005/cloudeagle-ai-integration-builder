@@ -1,0 +1,217 @@
+{
+ "vendor": "notion",
+ "label": "Synthetic workspace 'Synth Demo Notion'. All names, emails and IDs are fabricated test data.",
+ "base_url": "https://api.notion.com/v1",
+ "synthetic_token": "ntn_synthetic-token-not-a-real-secret-4f2a",
+ "all_scopes": [
+  "user information"
+ ],
+ "window": {
+  "start": "2026-11-16T00:00:00Z",
+  "end": "2026-12-16T00:00:00Z"
+ },
+ "api": {
+  "token_param": "start_cursor",
+  "end_token": null,
+  "page_body": {
+   "object": "list",
+   "results": "$records",
+   "next_cursor": "$next",
+   "has_more": "$has_more",
+   "type": "user",
+   "user": {}
+  },
+  "headers": {},
+  "errors": {
+   "not_found": {
+    "status": 404,
+    "body": {
+     "object": "error",
+     "status": 404,
+     "code": "object_not_found",
+     "message": "Could not find the requested resource."
+    }
+   },
+   "method_not_allowed": {
+    "status": 405,
+    "body": {
+     "object": "error",
+     "status": 405,
+     "code": "invalid_request",
+     "message": "Mock API is read-only."
+    }
+   },
+   "unauthenticated": {
+    "status": 401,
+    "body": {
+     "object": "error",
+     "status": 401,
+     "code": "unauthorized",
+     "message": "API token is invalid."
+    }
+   },
+   "insufficient_scope": {
+    "status": 403,
+    "body": {
+     "object": "error",
+     "status": 403,
+     "code": "restricted_resource",
+     "message": "This connection does not have $scope capabilities."
+    }
+   },
+   "permission_denied": {
+    "status": 403,
+    "body": {
+     "object": "error",
+     "status": 403,
+     "code": "restricted_resource",
+     "message": "This connection does not have permission to perform this operation."
+    }
+   },
+   "bad_request": {
+    "status": 400,
+    "body": {
+     "object": "error",
+     "status": 400,
+     "code": "validation_error",
+     "message": "start_cursor is not a valid cursor."
+    }
+   }
+  }
+ },
+ "context_routes": [],
+ "routes": {
+  "GET /users": {
+   "scope": "user information",
+   "page_size": 3,
+   "records": [
+    {
+     "object": "user",
+     "id": "00000001-5e57-4a11-9000-000000000001",
+     "name": "Avery Synth",
+     "avatar_url": "https://example.test/avatar.png",
+     "type": "person",
+     "person": {
+      "email": "avery@example.test",
+      "email_verified": true
+     }
+    },
+    {
+     "object": "user",
+     "id": "00000002-5e57-4a11-9000-000000000002",
+     "name": "Blake Synth",
+     "avatar_url": "https://example.test/avatar.png",
+     "type": "person",
+     "person": {
+      "email": "blake@example.test",
+      "email_verified": true
+     }
+    },
+    {
+     "object": "user",
+     "id": "00000003-5e57-4a11-9000-000000000003",
+     "name": "Casey Synth",
+     "avatar_url": "https://example.test/avatar.png",
+     "type": "person",
+     "person": {
+      "email": "casey@example.test",
+      "email_verified": true
+     }
+    },
+    {
+     "object": "user",
+     "id": "00000004-5e57-4a11-9000-000000000004",
+     "name": "Devon Synth",
+     "avatar_url": "https://example.test/avatar.png",
+     "type": "person",
+     "person": {
+      "email": "devon@example.test",
+      "email_verified": true
+     }
+    },
+    {
+     "object": "user",
+     "id": "00000005-5e57-4a11-9000-000000000005",
+     "name": "Emery Synth",
+     "avatar_url": "https://example.test/avatar.png",
+     "type": "person",
+     "person": {
+      "email": "emery@example.test",
+      "email_verified": true
+     }
+    },
+    {
+     "object": "user",
+     "id": "00000006-b07b-4a11-9000-000000000006",
+     "name": "Synth Import Bot",
+     "avatar_url": null,
+     "type": "bot",
+     "bot": {}
+    },
+    {
+     "object": "user",
+     "id": "00000007-b07b-4a11-9000-000000000007",
+     "name": "Synth Reporting Bot",
+     "avatar_url": null,
+     "type": "bot",
+     "bot": {}
+    }
+   ]
+  }
+ },
+ "expected": {
+  "users": 7,
+  "min_pages": {
+   "users": 3
+  },
+  "identity": {
+   "users": "user_id"
+  },
+  "records": {
+   "users": [
+    {
+     "user_id": "00000001-5e57-4a11-9000-000000000001",
+     "name": "Avery Synth",
+     "user_type": "person",
+     "email": "avery@example.test"
+    },
+    {
+     "user_id": "00000002-5e57-4a11-9000-000000000002",
+     "name": "Blake Synth",
+     "user_type": "person",
+     "email": "blake@example.test"
+    },
+    {
+     "user_id": "00000003-5e57-4a11-9000-000000000003",
+     "name": "Casey Synth",
+     "user_type": "person",
+     "email": "casey@example.test"
+    },
+    {
+     "user_id": "00000004-5e57-4a11-9000-000000000004",
+     "name": "Devon Synth",
+     "user_type": "person",
+     "email": "devon@example.test"
+    },
+    {
+     "user_id": "00000005-5e57-4a11-9000-000000000005",
+     "name": "Emery Synth",
+     "user_type": "person",
+     "email": "emery@example.test"
+    },
+    {
+     "user_id": "00000006-b07b-4a11-9000-000000000006",
+     "name": "Synth Import Bot",
+     "user_type": "bot",
+     "email": null
+    },
+    {
+     "user_id": "00000007-b07b-4a11-9000-000000000007",
+     "name": "Synth Reporting Bot",
+     "user_type": "bot",
+     "email": null
+    }
+   ]
+  }
+ }
+}

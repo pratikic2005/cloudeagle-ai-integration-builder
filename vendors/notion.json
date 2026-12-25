@@ -1,0 +1,147 @@
+{
+  "vendor": "notion",
+  "display_name": "Notion",
+  "supplied_source": "https://developers.notion.com/reference/intro",
+  "allowed_doc_hosts": [
+    "developers.notion.com"
+  ],
+  "api_base_url": "https://api.notion.com/v1",
+  "secret_ref": "NOTION_TOKEN",
+  "pages": [
+    {
+      "key": "get_users",
+      "title": "List all users",
+      "url": "https://developers.notion.com/reference/get-users.md"
+    },
+    {
+      "key": "get_self",
+      "title": "Retrieve your token's bot user",
+      "url": "https://developers.notion.com/reference/get-self.md"
+    },
+    {
+      "key": "user",
+      "title": "User object",
+      "url": "https://developers.notion.com/reference/user.md"
+    },
+    {
+      "key": "authentication",
+      "title": "Authentication",
+      "url": "https://developers.notion.com/reference/authentication.md"
+    },
+    {
+      "key": "capabilities",
+      "title": "Connection capabilities",
+      "url": "https://developers.notion.com/reference/capabilities.md"
+    },
+    {
+      "key": "pagination",
+      "title": "Pagination",
+      "url": "https://developers.notion.com/reference/pagination.md"
+    },
+    {
+      "key": "request_limits",
+      "title": "Request limits",
+      "url": "https://developers.notion.com/reference/request-limits.md"
+    },
+    {
+      "key": "status_codes",
+      "title": "Status codes",
+      "url": "https://developers.notion.com/reference/status-codes.md"
+    },
+    {
+      "key": "versioning",
+      "title": "Versioning",
+      "url": "https://developers.notion.com/reference/versioning.md"
+    }
+  ],
+  "approved_read_endpoints": [
+    "GET /users"
+  ],
+  "endpoint_scopes": {
+    "GET /users": "user information"
+  },
+  "endpoint_forms": [
+    "openapi_path"
+  ],
+  "evidence_forms": [
+    "backtick",
+    "yaml_key"
+  ],
+  "static_headers": {
+    "Notion-Version": "2026-12-01"
+  },
+  "pagination": {
+    "token_param": "start_cursor",
+    "next_token_field": "next_cursor",
+    "end_values": [
+      null
+    ]
+  },
+  "denied_fields": [
+    "avatar_url",
+    "email_verified",
+    "agent_id"
+  ],
+  "denied_query_params": [],
+  "context_values": {},
+  "datasets": {
+    "users": {
+      "label": "Users",
+      "icon": "users",
+      "admin_description": "Members and bots in your Notion workspace, with their email address where your connection is allowed to see it. Notion leaves guests out of this list.",
+      "meaning": "Every member of the workspace and every bot (not just the token owner). One record per user. Guests are not part of this list.",
+      "required_outputs": {
+        "user_id": "Stable unique identifier of the user",
+        "name": "The user's display name",
+        "user_type": "Whether the user is a person or a bot"
+      },
+      "optional_outputs": {
+        "email": "The person's email address (people only; needs the email capability)"
+      }
+    }
+  },
+  "credential_presets": {
+    "full": {
+      "label": "Connection with user information, including email addresses",
+      "scopes": [
+        "user information"
+      ]
+    },
+    "no_user_info": {
+      "label": "Connection with 'No user information' (simulated misconfiguration)",
+      "scopes": []
+    }
+  },
+  "ui": {
+    "tagline": "Users",
+    "scope_note": "Whole workspace, members and bots; Notion's user list leaves out guests. Pages and databases aren't offered: Notion lists them only through POST /v1/search, and connectors here may only make GET requests.",
+    "context_check": "Workspace context resolved",
+    "lab_docs": [
+      "get_users",
+      "user"
+    ],
+    "lab_presets": [
+      {
+        "ids": [
+          "get_users#openapi"
+        ],
+        "title": "Hide the List all users reference",
+        "text": "The endpoint and every user field lose their evidence. The connector should be blocked."
+      },
+      {
+        "ids": [
+          "get_users#errors"
+        ],
+        "title": "Hide the capability note",
+        "text": "Nothing says which capability the endpoint needs. The connector should be blocked."
+      }
+    ],
+    "forbidden_help": "In the connection's settings on Notion, set User capabilities to 'Read user information including email addresses' (the connection needs {scopes}), store its token in the {secret_ref} secret, then retest.",
+    "token_help": "In the connection's settings on Notion, set User capabilities to 'Read user information including email addresses' (the connection needs {scopes}), store its token in the {secret_ref} secret, then retest."
+  },
+  "notes": "Notion API. REST GET endpoints under https://api.notion.com/v1, bearer token, required Notion-Version header, cursor pagination via start_cursor/next_cursor (null on the last page), HTTP status-code errors, 429 with Retry-After. Endpoints are documented as OpenAPI operations and response fields as YAML keys.",
+  "object_pages": [
+    "user"
+  ],
+  "permission_hints": true
+}

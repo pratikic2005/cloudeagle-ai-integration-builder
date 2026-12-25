@@ -1,0 +1,109 @@
+{
+ "success": {
+  "label": "Normal responses",
+  "description": "All methods respond normally.",
+  "inject": []
+ },
+ "rate_limit_once": {
+  "label": "Simulated rate limit (recovers)",
+  "description": "Page 2 of users.list returns HTTP 429 once with Retry-After: 2.",
+  "inject": [
+   {
+    "route": "GET /users.list",
+    "calls": [
+     2
+    ],
+    "status": 429,
+    "headers": {
+     "Retry-After": "2"
+    },
+    "body": {
+     "ok": false,
+     "error": "ratelimited"
+    }
+   }
+  ]
+ },
+ "rate_limit_persistent": {
+  "label": "Simulated rate limit (persistent)",
+  "description": "users.list returns HTTP 429 from page 2 onward; the retry budget is exhausted and results are partial.",
+  "inject": [
+   {
+    "route": "GET /users.list",
+    "calls": "from:2",
+    "status": 429,
+    "headers": {
+     "Retry-After": "30"
+    },
+    "body": {
+     "ok": false,
+     "error": "ratelimited"
+    }
+   }
+  ]
+ },
+ "error_in_200": {
+  "label": "Error inside a 200 response",
+  "description": "Page 2 of users.list answers HTTP 200 with ok=false and error 'internal_error', which Slack uses for server-side failures.",
+  "inject": [
+   {
+    "route": "GET /users.list",
+    "calls": "from:2",
+    "status": 200,
+    "body": {
+     "ok": false,
+     "error": "internal_error"
+    }
+   }
+  ]
+ },
+ "missing_field": {
+  "label": "Record missing a required field",
+  "description": "One user record arrives without its username.",
+  "inject": [],
+  "mutate": [
+   {
+    "route": "GET /users.list",
+    "index": 4,
+    "delete": "name"
+   }
+  ]
+ },
+ "timeout": {
+  "label": "Vendor timeout (persistent)",
+  "description": "conversations.list times out from page 2 onward; page 1 is kept as a partial result.",
+  "inject": [
+   {
+    "route": "GET /conversations.list",
+    "calls": "from:2",
+    "raise": "timeout"
+   }
+  ]
+ },
+ "bad_json_shape": {
+  "label": "Unexpected response shape",
+  "description": "Page 2 of conversations.list is valid JSON but a list instead of an object.",
+  "inject": [
+   {
+    "route": "GET /conversations.list",
+    "calls": [
+     2
+    ],
+    "status": 200,
+    "raw_body": "[\"unexpected\"]"
+   }
+  ]
+ },
+ "duplicate_row": {
+  "label": "Duplicate row (same count)",
+  "description": "One channel is returned twice and another is lost, so the count still matches.",
+  "inject": [],
+  "mutate": [
+   {
+    "route": "GET /conversations.list",
+    "index": 5,
+    "replace_with": 1
+   }
+  ]
+ }
+}

@@ -1,0 +1,31 @@
+{
+  "vendor": "stripe",
+  "display_name": "Stripe",
+  "supplied_source": "https://stripe.com/docs/api",
+  "allowed_doc_hosts": ["stripe.com", "docs.stripe.com"],
+  "api_base_url": "https://api.stripe.com",
+  "secret_ref": "STRIPE_SECRET_KEY",
+  "auth_style": "bearer",
+  "pages": [
+    {"key": "customers", "url": "https://stripe.com/docs/api/customers"},
+    {"key": "subscriptions", "url": "https://stripe.com/docs/api/subscriptions"},
+    {"key": "invoices", "url": "https://stripe.com/docs/api/invoices"},
+    {"key": "charges", "url": "https://stripe.com/docs/api/charges"},
+    {"key": "pagination", "url": "https://stripe.com/docs/api/pagination"},
+    {"key": "rate_limits", "url": "https://stripe.com/docs/rate-limits"},
+    {"key": "auth", "url": "https://stripe.com/docs/api/authentication"}
+  ],
+  "approved_read_endpoints": [
+    "GET /v1/customers",
+    "GET /v1/subscriptions",
+    "GET /v1/invoices",
+    "GET /v1/charges",
+    "GET /v1/customers/{id}",
+    "GET /v1/subscriptions/{id}"
+  ],
+  "pagination_style": "cursor",
+  "denied_fields": ["email", "phone", "shipping.phone", "metadata"],
+  "denied_query_params": ["email"],
+  "context_values": {},
+  "notes": "Stripe API profile. Uses cursor-based pagination with starting_after parameter."
+}

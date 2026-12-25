@@ -1,0 +1,70 @@
+{
+ "status": "output_received",
+ "error": null,
+ "provenance": {
+  "attempt_id": "20261216T183123Z-beb7f932",
+  "mode": "live",
+  "kind": "repair",
+  "label": "Live Gemini, fix 1",
+  "provider": "google-gemini-developer-api",
+  "provider_id": "gemini",
+  "provider_label": "Gemini",
+  "model_requested": "gemini-3.1-flash-lite",
+  "model_returned": "gemini-3.1-flash-lite",
+  "response_id": "-9gia4DOI7C54t4P0JygIA",
+  "finish_reason": "STOP",
+  "usage": {
+   "promptTokenCount": 22092,
+   "candidatesTokenCount": 1639,
+   "totalTokenCount": 24739,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 22092
+    }
+   ],
+   "thoughtsTokenCount": 1008,
+   "serviceTier": "standard"
+  },
+  "created_at": "2026-12-16T18:31:23+00:00",
+  "elapsed_s": 8.35,
+  "vendor": "calendly",
+  "datasets": [
+   "users",
+   "scheduled_events"
+  ],
+  "prompt_version": "p4",
+  "evidence_chunks": 123,
+  "pack_hash": "40643d9a480295f8e4bda08f337ce2c1734aecc1eb118667275915dc14f3b05f",
+  "input_fingerprint": "8cf9952d7dc8776d6078de54ccde37be17febeefb9211e0913b2381d273d5caf",
+  "artifact": "generations/20261216T183123Z-beb7f932",
+  "tier": "Free Tier confirmed by operator for this key (not verifiable by the app)",
+  "output_sha256": "36df1e1e9bf46801680b586d453408241d5b7f7fee85981d8ee49e6154929973",
+  "raw_response_sha256": "c68e3fb153f718adc3040b01a2dccd19fed142a4eb20cf817abd67a2abb77a27",
+  "repair": {
+   "round": 1,
+   "of": "20261216T183055Z-314d0089",
+   "parent_output_sha256": "debb05fe7bf5684380e8bdbd95b05af5a20f9c00040e7502ee92040766b006ec",
+   "parent_spec_hash": "bea8171e5578ee3af4501557f95fd25f2b091111bf8cb3bfc98ffacaeb77f8a1",
+   "parent_error_count": 1,
+   "findings": [
+    {
+     "code": "UNSUPPORTED_CLAIM",
+     "where": "context[0]",
+     "message": "Extract path segment 'resource' is not in the cited evidence."
+    }
+   ],
+   "changes": [
+    {
+     "path": "context[organization_uri].evidence",
+     "kind": "evidence",
+     "added": [
+      "me#200"
+     ],
+     "removed": []
+    }
+   ],
+   "only_evidence_changed": true
+  }
+ }
+}

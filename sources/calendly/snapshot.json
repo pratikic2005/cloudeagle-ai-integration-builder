@@ -1,0 +1,942 @@
+{
+ "vendor": "calendly",
+ "method": "HTTPS GET of official per-page Markdown (<page>.md)",
+ "retrieved_at": "2026-12-15T22:03:23+00:00",
+ "pages": [
+  {
+   "key": "me",
+   "url": "https://developer.calendly.com/api-docs/calendly-api/users/get-current-user.md",
+   "final_url": "https://developer.calendly.com/api-docs/calendly-api/users/get-current-user.md",
+   "content_type": "text/markdown; charset=utf-8",
+   "bytes": 7649,
+   "sha256": "bc7ead9594497d4746dda8e4b4d4ab26cfb8c8b283b0298dcaddbf786cd1952a",
+   "retrieved_at": "2026-12-15T22:03:23+00:00"
+  },
+  {
+   "key": "memberships",
+   "url": "https://developer.calendly.com/api-docs/calendly-api/organizations/list-organization-memberships.md",
+   "final_url": "https://developer.calendly.com/api-docs/calendly-api/organizations/list-organization-memberships.md",
+   "content_type": "text/markdown; charset=utf-8",
+   "bytes": 12310,
+   "sha256": "9f8b761c0b8b49490d89b6145beb74775081e42469ad88f10e6602dd599b3814",
+   "retrieved_at": "2026-12-15T22:03:23+00:00"
+  },
+  {
+   "key": "events",
+   "url": "https://developer.calendly.com/api-docs/calendly-api/scheduled-events/list-scheduled-events.md",
+   "final_url": "https://developer.calendly.com/api-docs/calendly-api/scheduled-events/list-scheduled-events.md",
+   "content_type": "text/markdown; charset=utf-8",
+   "bytes": 26284,
+   "sha256": "de810d2dcea4bfd5884dd6167bfa95c8df320777b389ae2dcd089225444eb97d",
+   "retrieved_at": "2026-12-15T22:03:23+00:00"
+  },
+  {
+   "key": "activity_log",
+   "url": "https://developer.calendly.com/api-docs/calendly-api/activity-log/list-activity-log-entries.md",
+   "final_url": "https://developer.calendly.com/api-docs/calendly-api/activity-log/list-activity-log-entries.md",
+   "content_type": "text/markdown; charset=utf-8",
+   "bytes": 14452,
+   "sha256": "2046ac4d742f7fd0d0da15d1011e72398e86cd8212aca91a4693bf29f6d11091",
+   "retrieved_at": "2026-12-15T22:03:23+00:00"
+  },
+  {
+   "key": "rate_limits",
+   "url": "https://developer.calendly.com/api-docs/overview/rate-limits.md",
+   "final_url": "https://developer.calendly.com/api-docs/overview/rate-limits.md",
+   "content_type": "text/markdown; charset=utf-8",
+   "bytes": 3538,
+   "sha256": "d7a6fe95a6a379f4629c0aea4a1b598bc01d5de58f87f035f57117f3ae33fc18",
+   "retrieved_at": "2026-12-15T22:03:23+00:00"
+  },
+  {
+   "key": "pat",
+   "url": "https://developer.calendly.com/docs/authentication/how-to-authenticate-with-personal-access-tokens.md",
+   "final_url": "https://developer.calendly.com/docs/authentication/how-to-authenticate-with-personal-access-tokens.md",
+   "content_type": "text/markdown; charset=utf-8",
+   "bytes": 2844,
+   "sha256": "a091e92ca7f5095c0bd31f94fcb79e553780a6db7e64c86e0d066f60f6bd1d0f",
+   "retrieved_at": "2026-12-15T22:03:23+00:00"
+  },
+  {
+   "key": "scopes",
+   "url": "https://developer.calendly.com/docs/authentication/scopes.md",
+   "final_url": "https://developer.calendly.com/docs/authentication/scopes.md",
+   "content_type": "text/markdown; charset=utf-8",
+   "bytes": 15047,
+   "sha256": "087c9fef5adeba109a410573b38045fc8e7192557e77026c78a04fbae31bdb0b",
+   "retrieved_at": "2026-12-15T22:03:23+00:00"
+  },
+  {
+   "key": "org_reporting",
+   "url": "https://developer.calendly.com/docs/api-guides/track-and-report-on-all-scheduled-events-across-your-organization.md",
+   "final_url": "https://developer.calendly.com/docs/api-guides/track-and-report-on-all-scheduled-events-across-your-organization.md",
+   "content_type": "text/markdown; charset=utf-8",
+   "bytes": 1860,
+   "sha256": "1cbd4fdbc91f41fce039cef44224acb5d1074478dea6204be24154a2873a458f",
+   "retrieved_at": "2026-12-15T22:03:23+00:00"
+  }
+ ],
+ "chunks": [
+  {
+   "id": "me#get-current-user",
+   "doc": "me",
+   "url": "https://developer.calendly.com/api-docs/calendly-api/users/get-current-user.md",
+   "heading": "Get current user",
+   "text": "# Get current user\nGET https://api.calendly.com/users/me\n\nReturns basic information about your user account.\n\n> `users:read`\n\nReference: https://developer.calendly.com/api-docs/calendly-api/users/get-current-user"
+  },
+  {
+   "id": "me#authentication",
+   "doc": "me",
+   "url": "https://developer.calendly.com/api-docs/calendly-api/users/get-current-user.md",
+   "heading": "Authentication",
+   "text": "## Authentication\n- `Authorization` header (bearer token, required) — OAuth 2.0\n- `Authorization` header (bearer token, required) — Personal Access Token"
+  },
+  {
+   "id": "me#response",
+   "doc": "me",
+   "url": "https://developer.calendly.com/api-docs/calendly-api/users/get-current-user.md",
+   "heading": "Response",
+   "text": "## Response\n"
+  },
+  {
+   "id": "me#200",
+   "doc": "me",
+   "url": "https://developer.calendly.com/api-docs/calendly-api/users/get-current-user.md",
+   "heading": "200",
+   "text": "### 200\nOK\n\n- `resource` (User, required) — Information about the user."
+  },
+  {
+   "id": "me#errors",
+   "doc": "me",
+   "url": "https://developer.calendly.com/api-docs/calendly-api/users/get-current-user.md",
+   "heading": "Errors",
+   "text": "## Errors\n"
+  },
+  {
+   "id": "me#401-unauthorized-error",
+   "doc": "me",
+   "url": "https://developer.calendly.com/api-docs/calendly-api/users/get-current-user.md",
+   "heading": "401 Unauthorized Error",
+   "text": "### 401 Unauthorized Error\nCannot authenticate caller\n\n- `title` (enum, required)\n  - Allowed values: `Unauthenticated`\n- `message` (enum, required)\n  - Allowed values: `The access token is invalid`, `The access token expired`, `The access token was revoked`\n- `details` (list of ErrorResponseDetailsItem, optional)"
+  },
+  {
+   "id": "me#403-forbidden-error",
+   "doc": "me",
+   "url": "https://developer.calendly.com/api-docs/calendly-api/users/get-current-user.md",
+   "heading": "403 Forbidden Error",
+   "text": "### 403 Forbidden Error\nPermission denied or insufficient scope\n\n- `Get-current-userRequestForbiddenError`\n  - GetCurrentUserRequestForbiddenError0\n  - InsufficientScopeError: InsufficientScopeError"
+  },
+  {
+   "id": "me#404-not-found-error",
+   "doc": "me",
+   "url": "https://developer.calendly.com/api-docs/calendly-api/users/get-current-user.md",
+   "heading": "404 Not Found Error",
+   "text": "### 404 Not Found Error\nRequested resource not found\n\n- `title` (enum, required)\n  - Allowed values: `Resource Not Found`\n- `message` (enum, required)\n  - Allowed values: `The server could not find the requested resource.`\n- `details` (list of ErrorResponseDetailsItem, optional)"
+  },
+  {
+   "id": "me#500-internal-server-error",
+   "doc": "me",
+   "url": "https://developer.calendly.com/api-docs/calendly-api/users/get-current-user.md",
+   "heading": "500 Internal Server Error",
+   "text": "### 500 Internal Server Error\nAn error has occurred on the server\n\n- `title` (enum, required)\n  - Allowed values: `Internal Server Error`\n- `message` (enum, required)\n  - Allowed values: `The server encountered an unexpected condition that prevented it from fulfilling the request.`\n- `details` (list of ErrorResponseDetailsItem, optional)"
+  },
+  {
+   "id": "me#types",
+   "doc": "me",
+   "url": "https://developer.calendly.com/api-docs/calendly-api/users/get-current-user.md",
+   "heading": "Types",
+   "text": "## Types\n"
+  },
+  {
+   "id": "me#user",
+   "doc": "me",
+   "url": "https://developer.calendly.com/api-docs/calendly-api/users/get-current-user.md",
+   "heading": "User",
+   "text": "### User\nInformation about the user.\n\n- `uri` (string, required) — Canonical reference (unique identifier) for the user\n- `name` (string, required) — The user's name (human-readable format)\n- `slug` (string, required) — The portion of URL for the user's scheduling page (where invitees book sessions), rendered in a human-readable format\n- `email` (string, required) — The user's email address\n- `scheduling_url` (string, required) — The URL of the user's Calendly landing page (that lists all the user's event types)\n- `timezone` (string, required) — The time zone to use when presenting time to the user\n- `avatar_url` (string, required, nullable) — The URL of the user's avatar (image)\n- `created_at` (string, required) — The moment when the user's record was created (e.g. \"2020-01-02T03:04:05.678123Z\")\n- `updated_at` (string, required) — The moment when the user's record was last updated (e.g. \"2020-01-02T03:04:05.678123Z\")\n- `current_organization` (string, required) — A unique reference to the user's current organization\n- `resource_type` (string, required) — Resource type to support polymorphic associations.\n- `locale` (enum, required) — The user's language preference\n  - Allowed values: `en`, `fr`, `es`, `de`, `pt`, `ps`\n- `time_notation` (enum, optional, default: 12h) — Time notation used by the user. Accepts \"12h\" or \"24h\" as a value.\n  - Allowed values: `12h`, `24h`"
+  },
+  {
+   "id": "me#errorresponsedetailsitem",
+   "doc": "me",
+   "url": "https://developer.calendly.com/api-docs/calendly-api/users/get-current-user.md",
+   "heading": "ErrorResponseDetailsItem",
+   "text": "### ErrorResponseDetailsItem\n- `message` (string, required)\n- `parameter` (string, optional)\n- `code` (string, optional)"
+  },
+  {
+   "id": "me#getcurrentuserrequestforbiddenerror0",
+   "doc": "me",
+   "url": "https://developer.calendly.com/api-docs/calendly-api/users/get-current-user.md",
+   "heading": "GetCurrentUserRequestForbiddenError0",
+   "text": "### GetCurrentUserRequestForbiddenError0\nError Object\n\n- `title` (enum, required)\n  - Allowed values: `Permission Denied`\n- `message` (enum, required)\n  - Allowed values: `You do not have permission to access this resource.`, `You do not have permission`\n- `details` (list of ErrorResponseDetailsItem, optional)"
+  },
+  {
+   "id": "me#insufficientscopeerror",
+   "doc": "me",
+   "url": "https://developer.calendly.com/api-docs/calendly-api/users/get-current-user.md",
+   "heading": "InsufficientScopeError",
+   "text": "### InsufficientScopeError\nCaller does not have required oauth scopes\n\n- `title` (enum, required)\n  - Allowed values: `Insufficient scope`\n- `message` (enum, required)\n  - Allowed values: `This operation requires the scopes listed in the 'required_scopes' array.`\n- `required_scopes` (list of string, required)"
+  },
+  {
+   "id": "memberships#list-organization-memberships",
+   "doc": "memberships",
+   "url": "https://developer.calendly.com/api-docs/calendly-api/organizations/list-organization-memberships.md",
+   "heading": "List Organization Memberships",
+   "text": "# List Organization Memberships\nGET https://api.calendly.com/organization_memberships\n\nUse this to list the Organization Memberships for all users belonging to an organization, use:\n\n* `user` to look up a user's membership in an organization\n\n* `organization` to look up all users that belong to the organization\n\nThis endpoint can also be used to retrieve your organization URI.\n\n> `organizations:read`\n\nReference: https://developer.calendly.com/api-docs/calendly-api/organizations/list-organization-memberships"
+  },
+  {
+   "id": "memberships#authentication",
+   "doc": "memberships",
+   "url": "https://developer.calendly.com/api-docs/calendly-api/organizations/list-organization-memberships.md",
+   "heading": "Authentication",
+   "text": "## Authentication\n- `Authorization` header (bearer token, required) — OAuth 2.0\n- `Authorization` header (bearer token, required) — Personal Access Token"
+  },
+  {
+   "id": "memberships#request",
+   "doc": "memberships",
+   "url": "https://developer.calendly.com/api-docs/calendly-api/organizations/list-organization-memberships.md",
+   "heading": "Request",
+   "text": "## Request\n"
+  },
+  {
+   "id": "memberships#query-parameters",
+   "doc": "memberships",
+   "url": "https://developer.calendly.com/api-docs/calendly-api/organizations/list-organization-memberships.md",
+   "heading": "Query parameters",
+   "text": "### Query parameters\n- `page_token` (string, optional) — The token to pass to get the next or previous portion of the collection\n- `count` (integer, optional, default: 20) — The number of rows to return\n- `email` (string, optional) — Indicates if the results should be filtered by email address\n- `organization` (string, optional) — Indicates if the results should be filtered by organization\n- `user` (string, optional) — Indicates if the results should be filtered by user\n- `role` (enum, optional) — Indicates if the results should be filtered by role\n  - Allowed values: `owner`, `admin`, `user`"
+  },
+  {
+   "id": "memberships#response",
+   "doc": "memberships",
+   "url": "https://developer.calendly.com/api-docs/calendly-api/organizations/list-organization-memberships.md",
+   "heading": "Response",
+   "text": "## Response\n"
+  },
+  {
+   "id": "memberships#200",
+   "doc": "memberships",
+   "url": "https://developer.calendly.com/api-docs/calendly-api/organizations/list-organization-memberships.md",
+   "heading": "200",
+   "text": "### 200\nOK\n\n- `collection` (list of OrganizationMembership, required)\n- `pagination` (Pagination, required)"
+  },
+  {
+   "id": "memberships#errors",
+   "doc": "memberships",
+   "url": "https://developer.calendly.com/api-docs/calendly-api/organizations/list-organization-memberships.md",
+   "heading": "Errors",
+   "text": "## Errors\n"
+  },
+  {
+   "id": "memberships#400-bad-request-error",
+   "doc": "memberships",
+   "url": "https://developer.calendly.com/api-docs/calendly-api/organizations/list-organization-memberships.md",
+   "heading": "400 Bad Request Error",
+   "text": "### 400 Bad Request Error\nRequest is not valid\n\n- `title` (enum, required)\n  - Allowed values: `Invalid Argument`\n- `message` (enum, required)\n  - Allowed values: `The supplied parameters are invalid.`\n- `details` (list of ErrorResponseDetailsItem, optional)"
+  },
+  {
+   "id": "memberships#401-unauthorized-error",
+   "doc": "memberships",
+   "url": "https://developer.calendly.com/api-docs/calendly-api/organizations/list-organization-memberships.md",
+   "heading": "401 Unauthorized Error",
+   "text": "### 401 Unauthorized Error\nCannot authenticate caller\n\n- `title` (enum, required)\n  - Allowed values: `Unauthenticated`\n- `message` (enum, required)\n  - Allowed values: `The access token is invalid`, `The access token expired`, `The access token was revoked`\n- `details` (list of ErrorResponseDetailsItem, optional)"
+  },
+  {
+   "id": "memberships#403-forbidden-error",
+   "doc": "memberships",
+   "url": "https://developer.calendly.com/api-docs/calendly-api/organizations/list-organization-memberships.md",
+   "heading": "403 Forbidden Error",
+   "text": "### 403 Forbidden Error\nCaller not authorized to perform this action or insufficient scope\n\n- `List-organization-membershipsRequestForbiddenError`\n  - UserNotInOrgGenericError: UserNotInOrgGenericError\n  - InsufficientScopeError: InsufficientScopeError"
+  },
+  {
+   "id": "memberships#404-not-found-error",
+   "doc": "memberships",
+   "url": "https://developer.calendly.com/api-docs/calendly-api/organizations/list-organization-memberships.md",
+   "heading": "404 Not Found Error",
+   "text": "### 404 Not Found Error\nRequested resource not found\n\n- `title` (enum, required)\n  - Allowed values: `Resource Not Found`\n- `message` (enum, required)\n  - Allowed values: `The server could not find the requested resource.`\n- `details` (list of ErrorResponseDetailsItem, optional)"
+  },
+  {
+   "id": "memberships#500-internal-server-error",
+   "doc": "memberships",
+   "url": "https://developer.calendly.com/api-docs/calendly-api/organizations/list-organization-memberships.md",
+   "heading": "500 Internal Server Error",
+   "text": "### 500 Internal Server Error\nAn error has occurred on the server\n\n- `title` (enum, required)\n  - Allowed values: `Internal Server Error`\n- `message` (enum, required)\n  - Allowed values: `The server encountered an unexpected condition that prevented it from fulfilling the request.`\n- `details` (list of ErrorResponseDetailsItem, optional)"
+  },
+  {
+   "id": "memberships#types",
+   "doc": "memberships",
+   "url": "https://developer.calendly.com/api-docs/calendly-api/organizations/list-organization-memberships.md",
+   "heading": "Types",
+   "text": "## Types\n"
+  },
+  {
+   "id": "memberships#organizationmembership",
+   "doc": "memberships",
+   "url": "https://developer.calendly.com/api-docs/calendly-api/organizations/list-organization-memberships.md",
+   "heading": "OrganizationMembership",
+   "text": "### OrganizationMembership\n- `uri` (string, required) — Canonical reference (unique identifier) for the membership\n- `role` (enum, required) — The user's role in the organization\n  - Allowed values: `user`, `admin`, `owner`\n- `user` (OrganizationMembershipUser, required) — Information about the user.\n- `organization` (string, required) — A unique reference to the organization\n- `updated_at` (string, required) — The moment when the membership record was last updated (e.g. \"2020-01-02T03:04:05.678123Z\")\n- `created_at` (string, required) — The moment when the membership record was created (e.g. \"2020-01-02T03:04:05.678123Z\")"
+  },
+  {
+   "id": "memberships#pagination",
+   "doc": "memberships",
+   "url": "https://developer.calendly.com/api-docs/calendly-api/organizations/list-organization-memberships.md",
+   "heading": "Pagination",
+   "text": "### Pagination\n- `count` (integer, required) — The number of rows to return\n- `next_page` (string, required, nullable) — URI to return the next page of an ordered list (\"null\" indicates no additional results are available)\n- `previous_page` (string, required, nullable) — URI to return the previous page of an ordered list (\"null\" indicates no additional results are available)\n- `next_page_token` (string, required, nullable) — Token to return the next page of an ordered list (\"null\" indicates no additional results are available)\n- `previous_page_token` (string, required, nullable) — Token to return the previous page of an ordered list (\"null\" indicates no additional results are available)"
+  },
+  {
+   "id": "memberships#errorresponsedetailsitem",
+   "doc": "memberships",
+   "url": "https://developer.calendly.com/api-docs/calendly-api/organizations/list-organization-memberships.md",
+   "heading": "ErrorResponseDetailsItem",
+   "text": "### ErrorResponseDetailsItem\n- `message` (string, required)\n- `parameter` (string, optional)\n- `code` (string, optional)"
+  },
+  {
+   "id": "memberships#usernotinorggenericerror",
+   "doc": "memberships",
+   "url": "https://developer.calendly.com/api-docs/calendly-api/organizations/list-organization-memberships.md",
+   "heading": "UserNotInOrgGenericError",
+   "text": "### UserNotInOrgGenericError\nCaller not authorized to perform this action\n\n- `details` (list of ErrorResponseDetailsItem, optional)\n- `message` (string, optional)\n- `title` (enum, optional)\n  - Allowed values: `Permission Denied`"
+  },
+  {
+   "id": "memberships#insufficientscopeerror",
+   "doc": "memberships",
+   "url": "https://developer.calendly.com/api-docs/calendly-api/organizations/list-organization-memberships.md",
+   "heading": "InsufficientScopeError",
+   "text": "### InsufficientScopeError\nCaller does not have required oauth scopes\n\n- `title` (enum, required)\n  - Allowed values: `Insufficient scope`\n- `message` (enum, required)\n  - Allowed values: `This operation requires the scopes listed in the 'required_scopes' array.`\n- `required_scopes` (list of string, required)"
+  },
+  {
+   "id": "memberships#organizationmembershipuser",
+   "doc": "memberships",
+   "url": "https://developer.calendly.com/api-docs/calendly-api/organizations/list-organization-memberships.md",
+   "heading": "OrganizationMembershipUser",
+   "text": "### OrganizationMembershipUser\nInformation about the user.\n\n- `uri` (string, required) — Canonical reference (unique identifier) for the user\n- `name` (string, required) — The user's name (human-readable format)\n- `slug` (string, required) — The portion of URL for the user's scheduling page (where invitees book sessions), rendered in a human-readable format\n- `email` (string, required) — The user's email address\n- `scheduling_url` (string, required) — The URL of the user's Calendly landing page (that lists all the user's event types)\n- `timezone` (string, required) — The time zone to use when presenting time to the user\n- `avatar_url` (string, required, nullable) — The URL of the user's avatar (image)\n- `locale` (enum, required) — The user's language preference\n  - Allowed values: `en`, `fr`, `es`, `de`, `pt`, `ps`\n- `created_at` (string, required) — The moment when the user's record was created (e.g. \"2020-01-02T03:04:05.678123Z\")\n- `updated_at` (string, required) — The moment when the user's record was last updated (e.g. \"2020-01-02T03:04:05.678123Z\")"
+  },
+  {
+   "id": "events#list-events",
+   "doc": "events",
+   "url": "https://developer.calendly.com/api-docs/calendly-api/scheduled-events/list-scheduled-events.md",
+   "heading": "List Events",
+   "text": "# List Events\nGET https://api.calendly.com/scheduled_events\n\nReturns a list of  Events.\n\n* Pass `organization` parameter to return events for that organization (requires admin/owner privilege)\n* Pass `user` parameter to return events for a specific User\n* Pass `group` parameter to return events for a specific Group (requires organization admin/owner or group admin privilege)\n\n**NOTES:**\n\n* If you are the admin/owner of the organization, you can use both `organization` and `user` to get a list of events for a specific user within your organization.\n\n* If you are the admin/owner of the organization, you can use both `organization` and `group` to get a list of events for a specific group within your organization.\n\n* `user` can only be used alone when requesting your own personal events. This will return your events within any organization that you are currently in or were a part of in the past.\n\n> `scheduled_events:read`\n\nReference: https://developer.calendly.com/api-docs/calendly-api/scheduled-events/list-scheduled-events"
+  },
+  {
+   "id": "events#authentication",
+   "doc": "events",
+   "url": "https://developer.calendly.com/api-docs/calendly-api/scheduled-events/list-scheduled-events.md",
+   "heading": "Authentication",
+   "text": "## Authentication\n- `Authorization` header (bearer token, required) — OAuth 2.0\n- `Authorization` header (bearer token, required) — Personal Access Token"
+  },
+  {
+   "id": "events#request",
+   "doc": "events",
+   "url": "https://developer.calendly.com/api-docs/calendly-api/scheduled-events/list-scheduled-events.md",
+   "heading": "Request",
+   "text": "## Request\n"
+  },
+  {
+   "id": "events#query-parameters",
+   "doc": "events",
+   "url": "https://developer.calendly.com/api-docs/calendly-api/scheduled-events/list-scheduled-events.md",
+   "heading": "Query parameters",
+   "text": "### Query parameters\n- `user` (string, optional) — Return events that are scheduled with the user associated with this URI\n- `organization` (string, optional) — Return events that are scheduled with the organization associated with this URI\n- `invitee_email` (string, optional) — Return events that are scheduled with the invitee associated with this email address\n- `status` (enum, optional) — Whether the scheduled event is `active` or `canceled`\n  - Allowed values: `active`, `canceled`\n- `sort` (string, optional) — Order results by the specified field and direction. Accepts comma-separated list of \\{field}:\\{direction} values. Supported fields are: start\\_time. Sort direction is specified as: asc, desc.\n- `min_start_time` (string, optional) — Include events with start times after this time (sample time format: \"2020-01-02T03:04:05.678123Z\"). This time should use the UTC timezone.\n- `max_start_time` (string, optional) — Include events with start times prior to this time (sample time format: \"2020-01-02T03:04:05.678123Z\"). This time should use the UTC timezone.\n- `page_token` (string, optional) — The token to pass to get the next or previous portion of the collection\n- `count` (integer, optional, default: 20) — The number of rows to return\n- `group` (string, optional) — Return events that are scheduled with the group associated with this URI"
+  },
+  {
+   "id": "events#response",
+   "doc": "events",
+   "url": "https://developer.calendly.com/api-docs/calendly-api/scheduled-events/list-scheduled-events.md",
+   "heading": "Response",
+   "text": "## Response\n"
+  },
+  {
+   "id": "events#200",
+   "doc": "events",
+   "url": "https://developer.calendly.com/api-docs/calendly-api/scheduled-events/list-scheduled-events.md",
+   "heading": "200",
+   "text": "### 200\nOK\n\n- `collection` (list of Event, required) — The set of scheduled events matching the criteria\n- `pagination` (Pagination, required)"
+  },
+  {
+   "id": "events#errors",
+   "doc": "events",
+   "url": "https://developer.calendly.com/api-docs/calendly-api/scheduled-events/list-scheduled-events.md",
+   "heading": "Errors",
+   "text": "## Errors\n"
+  },
+  {
+   "id": "events#400-bad-request-error",
+   "doc": "events",
+   "url": "https://developer.calendly.com/api-docs/calendly-api/scheduled-events/list-scheduled-events.md",
+   "heading": "400 Bad Request Error",
+   "text": "### 400 Bad Request Error\nRequest is not valid\n\n- `title` (enum, required)\n  - Allowed values: `Invalid Argument`\n- `message` (enum, required)\n  - Allowed values: `The supplied parameters are invalid.`\n- `details` (list of ErrorResponseDetailsItem, optional)"
+  },
+  {
+   "id": "events#401-unauthorized-error",
+   "doc": "events",
+   "url": "https://developer.calendly.com/api-docs/calendly-api/scheduled-events/list-scheduled-events.md",
+   "heading": "401 Unauthorized Error",
+   "text": "### 401 Unauthorized Error\nCannot authenticate caller\n\n- `title` (enum, required)\n  - Allowed values: `Unauthenticated`\n- `message` (enum, required)\n  - Allowed values: `The access token is invalid`, `The access token expired`, `The access token was revoked`\n- `details` (list of ErrorResponseDetailsItem, optional)"
+  },
+  {
+   "id": "events#403-forbidden-error",
+   "doc": "events",
+   "url": "https://developer.calendly.com/api-docs/calendly-api/scheduled-events/list-scheduled-events.md",
+   "heading": "403 Forbidden Error",
+   "text": "### 403 Forbidden Error\nPermission Denied or insufficient scope\n\n- `List-scheduled-eventsRequestForbiddenError`\n  - GetScheduledEventsError: GetScheduledEventsError\n  - InsufficientScopeError: InsufficientScopeError"
+  },
+  {
+   "id": "events#404-not-found-error",
+   "doc": "events",
+   "url": "https://developer.calendly.com/api-docs/calendly-api/scheduled-events/list-scheduled-events.md",
+   "heading": "404 Not Found Error",
+   "text": "### 404 Not Found Error\nRequested resource not found\n\n- `title` (enum, required)\n  - Allowed values: `Resource Not Found`\n- `message` (enum, required)\n  - Allowed values: `The server could not find the requested resource.`\n- `details` (list of ErrorResponseDetailsItem, optional)"
+  },
+  {
+   "id": "events#500-internal-server-error",
+   "doc": "events",
+   "url": "https://developer.calendly.com/api-docs/calendly-api/scheduled-events/list-scheduled-events.md",
+   "heading": "500 Internal Server Error",
+   "text": "### 500 Internal Server Error\nAn error has occurred on the server\n\n- `title` (enum, required)\n  - Allowed values: `Internal Server Error`\n- `message` (enum, required)\n  - Allowed values: `The server encountered an unexpected condition that prevented it from fulfilling the request.`\n- `details` (list of ErrorResponseDetailsItem, optional)"
+  },
+  {
+   "id": "events#types",
+   "doc": "events",
+   "url": "https://developer.calendly.com/api-docs/calendly-api/scheduled-events/list-scheduled-events.md",
+   "heading": "Types",
+   "text": "## Types\n"
+  },
+  {
+   "id": "events#event",
+   "doc": "events",
+   "url": "https://developer.calendly.com/api-docs/calendly-api/scheduled-events/list-scheduled-events.md",
+   "heading": "Event",
+   "text": "### Event\nInformation about a scheduled meeting\n\n- `uri` (string, required) — Canonical reference (unique identifier) for the resource\n- `name` (string, required, nullable) — The event name\n- `status` (enum, required) — Indicates if the event is \"active\" or \"canceled\"\n  - Allowed values: `active`, `canceled`\n- `start_time` (string, required) — The moment the event was scheduled to start in UTC time (e.g. \"2020-01-02T03:04:05.678123Z\").\n- `end_time` (string, required) — The moment the event was scheduled to end in UTC time (e.g. \"2020-01-02T03:04:05.678123Z\")\n- `event_type` (string, required) — The event type associated with this event\n- `location` (Location, required) — The polymorphic base type for an event location that Calendly supports\n- `invitees_counter` (EventInviteesCounter, required)\n- `created_at` (string, required) — The moment when the event was created (e.g. \"2020-01-02T03:04:05.678123Z\")\n- `updated_at` (string, required) — The moment when the event was last updated (e.g. \"2020-01-02T03:04:05.678123Z\")\n- `event_memberships` (list of EventEventMembershipsItems, required) — Event membership list\n- `event_guests` (list of Guest, required) — Additional people added to an event by an invitee\n- `calendar_event` (LegacyCalendarEvent, required, deprecated) — Information about the calendar event from the calendar provider.\n- `meeting_notes_plain` (string, optional, nullable) — The internal meeting notes (in non formatted text)\n- `meeting_notes_html` (string, optional) — The internal meeting notes (formatted with HTML)\n- `cancellation` (Cancellation, optional) — Provides data pertaining to the cancellation of the Event or the Invitee"
+  },
+  {
+   "id": "events#pagination",
+   "doc": "events",
+   "url": "https://developer.calendly.com/api-docs/calendly-api/scheduled-events/list-scheduled-events.md",
+   "heading": "Pagination",
+   "text": "### Pagination\n- `count` (integer, required) — The number of rows to return\n- `next_page` (string, required, nullable) — URI to return the next page of an ordered list (\"null\" indicates no additional results are available)\n- `previous_page` (string, required, nullable) — URI to return the previous page of an ordered list (\"null\" indicates no additional results are available)\n- `next_page_token` (string, required, nullable) — Token to return the next page of an ordered list (\"null\" indicates no additional results are available)\n- `previous_page_token` (string, required, nullable) — Token to return the previous page of an ordered list (\"null\" indicates no additional results are available)"
+  },
+  {
+   "id": "events#errorresponsedetailsitem",
+   "doc": "events",
+   "url": "https://developer.calendly.com/api-docs/calendly-api/scheduled-events/list-scheduled-events.md",
+   "heading": "ErrorResponseDetailsItem",
+   "text": "### ErrorResponseDetailsItem\n- `message` (string, required)\n- `parameter` (string, optional)\n- `code` (string, optional)"
+  },
+  {
+   "id": "events#getscheduledeventserror",
+   "doc": "events",
+   "url": "https://developer.calendly.com/api-docs/calendly-api/scheduled-events/list-scheduled-events.md",
+   "heading": "GetScheduledEventsError",
+   "text": "### GetScheduledEventsError\nPermission Denied\n\n- `title` (enum, optional)\n  - Allowed values: `Permission Denied`\n- `message` (enum, optional)\n  - Allowed values: `You do not have permission to access this resource.`, `Please also specify organization when requesting events for a user within your organization.`, `Please also specify organization when requesting events for a group within your organization.`, `This user is not in your organization`, `You do not have permission`"
+  },
+  {
+   "id": "events#insufficientscopeerror",
+   "doc": "events",
+   "url": "https://developer.calendly.com/api-docs/calendly-api/scheduled-events/list-scheduled-events.md",
+   "heading": "InsufficientScopeError",
+   "text": "### InsufficientScopeError\nCaller does not have required oauth scopes\n\n- `title` (enum, required)\n  - Allowed values: `Insufficient scope`\n- `message` (enum, required)\n  - Allowed values: `This operation requires the scopes listed in the 'required_scopes' array.`\n- `required_scopes` (list of string, required)"
+  },
+  {
+   "id": "events#location",
+   "doc": "events",
+   "url": "https://developer.calendly.com/api-docs/calendly-api/scheduled-events/list-scheduled-events.md",
+   "heading": "Location",
+   "text": "### Location\nThe polymorphic base type for an event location that Calendly supports\n\n- In-Person Meeting: InPersonMeeting\n- Outbound Call: OutboundCall\n- Inbound Call: InboundCall\n- Google Conference: GoogleConference\n- Zoom Conference: ZoomConference\n- GoToMeeting Conference: GotoMeetingConference\n- Microsoft Teams Conference: MicrosoftTeamsConference\n- Custom Location: CustomLocation\n- Invitee Specified Location: InviteeSpecifiedLocation\n- WebEx Conference: WebExConference"
+  },
+  {
+   "id": "events#eventinviteescounter",
+   "doc": "events",
+   "url": "https://developer.calendly.com/api-docs/calendly-api/scheduled-events/list-scheduled-events.md",
+   "heading": "EventInviteesCounter",
+   "text": "### EventInviteesCounter\n- `total` (double, required) — Total invitees for an event, including invitees that have canceled\n- `active` (double, required) — Total invitees for an event that have not canceled\n- `limit` (double, required) — Maximum number of active invitees that can book the event"
+  },
+  {
+   "id": "events#eventeventmembershipsitems",
+   "doc": "events",
+   "url": "https://developer.calendly.com/api-docs/calendly-api/scheduled-events/list-scheduled-events.md",
+   "heading": "EventEventMembershipsItems",
+   "text": "### EventEventMembershipsItems\n- `user` (string, required) — Canonical reference (unique identifier) for the user\n- `user_email` (string, optional) — The user's email\n- `user_name` (string, optional) — The user's name\n- `buffered_end_time` (string, optional) — The moment the membership's time buffer ends for the event in UTC time\n- `buffered_start_time` (string, optional) — The moment the membership's time buffer starts for the event in UTC time"
+  },
+  {
+   "id": "events#guest",
+   "doc": "events",
+   "url": "https://developer.calendly.com/api-docs/calendly-api/scheduled-events/list-scheduled-events.md",
+   "heading": "Guest",
+   "text": "### Guest\nAn individual whom an invitee has invited to be a guest attendee to an event\n\n- `email` (string, required)\n- `created_at` (string, required)\n- `updated_at` (string, required)"
+  },
+  {
+   "id": "events#legacycalendarevent",
+   "doc": "events",
+   "url": "https://developer.calendly.com/api-docs/calendly-api/scheduled-events/list-scheduled-events.md",
+   "heading": "LegacyCalendarEvent",
+   "text": "### LegacyCalendarEvent\nInformation about the calendar event from the calendar provider.\n\n- `kind` (enum, required, deprecated) — Indicates the calendar provider the event belongs to.\n  - Allowed values: `exchange`, `google`, `icloud`, `outlook`, `outlook_desktop`\n- `external_id` (string, required, deprecated) — the id provided from the calendar provider for this calendar event."
+  },
+  {
+   "id": "events#cancellation",
+   "doc": "events",
+   "url": "https://developer.calendly.com/api-docs/calendly-api/scheduled-events/list-scheduled-events.md",
+   "heading": "Cancellation",
+   "text": "### Cancellation\nProvides data pertaining to the cancellation of the Event or the Invitee\n\n- `canceled_by` (string, required) — Name of the person whom canceled\n- `reason` (string, required, nullable) — Reason that the cancellation occurred\n- `canceler_type` (enum, required)\n  - Allowed values: `host`, `invitee`\n- `created_at` (string, required) — The moment when the cancellation was created"
+  },
+  {
+   "id": "events#inpersonmeeting",
+   "doc": "events",
+   "url": "https://developer.calendly.com/api-docs/calendly-api/scheduled-events/list-scheduled-events.md",
+   "heading": "InPersonMeeting",
+   "text": "### InPersonMeeting\nInformation about the physical (in-person) event location\n\n- `type` (enum, required) — Indicates that the event will be an in-person meeting.\n  - Allowed values: `physical`\n- `location` (string, required) — The physical location specified by the event host (publisher)\n- `additional_info` (string, optional)"
+  },
+  {
+   "id": "events#outboundcall",
+   "doc": "events",
+   "url": "https://developer.calendly.com/api-docs/calendly-api/scheduled-events/list-scheduled-events.md",
+   "heading": "OutboundCall",
+   "text": "### OutboundCall\nMeeting publisher will call the Invitee\n\n- `type` (enum, required) — Indicates that the event host (publisher) will call the invitee\n  - Allowed values: `outbound_call`\n- `location` (string, required, nullable) — The phone number the event host (publisher) will use to call the invitee"
+  },
+  {
+   "id": "events#inboundcall",
+   "doc": "events",
+   "url": "https://developer.calendly.com/api-docs/calendly-api/scheduled-events/list-scheduled-events.md",
+   "heading": "InboundCall",
+   "text": "### InboundCall\nInvitee will call meeting publisher at the specified phone number\n\n- `type` (enum, required) — Indicates that the invitee will call the event host\n  - Allowed values: `inbound_call`\n- `location` (string, required) — The phone number the invitee will use to call the event host (publisher)\n- `additional_info` (string, optional)"
+  },
+  {
+   "id": "events#googleconference",
+   "doc": "events",
+   "url": "https://developer.calendly.com/api-docs/calendly-api/scheduled-events/list-scheduled-events.md",
+   "heading": "GoogleConference",
+   "text": "### GoogleConference\nDetails about an Event that will take place using a Google Meet / Hangout conference. Location details will not be available 6 months after event has occurred.\n\n- `type` (enum, required) — The event location is a Google Meet or Hangouts conference\n  - Allowed values: `google_conference`\n- `status` (enum, required, nullable) — Indicates the current status of the Google conference \\* Expect only `pushed` status to have a non-`null` value for the `join_url` field. - `processing` Location details generation pending - `initiated` Requesting location details from Google - `pushed` Location details are available - `failed` Error occurred or event has been canceled - `null` Location details are no longer available\n  - Allowed values: `processing`, `initiated`, `pushed`, `failed`\n- `join_url` (string, required, nullable) — Google conference meeting url"
+  },
+  {
+   "id": "events#zoomconference",
+   "doc": "events",
+   "url": "https://developer.calendly.com/api-docs/calendly-api/scheduled-events/list-scheduled-events.md",
+   "heading": "ZoomConference",
+   "text": "### ZoomConference\nMeeting will take place in a Zoom conference. Location details will not be available 6 months after event has occurred.\n\n- `type` (enum, required) — The event location is a Zoom conference\n  - Allowed values: `zoom`\n- `status` (enum, required, nullable) — Indicates the current status of the Zoom conference \\* Expect only `pushed` status to have non-`null` values for `join_url` & `data` fields. - `processing` Location details generation pending - `initiated` Requesting location details from Zoom - `pushed` Location details are available - `failed` Error occurred or event has been canceled - `null` Location details are no longer available\n  - Allowed values: `processing`, `initiated`, `pushed`, `failed`\n- `join_url` (string, required, nullable) — Zoom meeting url\n- `data` (ZoomConferenceData, required, nullable) — The conference metadata supplied by Zoom"
+  },
+  {
+   "id": "events#gotomeetingconference",
+   "doc": "events",
+   "url": "https://developer.calendly.com/api-docs/calendly-api/scheduled-events/list-scheduled-events.md",
+   "heading": "GotoMeetingConference",
+   "text": "### GotoMeetingConference\nDetails about an Event that will take place using a GotoMeeting conference. Location details will not be available 6 months after event has occurred.\n\n- `type` (enum, required) — The event location is a GoToMeeting conference\n  - Allowed values: `gotomeeting`\n- `status` (enum, required, nullable) — Indicates the current status of the GoToMeeting conference \\* Expect only `pushed` status to have non-`null` values for `join_url` & `data` fields. - `processing` Location details generation pending - `initiated` Requesting location details from GoToMeeting - `pushed` Location details are available - `failed` Error occurred or event has been canceled - `null` Location details are no longer available\n  - Allowed values: `initiated`, `processing`, `pushed`, `failed`\n- `join_url` (string, required, nullable) — GoToMeeting conference meeting url\n- `data` (GotoMeetingConferenceData, required, nullable) — The conference metadata supplied by GoToMeeting"
+  },
+  {
+   "id": "events#microsoftteamsconference",
+   "doc": "events",
+   "url": "https://developer.calendly.com/api-docs/calendly-api/scheduled-events/list-scheduled-events.md",
+   "heading": "MicrosoftTeamsConference",
+   "text": "### MicrosoftTeamsConference\nMeeting will take place in a Microsoft Teams conference. Location details will not be available 6 months after event has occurred.\n\n- `type` (enum, required) — The event location is a Microsoft Teams conference\n  - Allowed values: `microsoft_teams_conference`\n- `status` (enum, required, nullable) — Indicates the current status of the Microsoft Teams conference \\* Expect only `pushed` status to have non-`null` values for `join_url` & `data` fields. - `processing` Location details generation pending - `initiated` Requesting location details from MS Teams - `pushed` Location details are available - `failed` Error occurred or event has been canceled - `null` Location details are no longer available\n  - Allowed values: `processing`, `initiated`, `pushed`, `failed`\n- `join_url` (string, required, nullable) — Microsoft Teams meeting url\n- `data` (MicrosoftTeamsConferenceData, required, nullable) — The conference metadata supplied by Microsoft Teams"
+  },
+  {
+   "id": "events#customlocation",
+   "doc": "events",
+   "url": "https://developer.calendly.com/api-docs/calendly-api/scheduled-events/list-scheduled-events.md",
+   "heading": "CustomLocation",
+   "text": "### CustomLocation\nUse this to describe an existing Calendly-supported event location.\n\n- `type` (enum, required) — The event location doesn't fall into a standard category defined by the event host (publisher)\n  - Allowed values: `custom`\n- `location` (string, required, nullable) — The location description provided by the event host (publisher)"
+  },
+  {
+   "id": "events#inviteespecifiedlocation",
+   "doc": "events",
+   "url": "https://developer.calendly.com/api-docs/calendly-api/scheduled-events/list-scheduled-events.md",
+   "heading": "InviteeSpecifiedLocation",
+   "text": "### InviteeSpecifiedLocation\nInformation about an event location that’s specified by the invitee.\n\n- `type` (enum, required) — The event location selected by the invitee\n  - Allowed values: `ask_invitee`\n- `location` (string, required) — The event location description provided by the invitee"
+  },
+  {
+   "id": "events#webexconference",
+   "doc": "events",
+   "url": "https://developer.calendly.com/api-docs/calendly-api/scheduled-events/list-scheduled-events.md",
+   "heading": "WebExConference",
+   "text": "### WebExConference\nDetails about an Event that will take place using a WebEx conference. Location details will not be available 6 months after event has occurred.\n\n- `type` (enum, required) — The event location is a WebEx conference\n  - Allowed values: `webex_conference`\n- `status` (enum, required, nullable) — Indicates the current status of the WebEx conference \\* Expect only `pushed` status to have non-`null` values for `join_url` & `data` fields. - `processing` Location details generation pending - `initiated` Requesting location details from WebEx - `pushed` Location details are available - `failed` Error occurred or event has been canceled - `null` Location details are no longer available\n  - Allowed values: `processing`, `initiated`, `pushed`, `failed`\n- `join_url` (string, required, nullable) — WebEx conference meeting url\n- `data` (WebExConferenceData, required, nullable) — The conference metadata supplied by WebEx"
+  },
+  {
+   "id": "events#zoomconferencedata",
+   "doc": "events",
+   "url": "https://developer.calendly.com/api-docs/calendly-api/scheduled-events/list-scheduled-events.md",
+   "heading": "ZoomConferenceData",
+   "text": "### ZoomConferenceData\nThe conference metadata supplied by Zoom\n\n- `id` (ZoomConferenceDataId, optional) — The conference ID provided by Zoom\n- `settings` (ZoomConferenceDataSettings, optional)\n- `extra` (ZoomConferenceDataExtra, optional)\n- `password` (string, optional) — Zoom meeting password"
+  },
+  {
+   "id": "events#gotomeetingconferencedata",
+   "doc": "events",
+   "url": "https://developer.calendly.com/api-docs/calendly-api/scheduled-events/list-scheduled-events.md",
+   "heading": "GotoMeetingConferenceData",
+   "text": "### GotoMeetingConferenceData\nThe conference metadata supplied by GoToMeeting\n\n- `uniqueMeetingId` (double, optional) — Canonical reference (unique identifier) for the GoToMeeting conference\n- `conferenceCallInfo` (string, optional)"
+  },
+  {
+   "id": "events#microsoftteamsconferencedata",
+   "doc": "events",
+   "url": "https://developer.calendly.com/api-docs/calendly-api/scheduled-events/list-scheduled-events.md",
+   "heading": "MicrosoftTeamsConferenceData",
+   "text": "### MicrosoftTeamsConferenceData\nThe conference metadata supplied by Microsoft Teams\n\n- `id` (string, optional) — The conference ID provided by Microsoft Teams\n- `audioConferencing` (MicrosoftTeamsConferenceDataAudioConferencing, optional, nullable)"
+  },
+  {
+   "id": "events#webexconferencedata",
+   "doc": "events",
+   "url": "https://developer.calendly.com/api-docs/calendly-api/scheduled-events/list-scheduled-events.md",
+   "heading": "WebExConferenceData",
+   "text": "### WebExConferenceData\nThe conference metadata supplied by WebEx\n\n- `id` (string, required) — Canonical reference (unique identifier) for the WebEx conference\n- `telephony` (WebExConferenceDataTelephony, required)\n- `password` (string, required)"
+  },
+  {
+   "id": "events#zoomconferencedataid",
+   "doc": "events",
+   "url": "https://developer.calendly.com/api-docs/calendly-api/scheduled-events/list-scheduled-events.md",
+   "heading": "ZoomConferenceDataId",
+   "text": "### ZoomConferenceDataId\nThe conference ID provided by Zoom\n\n- string\n- integer"
+  },
+  {
+   "id": "events#zoomconferencedatasettings",
+   "doc": "events",
+   "url": "https://developer.calendly.com/api-docs/calendly-api/scheduled-events/list-scheduled-events.md",
+   "heading": "ZoomConferenceDataSettings",
+   "text": "### ZoomConferenceDataSettings\n- `global_dial_in_numbers` (list of ZoomConferenceDataSettingsGlobalDialInNumbersItems, optional)"
+  },
+  {
+   "id": "events#zoomconferencedataextra",
+   "doc": "events",
+   "url": "https://developer.calendly.com/api-docs/calendly-api/scheduled-events/list-scheduled-events.md",
+   "heading": "ZoomConferenceDataExtra",
+   "text": "### ZoomConferenceDataExtra\n- `intl_numbers_url` (string, optional) — Zoom International Dial-in Numbers URL"
+  },
+  {
+   "id": "events#microsoftteamsconferencedataaudioconferencing",
+   "doc": "events",
+   "url": "https://developer.calendly.com/api-docs/calendly-api/scheduled-events/list-scheduled-events.md",
+   "heading": "MicrosoftTeamsConferenceDataAudioConferencing",
+   "text": "### MicrosoftTeamsConferenceDataAudioConferencing\n- `conferenceId` (string, optional)\n- `dialinUrl` (string, optional)\n- `tollNumber` (string, optional)"
+  },
+  {
+   "id": "events#webexconferencedatatelephony",
+   "doc": "events",
+   "url": "https://developer.calendly.com/api-docs/calendly-api/scheduled-events/list-scheduled-events.md",
+   "heading": "WebExConferenceDataTelephony",
+   "text": "### WebExConferenceDataTelephony\n- `callInNumbers` (list of WebExConferenceDataTelephonyCallInNumbersItems, required)"
+  },
+  {
+   "id": "events#zoomconferencedatasettingsglobaldialinnumbersitems",
+   "doc": "events",
+   "url": "https://developer.calendly.com/api-docs/calendly-api/scheduled-events/list-scheduled-events.md",
+   "heading": "ZoomConferenceDataSettingsGlobalDialInNumbersItems",
+   "text": "### ZoomConferenceDataSettingsGlobalDialInNumbersItems\n- `number` (string, optional) — Phone number\n- `country` (string, optional) — Country code\n- `type` (string, optional)\n- `city` (string, optional)\n- `country_name` (string, optional)"
+  },
+  {
+   "id": "events#webexconferencedatatelephonycallinnumbersitems",
+   "doc": "events",
+   "url": "https://developer.calendly.com/api-docs/calendly-api/scheduled-events/list-scheduled-events.md",
+   "heading": "WebExConferenceDataTelephonyCallInNumbersItems",
+   "text": "### WebExConferenceDataTelephonyCallInNumbersItems\n- `label` (string, required)\n- `callInNumber` (string, required)\n- `tollType` (string, required)"
+  },
+  {
+   "id": "activity_log#list-activity-log-entries",
+   "doc": "activity_log",
+   "url": "https://developer.calendly.com/api-docs/calendly-api/activity-log/list-activity-log-entries.md",
+   "heading": "List activity log entries",
+   "text": "# List activity log entries\nGET https://api.calendly.com/activity_log_entries\n\n> This endpoint requires an Enterprise subscription.\n\n> `activity_log:read`\n\nReturns a list of activity log entries\n\nReference: https://developer.calendly.com/api-docs/calendly-api/activity-log/list-activity-log-entries"
+  },
+  {
+   "id": "activity_log#authentication",
+   "doc": "activity_log",
+   "url": "https://developer.calendly.com/api-docs/calendly-api/activity-log/list-activity-log-entries.md",
+   "heading": "Authentication",
+   "text": "## Authentication\n- `Authorization` header (bearer token, required) — OAuth 2.0\n- `Authorization` header (bearer token, required) — Personal Access Token"
+  },
+  {
+   "id": "activity_log#request",
+   "doc": "activity_log",
+   "url": "https://developer.calendly.com/api-docs/calendly-api/activity-log/list-activity-log-entries.md",
+   "heading": "Request",
+   "text": "## Request\n"
+  },
+  {
+   "id": "activity_log#query-parameters",
+   "doc": "activity_log",
+   "url": "https://developer.calendly.com/api-docs/calendly-api/activity-log/list-activity-log-entries.md",
+   "heading": "Query parameters",
+   "text": "### Query parameters\n- `organization` (string, required) — Return activity log entries from the organization associated with this URI\n- `search_term` (string, optional) — Filters entries based on the search term. Supported operators: - `|` - to allow filtering by one term or another. Example: `this | that` - `+` - to allow filtering by one term and another. Example: `this + that` - `\"` - to allow filtering by an exact search term. Example: `\"email@website.com\"` - `-` - to omit specific terms from results. Example: `Added -User` - `()` - to allow specifying precedence during a search. Example: `(this + that) OR (person + place)` - `*` - to allow prefix searching. Example `*@other-website.com`\n- `actor` (list of string, optional) — Return entries from the user(s) associated with the provided URIs\n- `sort` (list of enum, optional, default: [\"occurred_at:desc\"]) — Order results by the specified field and direction. List of \\{field}:\\{direction} values.\n  - Allowed values: `action:asc`, `action:desc`, `actor.display_name:asc`, `actor.display_name:desc`, `actor.uri:asc`, `actor.uri:desc`, `namespace:asc`, `namespace:desc`, `occurred_at:asc`, `occurred_at:desc`\n- `min_occurred_at` (string, optional) — Include entries that occurred after this time (sample time format: \"2020-01-02T03:04:05.678Z\"). This time should use the UTC timezone.\n- `max_occurred_at` (string, optional) — Include entries that occurred prior to this time (sample time format: \"2020-01-02T03:04:05.678Z\"). This time should use the UTC timezone.\n- `page_token` (string, optional) — The token to pass to get the next portion of the collection\n- `count` (integer, optional, default: 20) — The number of rows to return\n- `namespace` (list of string, optional) — The categories of the entries\n- `action` (list of string, optional) — The action(s) associated with the entries"
+  },
+  {
+   "id": "activity_log#response",
+   "doc": "activity_log",
+   "url": "https://developer.calendly.com/api-docs/calendly-api/activity-log/list-activity-log-entries.md",
+   "heading": "Response",
+   "text": "## Response\n"
+  },
+  {
+   "id": "activity_log#200",
+   "doc": "activity_log",
+   "url": "https://developer.calendly.com/api-docs/calendly-api/activity-log/list-activity-log-entries.md",
+   "heading": "200",
+   "text": "### 200\nOK\n\n- `collection` (list of Entry, required) — The set of activity log entries matching the criteria\n- `pagination` (Pagination, required)\n- `total_count` (integer, required) — Total number of records based on search criteria\n- `exceeds_max_total_count` (boolean, required) — If there are more search results than the total_count field indicates, pagination will continue to return results past the total_count field value.\n- `last_event_time` (string, optional, nullable) — The date and time of the newest entry (format: \"2020-01-02T03:04:05.678Z\") in the collection array."
+  },
+  {
+   "id": "activity_log#errors",
+   "doc": "activity_log",
+   "url": "https://developer.calendly.com/api-docs/calendly-api/activity-log/list-activity-log-entries.md",
+   "heading": "Errors",
+   "text": "## Errors\n"
+  },
+  {
+   "id": "activity_log#400-bad-request-error",
+   "doc": "activity_log",
+   "url": "https://developer.calendly.com/api-docs/calendly-api/activity-log/list-activity-log-entries.md",
+   "heading": "400 Bad Request Error",
+   "text": "### 400 Bad Request Error\nRequest is not valid\n\n- `title` (enum, required)\n  - Allowed values: `Invalid Argument`\n- `message` (enum, required)\n  - Allowed values: `The supplied parameters are invalid.`\n- `details` (list of ErrorResponseDetailsItem, optional)"
+  },
+  {
+   "id": "activity_log#403-forbidden-error",
+   "doc": "activity_log",
+   "url": "https://developer.calendly.com/api-docs/calendly-api/activity-log/list-activity-log-entries.md",
+   "heading": "403 Forbidden Error",
+   "text": "### 403 Forbidden Error\nPermission Denied or insufficient scope\n\n- `List-activity-log-entriesRequestForbiddenError`\n  - EnterpriseOwnerAdminError: EnterpriseOwnerAdminError\n  - InsufficientScopeError: InsufficientScopeError"
+  },
+  {
+   "id": "activity_log#404-not-found-error",
+   "doc": "activity_log",
+   "url": "https://developer.calendly.com/api-docs/calendly-api/activity-log/list-activity-log-entries.md",
+   "heading": "404 Not Found Error",
+   "text": "### 404 Not Found Error\nRequested resource not found\n\n- `title` (enum, required)\n  - Allowed values: `Resource Not Found`\n- `message` (enum, required)\n  - Allowed values: `The server could not find the requested resource.`\n- `details` (list of ErrorResponseDetailsItem, optional)"
+  },
+  {
+   "id": "activity_log#500-internal-server-error",
+   "doc": "activity_log",
+   "url": "https://developer.calendly.com/api-docs/calendly-api/activity-log/list-activity-log-entries.md",
+   "heading": "500 Internal Server Error",
+   "text": "### 500 Internal Server Error\nAn error has occurred on the server\n\n- `title` (enum, required)\n  - Allowed values: `Internal Server Error`\n- `message` (enum, required)\n  - Allowed values: `The server encountered an unexpected condition that prevented it from fulfilling the request.`\n- `details` (list of ErrorResponseDetailsItem, optional)"
+  },
+  {
+   "id": "activity_log#types",
+   "doc": "activity_log",
+   "url": "https://developer.calendly.com/api-docs/calendly-api/activity-log/list-activity-log-entries.md",
+   "heading": "Types",
+   "text": "## Types\n"
+  },
+  {
+   "id": "activity_log#entry",
+   "doc": "activity_log",
+   "url": "https://developer.calendly.com/api-docs/calendly-api/activity-log/list-activity-log-entries.md",
+   "heading": "Entry",
+   "text": "### Entry\nObject for a created activity log record\n\n- `occurred_at` (string, required) — The date and time of the entry (format: \"2020-01-02T03:04:05.678Z\").\n- `details` (EntryDetails, required)\n- `fully_qualified_name` (string, required)\n- `uri` (string, required)\n- `namespace` (string, required)\n- `action` (string, required)\n- `organization` (string, required)\n- `actor` (Actor, optional) — The Calendly actor that took the action creating the activity log entrySpecific actors:Calendly SystemUsed when an action is performed by the Calendly system and not triggered directly by a user interaction.Example:```json { \"display_name\": \"Calendly System\", \"type\": \"System\" } ```Calendly Support Used when an action is performed by Calendly support.Example:```json { \"display_name\": \"Calendly Support\", \"organization\": { \"uri\": \"https://api.calendly.com/organizations/AAAAAAAAAAAAAAAA\" }, \"type\": \"User\", \"uri\": \"https://api.calendly.com/users/AAAAAAAAAAAAAAAA\" } ```"
+  },
+  {
+   "id": "activity_log#pagination",
+   "doc": "activity_log",
+   "url": "https://developer.calendly.com/api-docs/calendly-api/activity-log/list-activity-log-entries.md",
+   "heading": "Pagination",
+   "text": "### Pagination\n- `count` (integer, required) — The number of rows to return\n- `next_page` (string, required, nullable) — URI to return the next page of an ordered list (\"null\" indicates no additional results are available)\n- `previous_page` (string, required, nullable) — URI to return the previous page of an ordered list (\"null\" indicates no additional results are available)\n- `next_page_token` (string, required, nullable) — Token to return the next page of an ordered list (\"null\" indicates no additional results are available)\n- `previous_page_token` (string, required, nullable) — Token to return the previous page of an ordered list (\"null\" indicates no additional results are available)"
+  },
+  {
+   "id": "activity_log#errorresponsedetailsitem",
+   "doc": "activity_log",
+   "url": "https://developer.calendly.com/api-docs/calendly-api/activity-log/list-activity-log-entries.md",
+   "heading": "ErrorResponseDetailsItem",
+   "text": "### ErrorResponseDetailsItem\n- `message` (string, required)\n- `parameter` (string, optional)\n- `code` (string, optional)"
+  },
+  {
+   "id": "activity_log#enterpriseowneradminerror",
+   "doc": "activity_log",
+   "url": "https://developer.calendly.com/api-docs/calendly-api/activity-log/list-activity-log-entries.md",
+   "heading": "EnterpriseOwnerAdminError",
+   "text": "### EnterpriseOwnerAdminError\nPermission Denied\n\n- `title` (enum, optional)\n  - Allowed values: `Permission Denied`\n- `message` (enum, optional)\n  - Allowed values: `Please upgrade your Calendly account to Enterprise.`, `You do not have permission to access this resource.`"
+  },
+  {
+   "id": "activity_log#insufficientscopeerror",
+   "doc": "activity_log",
+   "url": "https://developer.calendly.com/api-docs/calendly-api/activity-log/list-activity-log-entries.md",
+   "heading": "InsufficientScopeError",
+   "text": "### InsufficientScopeError\nCaller does not have required oauth scopes\n\n- `title` (enum, required)\n  - Allowed values: `Insufficient scope`\n- `message` (enum, required)\n  - Allowed values: `This operation requires the scopes listed in the 'required_scopes' array.`\n- `required_scopes` (list of string, required)"
+  },
+  {
+   "id": "activity_log#entrydetails",
+   "doc": "activity_log",
+   "url": "https://developer.calendly.com/api-docs/calendly-api/activity-log/list-activity-log-entries.md",
+   "heading": "EntryDetails",
+   "text": "### EntryDetails\n"
+  },
+  {
+   "id": "activity_log#actor",
+   "doc": "activity_log",
+   "url": "https://developer.calendly.com/api-docs/calendly-api/activity-log/list-activity-log-entries.md",
+   "heading": "Actor",
+   "text": "### Actor\nThe Calendly actor that took the action creating the activity log entrySpecific actors:Calendly SystemUsed when an action is performed by the Calendly system and not triggered directly by a user interaction.Example:```json { \"display_name\": \"Calendly System\", \"type\": \"System\" } ```Calendly Support Used when an action is performed by Calendly support.Example:```json { \"display_name\": \"Calendly Support\", \"organization\": { \"uri\": \"https://api.calendly.com/organizations/AAAAAAAAAAAAAAAA\" }, \"type\": \"User\", \"uri\": \"https://api.calendly.com/users/AAAAAAAAAAAAAAAA\" } ```\n\n- `type` (string, required) — The type of actor\n- `uri` (string, optional) — Canonical reference (unique identifier) for the user\n- `organization` (ActorOrganization, optional)\n- `group` (ActorGroup, optional) — User group information about the actor\n- `display_name` (string, optional) — The user's name (human-readable format)\n- `alternative_identifier` (string, optional) — Username of the actor"
+  },
+  {
+   "id": "activity_log#actororganization",
+   "doc": "activity_log",
+   "url": "https://developer.calendly.com/api-docs/calendly-api/activity-log/list-activity-log-entries.md",
+   "heading": "ActorOrganization",
+   "text": "### ActorOrganization\n- `uri` (string, optional) — Canonical reference (unique identifier) for the organization\n- `role` (string, optional) — The actors' role in the organization"
+  },
+  {
+   "id": "activity_log#actorgroup",
+   "doc": "activity_log",
+   "url": "https://developer.calendly.com/api-docs/calendly-api/activity-log/list-activity-log-entries.md",
+   "heading": "ActorGroup",
+   "text": "### ActorGroup\nUser group information about the actor\n\n- `uri` (string, optional) — Canonical reference (unique identifier) for the user group\n- `name` (string, optional) — Name of the user group\n- `role` (string, optional) — The actor's role in the user group"
+  },
+  {
+   "id": "rate_limits#rate-limits",
+   "doc": "rate_limits",
+   "url": "https://developer.calendly.com/api-docs/overview/rate-limits.md",
+   "heading": "Rate Limits",
+   "text": "# Rate Limits\nCalendly's API uses **user-based rate limiting** to ensure service quality, system stability, and fair usage across customers."
+  },
+  {
+   "id": "rate_limits#current-rate-limits",
+   "doc": "rate_limits",
+   "url": "https://developer.calendly.com/api-docs/overview/rate-limits.md",
+   "heading": "Current Rate Limits",
+   "text": "## Current Rate Limits\n| Billing Tier | Rate Limit                       |\n| ------------ | -------------------------------- |\n| Paid Plans   | 500 requests per user per minute |\n| Free Plan    | 50 requests per user per minute  |\n\n> **Note**\n>\n> * These limits apply to both direct API calls and calls made through third-party integrations.\n> * Rate limits are enforced per user.\n> * Only 8 OAuth tokens per user can be requested within a span of 1 minute."
+  },
+  {
+   "id": "rate_limits#endpoint-specific-rate-limits",
+   "doc": "rate_limits",
+   "url": "https://developer.calendly.com/api-docs/overview/rate-limits.md",
+   "heading": "Endpoint Specific Rate Limits",
+   "text": "## Endpoint Specific Rate Limits\n| Endpoint             | Billing Tier                | Rate Limit                       |\n| -------------------- | --------------------------- | -------------------------------- |\n| Create Event Invitee | Free                        | 5 requests per user per day      |\n| Create Event Invitee | Trial                       | 5 requests per user per day      |\n| Create Event Invitee | Paid, Non-Enterprise        | 10 requests per user per minute  |\n| Create Event Invitee | Paid, Non-Enterprise        | 50 requests per user per hour    |\n| Create Event Invitee | Paid, Non-Enterprise        | 100 requests per user per day    |\n| Create Event Invitee | Enterprise                  | 500 requests per user per minute |\n| Delete Contact       | Plans with the Contacts API | 20 requests per user per minute  |\n\nThe Delete Contact limit counts all Contact deletes for the user, from the API and from the Calendly app."
+  },
+  {
+   "id": "rate_limits#behavior-when-rate-limits-are-exceeded",
+   "doc": "rate_limits",
+   "url": "https://developer.calendly.com/api-docs/overview/rate-limits.md",
+   "heading": "Behavior When Rate Limits Are Exceeded",
+   "text": "## Behavior When Rate Limits Are Exceeded\nIf you exceed your allowed rate limit, the Calendly API will respond with:\n\n```json\nHTTP/2 429 Too Many Requests\nDate: Wed, 10 Jan 2024 12:00:00 GMT\nContent-Type: application/json\nX-RateLimit-Limit: {your limit}\nX-RateLimit-Remaining: 0\nX-RateLimit-Reset: 60\n```\n\nAll responses include the following headers:\n\n| Header                  | Description                                                     |\n| ----------------------- | --------------------------------------------------------------- |\n| `X-RateLimit-Limit`     | Your rate limit ceiling                                         |\n| `X-RateLimit-Remaining` | Number of requests left in the current window                   |\n| `X-RateLimit-Reset`     | Number of seconds until the limit resets (typically 60 seconds) |\n\nThe `X-RateLimit-*` headers show your general rate limit. They do not show the Delete Contact limit. A `429` response from the Delete Contact limit can include a `Retry-After` header. Its value is the number of seconds to wait. When the header is present, use it and not `X-RateLimit-Reset`."
+  },
+  {
+   "id": "rate_limits#best-practices",
+   "doc": "rate_limits",
+   "url": "https://developer.calendly.com/api-docs/overview/rate-limits.md",
+   "heading": "Best Practices",
+   "text": "## Best Practices\n* Use the `X-RateLimit-Remaining` and `X-RateLimit-Reset` headers to monitor and manage your API usage.\n* If you receive a `429` response, wait until the `X-RateLimit-Reset` time has elapsed before retrying.\n* Implement **exponential backoff** or **retry-after** logic to gracefully handle retries."
+  },
+  {
+   "id": "pat#personal-access-tokens",
+   "doc": "pat",
+   "url": "https://developer.calendly.com/docs/authentication/how-to-authenticate-with-personal-access-tokens.md",
+   "heading": "Personal Access Tokens",
+   "text": "# Personal Access Tokens\nUse a personal access token to authenticate an internal or private application with the Calendly API v2. Do not share your personal access token with public sources. Do not reuse a token across applications."
+  },
+  {
+   "id": "pat#create-a-personal-access-token",
+   "doc": "pat",
+   "url": "https://developer.calendly.com/docs/authentication/how-to-authenticate-with-personal-access-tokens.md",
+   "heading": "Create a personal access token",
+   "text": "## Create a personal access token\n1. Open the [Personal access tokens](https://calendly.com/app/developer?tab=personal_access_tokens) tab in Developer tools. In Calendly, open the **Profile menu**, select **Developer**, and then select **Personal access tokens**.\n\n   > **Note**\n   >\n   > **Don't see Developer in your Profile menu?** Your account is still being moved. Until then, manage personal access tokens from the [Integrations page](https://calendly.com/integrations).\n\n2. Select **Create personal access token**.\n\n3. Enter a name for your token, and then select **Next**.\n\n4. Select the scopes that your application needs. Select at least one scope.\n\n5. Select **Create**.\n\n6. Enter the verification code that Calendly sends to your email.\n\n7. Copy your token and store it securely.\n\n> **Warning**\n>\n> Calendly shows your token only once. To keep your token secure, Calendly does not display or store it after you leave this screen.\n\nYou can have up to 10 personal access tokens. If you are an organization admin, the tokens that you create give access to Calendly data for everyone in your organization.\n\n***Note:** To authenticate a public application that other Calendly users connect to, see [Creating an OAuth app](/docs/authentication/creating-an-oauth-app).*"
+  },
+  {
+   "id": "pat#scopes",
+   "doc": "pat",
+   "url": "https://developer.calendly.com/docs/authentication/how-to-authenticate-with-personal-access-tokens.md",
+   "heading": "Scopes",
+   "text": "## Scopes\nBased on the Calendly data and functionality that your application needs, you select a list of scopes when you create a personal access token. To see the scopes of a token, select the eye icon next to the token.\n\nLearn more about [scopes](/docs/authentication/scopes)."
+  },
+  {
+   "id": "pat#revoke-a-personal-access-token",
+   "doc": "pat",
+   "url": "https://developer.calendly.com/docs/authentication/how-to-authenticate-with-personal-access-tokens.md",
+   "heading": "Revoke a personal access token",
+   "text": "## Revoke a personal access token\n1. Open the [Personal access tokens](https://calendly.com/app/developer?tab=personal_access_tokens) tab in Developer tools.\n2. Select the trash icon next to the token.\n3. Confirm. You cannot undo this action."
+  },
+  {
+   "id": "pat#what-s-next",
+   "doc": "pat",
+   "url": "https://developer.calendly.com/docs/authentication/how-to-authenticate-with-personal-access-tokens.md",
+   "heading": "What's next",
+   "text": "## What's next\nLearn what else you can [accomplish with the Calendly API](/docs/api-guides/api-use-cases).\n\nFor the conditions that cause an access token to be revoked, see the [Frequently Asked Questions](/docs/getting-started/frequently-asked-questions)."
+  },
+  {
+   "id": "scopes#authorization-scopes",
+   "doc": "scopes",
+   "url": "https://developer.calendly.com/docs/authentication/scopes.md",
+   "heading": "Authorization Scopes",
+   "text": "# Authorization Scopes\n"
+  },
+  {
+   "id": "scopes#overview",
+   "doc": "scopes",
+   "url": "https://developer.calendly.com/docs/authentication/scopes.md",
+   "heading": "Overview",
+   "text": "## Overview\nAuthorization scopes define the permissions that an application requests when accessing Calendly APIs on behalf of a user. Scopes control which Calendly resources your integration can read or modify. When a user installs your app, the scopes you request determine what actions your app is permitted to perform.\n\nScopes follow these rules:\n\n**Read vs Write**\n\n* Read scopes allow safe retrieval of data.\n* Write scopes allow creation, modification, or deletion of data.\n\n**Hierarchy**\n\n* A **`:write`** scope implicitly includes the corresponding **`:read`** scope within the same domain.\n\n**Webhooks**\n\n* Webhook subscriptions must be scoped by the event family you want to receive. Your app must be granted the related read scopes to receive webhook event payloads."
+  },
+  {
+   "id": "scopes#scope-catalog",
+   "doc": "scopes",
+   "url": "https://developer.calendly.com/docs/authentication/scopes.md",
+   "heading": "Scope Catalog",
+   "text": "## Scope Catalog\n| **Category**              | **Scope**                      | **Description**                                                                                     | **Provides access to**                                                                                                                                                                                                                                                    |\n| ------------------------- | ------------------------------ | --------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |\n| **Scheduling**            | `availability:read`            | Retrieve user and event-type availability.                                                          | `GET /user_busy_times` `GET /user_availability_schedules` `GET /user_availability_schedules/{uuid}` `GET /user_meeting_limits` `GET /user_holidays` `GET /event_type_availability_schedules`                                                                              |\n|                           | `availability:write`           | Create and update availability schedules for users and event types, and update user meeting limits. | `POST /user_availability_schedules` `PATCH /user_availability_schedules/{uuid}` `PATCH /user_meeting_limits` `PATCH /event_type_availability_schedules` `PATCH /user_holidays/{key}`                                                                                      |\n|                           | `event_types:read`             | Retrieve event type details and available times.                                                    | `GET /event_types` `GET /event_types/{uuid}` `GET /event_type_available_times` `GET /event_type_memberships`                                                                                                                                                              |\n|                           | `event_types:write`            | Create or update event types.                                                                       | `POST /event_types` `PATCH /event_types/{uuid}` `POST /one_off_event_types`                                                                                                                                                                                               |\n|                           | `locations:read`               | Retrieve configured meeting locations.                                                              | `GET /locations`                                                                                                                                                                                                                                                          |\n|                           | `routing_forms:read`           | Retrieve routing forms and submissions.                                                             | `GET /routing_forms` `GET /routing_forms/{uuid}` `GET /routing_form_submissions` `GET /routing_form_submissions/{uuid}`                                                                                                                                                   |\n|                           | `shares:read`                  | Retrieve single-use scheduling links (Shares).                                                      | `GET /shares`                                                                                                                                                                                                                                                             |\n|                           | `shares:write`                 | Create, customize, update, and delete a single-use scheduling link from an existing event type.     | `POST /shares` `PATCH /shares/{uuid}` `DELETE /shares/{uuid}`                                                                                                                                                                                                             |\n|                           | `scheduled_events:read`        | Retrieve scheduled events and event invitee information.                                            | `GET /scheduled_events` `GET /scheduled_events/{uuid}` `GET /scheduled_events/{uuid}/invitees` `GET /scheduled_events/{event_uuid}/invitees/{invitee_uuid}` `GET /invitee_no_shows/{uuid}`                                                                                |\n|                           | `scheduled_events:write`       | Create event invitees, cancel events or mark invitees as no-show.                                   | `POST /invitees` `POST /scheduled_events/{uuid}/cancellation` `POST /invitee_no_shows` `DELETE /invitee_no_shows/{uuid}`                                                                                                                                                  |\n|                           | `scheduling_links:write`       | Create a single-use scheduling link from an existing event type without any customization.          | `POST /scheduling_links`                                                                                                                                                                                                                                                  |\n| **User management**       | `groups:read`                  | Retrieve group details and relationships.                                                           | `GET /groups` `GET /groups/{uuid}` `GET /group_relationships` `GET /group_relationships/{uuid}`                                                                                                                                                                           |\n|                           | `organizations:read`           | Retrieve organization data, memberships, invitations, and teams.                                    | `GET /organizations/{uuid}` `GET /organization_memberships` `GET /organization_memberships/{uuid}` `GET /organizations/{uuid}/invitations` `GET /organizations/{org_uuid}/invitations/{uuid}` `GET /teams` `GET /teams/{team_uuid}`                                       |\n|                           | `organizations:write`          | Invite or remove users from an organization.                                                        | `POST /organizations/{uuid}/invitations` `DELETE /organizations/{org_uuid}/invitations/{uuid}` `DELETE /organization_memberships/{uuid}`                                                                                                                                  |\n|                           | `users:read`                   | Retrieve user information.                                                                          | `GET /users/{uuid}` `GET /users/me`                                                                                                                                                                                                                                       |\n| **Webhooks**              | `webhooks:read`                | Retrieve webhook subscriptions and sample payloads.                                                 | `GET /webhook_subscriptions` `GET /webhook_subscriptions/{webhook_uuid}` `GET /sample_webhook_data`                                                                                                                                                                       |\n|                           | `webhooks:write`               | Create or delete webhook subscriptions.                                                             | `POST /webhook_subscriptions` `DELETE /webhook_subscriptions/{webhook_uuid}`                                                                                                                                                                                              |\n| **Security & Compliance** | `activity_log:read`            | View organization activity.                                                                         | `GET /activity_log_entries`                                                                                                                                                                                                                                               |\n|                           | `data_compliance:write`        | Delete invitee or event data.                                                                       | `POST /data_compliance/deletion/events` `POST /data_compliance/deletion/invitees`                                                                                                                                                                                         |\n|                           | `outgoing_communications:read` | Retrieve a list of outgoing SMS and email communications.                                           | `GET /outgoing_communications`                                                                                                                                                                                                                                            |\n| **Contacts**              | `contacts:read`                | Retrieve Contact details.                                                                           | `GET /contacts` `GET /contacts/{uuid}` `GET /contacts/custom_field_definitions` `GET /contacts/custom_field_definitions/{uuid}` `GET /contact_lists` `GET /contact_lists/{uuid}` `GET /notes` `GET /notes/{uuid}`                                                         |\n|                           | `contacts:write`               | Create, update, and delete Contacts.                                                                | `POST /contacts` `PATCH /contacts/{uuid}` `DELETE /contacts/{uuid}` `POST /contacts/custom_field_definitions` `POST /contact_lists` `PATCH /contact_lists/{uuid}` `POST /contact_lists/{uuid}/memberships` `POST /contact_lists/{uuid}/memberships/removal` `POST /notes` |\n| **Notetaker**             | `meeting_recaps:read`          | Retrieve recap summaries, action items, discussions, and transcripts.                               | `GET /meeting_recaps` `GET /meeting_recaps/{uuid}` `GET /meeting_recaps/{uuid}/transcript`                                                                                                                                                                                |\n|                           | `meeting_recaps:write`         | Update or delete meeting recaps.                                                                    | `PATCH /meeting_recaps/{uuid}` `DELETE /meeting_recaps/{uuid}`                                                                                                                                                                                                            |"
+  },
+  {
+   "id": "scopes#required-scopes-per-endpoint",
+   "doc": "scopes",
+   "url": "https://developer.calendly.com/docs/authentication/scopes.md",
+   "heading": "Required Scopes Per Endpoint",
+   "text": "## Required Scopes Per Endpoint\nEach API endpoint in the reference includes a \"Required scopes\" section that tells you which Auth scopes must be granted for the request to succeed. Example callout:\n\n> **Note**\n>\n> #### Required scopes: `scheduled_events:read`\n\nWhen a request is missing required scopes, the API returns an error indicating insufficient permissions."
+  },
+  {
+   "id": "scopes#choosing-scopes",
+   "doc": "scopes",
+   "url": "https://developer.calendly.com/docs/authentication/scopes.md",
+   "heading": "Choosing Scopes",
+   "text": "## Choosing Scopes\nWhen your app initiates an OAuth flow, it should request the minimum set of scopes needed for your use cases. Overly broad scopes can lead to unnecessary user friction at install time. Review your integration's features and map them to the scopes in the catalog above."
+  },
+  {
+   "id": "scopes#example-syncing-basic-scheduling-data-into-a-third-party-sys",
+   "doc": "scopes",
+   "url": "https://developer.calendly.com/docs/authentication/scopes.md",
+   "heading": "Example: Syncing basic scheduling data into a third party system",
+   "text": "### Example: Syncing basic scheduling data into a third party system\n* **`scheduled_events:read`** — Required to read scheduled meetings, invitees, and their status.\n* **`webhooks:write`** (optional) — Recommended for near real time updates. Not required if the integration relies on polling."
+  },
+  {
+   "id": "scopes#troubleshooting",
+   "doc": "scopes",
+   "url": "https://developer.calendly.com/docs/authentication/scopes.md",
+   "heading": "Troubleshooting",
+   "text": "## Troubleshooting\n"
+  },
+  {
+   "id": "scopes#missing-scope-error",
+   "doc": "scopes",
+   "url": "https://developer.calendly.com/docs/authentication/scopes.md",
+   "heading": "Missing scope error",
+   "text": "### Missing scope error\nIf you receive a 403 error indicating missing scopes:\n\n* Verify that the scopes requested during installation include all required by the endpoint you are calling.\n* Confirm that the user granted all requested scopes (users can decline scopes during install).\n* For existing installs, you may need to reauthorize the app to request additional scopes."
+  },
+  {
+   "id": "scopes#webhooks-not-delivering-events",
+   "doc": "scopes",
+   "url": "https://developer.calendly.com/docs/authentication/scopes.md",
+   "heading": "Webhooks not delivering events",
+   "text": "### Webhooks not delivering events\n* Check that `webhooks:write` is granted.\n* Confirm that your subscription includes the event family you want to receive.\n* Ensure that the related domain read scopes are also granted."
+  },
+  {
+   "id": "scopes#backward-compatibility",
+   "doc": "scopes",
+   "url": "https://developer.calendly.com/docs/authentication/scopes.md",
+   "heading": "Backward Compatibility",
+   "text": "## Backward Compatibility\n* Legacy OAuth apps and Personal Access Tokens issued before the introduction of scoped permissions retain full access to available endpoints by default.\n* For newly created OAuth apps and new Personal Access Tokens, no API access is granted until scopes are explicitly requested and approved.\n* When a legacy token is refreshed, it is automatically migrated to the scoped token format. This migration happens transparently and does not require the user to reauthorize the application."
+  },
+  {
+   "id": "scopes#sample-authorization-url",
+   "doc": "scopes",
+   "url": "https://developer.calendly.com/docs/authentication/scopes.md",
+   "heading": "Sample Authorization URL",
+   "text": "## Sample Authorization URL\nReplace `CLIENT_ID` and `REDIRECT_URI` with your values:\n\n```http\nhttps://auth.calendly.com/oauth/authorize\n?client_id=CLIENT_ID\n&redirect_uri=REDIRECT_URI\n&response_type=code\n&scope=scheduled_events:read webhooks:write\n```\n\nList scopes separated by spaces. Only include the scopes your app needs."
+  },
+  {
+   "id": "org_reporting#track-and-report-on-all-scheduled-events-across-your-organiz",
+   "doc": "org_reporting",
+   "url": "https://developer.calendly.com/docs/api-guides/track-and-report-on-all-scheduled-events-across-your-organization.md",
+   "heading": "Track and report on all scheduled events across your organization",
+   "text": "# Track and report on all scheduled events across your organization\n"
+  },
+  {
+   "id": "org_reporting#avoid-pivots-in-your-business-plan-when-you-analyze-and-repo",
+   "doc": "org_reporting",
+   "url": "https://developer.calendly.com/docs/api-guides/track-and-report-on-all-scheduled-events-across-your-organization.md",
+   "heading": "Avoid pivots in your business plan when you analyze and report on your teams' scheduled events",
+   "text": "## Avoid pivots in your business plan when you analyze and report on your teams' scheduled events\nCalendly owners and admins can report on scheduled events of teams across their organization when they generate and use a personal access token to authenticate requests they make to Calendly's API. There are two ways to report on scheduled events:\n\n1. Make POST requests to the Calendly API to receive basic event and invitee data in real time via a webhook subscription. This method is suggested because after the webhook subscription is created, there is no further input required.\n\n2. Make periodic GET requests to the Calendly API from your system to retrieve current event information to update your system with data from scheduled events.\n\nThe information received via either method will include UTM parameters, which help track the source of the booking. To learn more about using UTM parameters, see guide [how to track conversions](https://help.calendly.com/hc/en-us/articles/1500005575121) in our Help Center."
+  },
+  {
+   "id": "org_reporting#what-s-next",
+   "doc": "org_reporting",
+   "url": "https://developer.calendly.com/docs/api-guides/track-and-report-on-all-scheduled-events-across-your-organization.md",
+   "heading": "What's next",
+   "text": "## What's next\n* [How to receive and verify webhooks](/docs/webhooks/overview)\n* [How to update your system with data from scheduled events](/docs/api-guides/update-your-system-with-data-from-scheduled-events-admins-only)"
+  }
+ ]
+}

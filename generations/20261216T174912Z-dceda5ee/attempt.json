@@ -1,0 +1,39 @@
+{
+ "status": "output_received",
+ "error": null,
+ "provenance": {
+  "attempt_id": "20261216T174912Z-dceda5ee",
+  "mode": "live",
+  "kind": "generate",
+  "label": "Live Nemotron",
+  "provider": "openrouter-chat-completions",
+  "provider_id": "openrouter",
+  "provider_label": "Nemotron",
+  "model_requested": "nvidia/nemotron-3.5-super-vl:free",
+  "model_returned": "nvidia/nemotron-3.5-super-vl:free",
+  "response_id": "gen-1797443352-zwuzb2q3qDRSbjKicBDr",
+  "finish_reason": "stop",
+  "usage": {
+   "promptTokenCount": 19026,
+   "candidatesTokenCount": 1362,
+   "thoughtsTokenCount": 9602,
+   "totalTokenCount": 29990,
+   "cost": 0
+  },
+  "created_at": "2026-12-16T17:49:12+00:00",
+  "elapsed_s": 140.38,
+  "vendor": "calendly",
+  "datasets": [
+   "users",
+   "scheduled_events"
+  ],
+  "prompt_version": "p4",
+  "evidence_chunks": 123,
+  "pack_hash": "40643d9a480295f8e4bda08f337ce2c1734aecc1eb118667275915dc14f3b05f",
+  "input_fingerprint": "72b1aa90d84d0c5843e8f27c1881affdd48826b4801f9798950880c97920e82b",
+  "artifact": "generations/20261216T174912Z-dceda5ee",
+  "tier": "Free model on OpenRouter (id ends in :free); the app refuses non-free models unless explicitly allowed",
+  "output_sha256": "aff7e74673380c9cd3f874de38c77d86652bd1e934c6c96273e24d5a094a9cbc",
+  "raw_response_sha256": "765909b0c7cd97046487207b9b52fa400d5652cad2d098881609041978a207dd"
+ }
+}

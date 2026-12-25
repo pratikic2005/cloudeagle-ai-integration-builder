@@ -1,0 +1,34 @@
+{
+ "status": "failed",
+ "error": {
+  "code": "provider_unavailable",
+  "message": "Gemini returned HTTP 503 UNAVAILABLE: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+  "action": "Google reports this model is overloaded right now (HTTP 503). That is temporary and is not caused by your key or this app. Nothing was retried automatically: wait a few minutes, then click again. The failed attempt is saved.",
+  "http_status": 503
+ },
+ "provenance": {
+  "attempt_id": "20261216T171918Z-42db3de2",
+  "mode": "live",
+  "kind": "repair",
+  "label": "Live Gemini, fix 1",
+  "provider": "google-gemini-developer-api",
+  "model_requested": "gemini-3.1-flash-lite",
+  "model_returned": null,
+  "response_id": null,
+  "finish_reason": null,
+  "usage": null,
+  "created_at": "2026-12-16T17:19:18+00:00",
+  "elapsed_s": 35.07,
+  "vendor": "calendly",
+  "datasets": [
+   "users",
+   "scheduled_events"
+  ],
+  "prompt_version": "p4",
+  "evidence_chunks": 123,
+  "pack_hash": "40643d9a480295f8e4bda08f337ce2c1734aecc1eb118667275915dc14f3b05f",
+  "input_fingerprint": "514eae190af244f28fb9cdc32477d1938ea132aa0aba3f1a63db4f661d0fa987",
+  "artifact": "generations/20261216T171918Z-42db3de2",
+  "tier": "Free Tier confirmed by operator for this key (not verifiable by the app)"
+ }
+}

@@ -1,0 +1,39 @@
+{
+ "status": "output_received",
+ "error": null,
+ "provenance": {
+  "attempt_id": "20261216T204110Z-4534c90d",
+  "mode": "live",
+  "kind": "generate",
+  "label": "Live Nemotron",
+  "provider": "openrouter-chat-completions",
+  "provider_id": "openrouter",
+  "provider_label": "Nemotron",
+  "model_requested": "nvidia/nemotron-3.5-super-vl:free",
+  "model_returned": "nvidia/nemotron-3.5-super-vl:free",
+  "response_id": "gen-1797453671-oGDB57EsAEdY18eU0Hwk",
+  "finish_reason": "stop",
+  "usage": {
+   "promptTokenCount": 19638,
+   "candidatesTokenCount": 1298,
+   "thoughtsTokenCount": 15287,
+   "totalTokenCount": 36223,
+   "cost": 0
+  },
+  "created_at": "2026-12-16T20:41:10+00:00",
+  "elapsed_s": 160.69,
+  "vendor": "slack",
+  "datasets": [
+   "users",
+   "channels"
+  ],
+  "prompt_version": "p4",
+  "evidence_chunks": 62,
+  "pack_hash": "501e4b79fcf32117f6e4ebcc0d0d0bd4a279aea97bf16d08b611d4139d0ab729",
+  "input_fingerprint": "58e3d2af7958641234fb5f00251b168641d6917c9183a877a36bc77ef8710453",
+  "artifact": "generations/20261216T204110Z-4534c90d",
+  "tier": "Free model on OpenRouter (id ends in :free); the app refuses non-free models unless explicitly allowed",
+  "output_sha256": "c31608e7bc8bcb13f8fef9be23d05990f60cbf40c82298096103aece22a78cc6",
+  "raw_response_sha256": "286ed4d4d16222b6020481ddc0e9b18272d41848dd8b0c8b3f788ffe1279a6a3"
+ }
+}

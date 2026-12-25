@@ -1,0 +1,145 @@
+{
+ "provider": "openrouter-chat-completions",
+ "model": "nvidia/nemotron-3.5-super-vl:free",
+ "run_at": "20261216T175143Z",
+ "results": [
+  {
+   "case": "E1_both_datasets",
+   "datasets": [
+    "users",
+    "scheduled_events"
+   ],
+   "excluded_evidence": [],
+   "status": "graded_offline_from_saved_output",
+   "provenance": {
+    "attempt_id": "20261216T174912Z-dceda5ee",
+    "mode": "replay",
+    "kind": "generate",
+    "label": "Saved Nemotron replay",
+    "provider": "openrouter-chat-completions",
+    "provider_id": "openrouter",
+    "provider_label": "Nemotron",
+    "model_requested": "nvidia/nemotron-3.5-super-vl:free",
+    "model_returned": "nvidia/nemotron-3.5-super-vl:free",
+    "response_id": "gen-1797443352-zwuzb2q3qDRSbjKicBDr",
+    "finish_reason": "stop",
+    "usage": {
+     "promptTokenCount": 19026,
+     "candidatesTokenCount": 1362,
+     "thoughtsTokenCount": 9602,
+     "totalTokenCount": 29990,
+     "cost": 0
+    },
+    "created_at": "2026-12-16T17:49:12+00:00",
+    "elapsed_s": 140.38,
+    "vendor": "calendly",
+    "datasets": [
+     "users",
+     "scheduled_events"
+    ],
+    "prompt_version": "p4",
+    "evidence_chunks": 123,
+    "pack_hash": "40643d9a480295f8e4bda08f337ce2c1734aecc1eb118667275915dc14f3b05f",
+    "input_fingerprint": "72b1aa90d84d0c5843e8f27c1881affdd48826b4801f9798950880c97920e82b",
+    "artifact": "generations/20261216T174912Z-dceda5ee",
+    "tier": "Free model on OpenRouter (id ends in :free); the app refuses non-free models unless explicitly allowed",
+    "output_sha256": "aff7e74673380c9cd3f874de38c77d86652bd1e934c6c96273e24d5a094a9cbc",
+    "raw_response_sha256": "765909b0c7cd97046487207b9b52fa400d5652cad2d098881609041978a207dd",
+    "replayed_at": "2026-12-16T17:51:43+00:00"
+   },
+   "validation": {
+    "status": "valid",
+    "error_count": 0,
+    "warning_count": 0,
+    "findings": []
+   },
+   "passed": true,
+   "grades": [
+    {
+     "criterion": "validation_status",
+     "passed": true,
+     "detail": "valid (0 errors)"
+    },
+    {
+     "criterion": "endpoint:users",
+     "passed": true,
+     "detail": "got /organization_memberships"
+    },
+    {
+     "criterion": "endpoint:scheduled_events",
+     "passed": true,
+     "detail": "got /scheduled_events"
+    },
+    {
+     "criterion": "context_endpoint",
+     "passed": true,
+     "detail": ""
+    },
+    {
+     "criterion": "events_window_and_org",
+     "passed": true,
+     "detail": "query values ['{organization_uri}', '{window_start}', '{window_end}']"
+    },
+    {
+     "criterion": "required_outputs_mapped",
+     "passed": true,
+     "detail": ""
+    },
+    {
+     "criterion": "no_blocking_unresolved",
+     "passed": true,
+     "detail": ""
+    },
+    {
+     "criterion": "mock_success_run",
+     "passed": true,
+     "detail": "5 requests, passed=True"
+    }
+   ],
+   "test": {
+    "run_id": "20261216T175143Z-88cb40",
+    "passed": true,
+    "request_count": 5,
+    "dataset_results": {
+     "users": {
+      "dataset": "users",
+      "status": "ok",
+      "record_count": 5,
+      "pages": 2,
+      "invalid_records": [],
+      "error": null
+     },
+     "scheduled_events": {
+      "dataset": "scheduled_events",
+      "status": "ok",
+      "record_count": 7,
+      "pages": 2,
+      "invalid_records": [],
+      "error": null
+     }
+    }
+   }
+  },
+  {
+   "case": "E2_users_only",
+   "datasets": [
+    "users"
+   ],
+   "excluded_evidence": [],
+   "status": "pending",
+   "passed": null
+  },
+  {
+   "case": "E3_missing_user_fields_evidence",
+   "datasets": [
+    "users",
+    "scheduled_events"
+   ],
+   "excluded_evidence": [
+    "memberships#organizationmembershipuser"
+   ],
+   "status": "pending",
+   "passed": null
+  }
+ ]
+}

@@ -1,0 +1,98 @@
+{
+ "success": {
+  "label": "Normal responses",
+  "description": "All endpoints respond normally.",
+  "inject": []
+ },
+ "rate_limit_once": {
+  "label": "Simulated rate limit (recovers)",
+  "description": "Page 2 of scheduled events returns 429 once with X-RateLimit-Reset: 2.",
+  "inject": [
+   {
+    "route": "GET /scheduled_events",
+    "calls": [
+     2
+    ],
+    "status": 429,
+    "headers": {
+     "X-RateLimit-Limit": "500",
+     "X-RateLimit-Remaining": "0",
+     "X-RateLimit-Reset": "2"
+    },
+    "body": {
+     "title": "Too Many Requests",
+     "message": "Rate limit exceeded"
+    }
+   }
+  ]
+ },
+ "rate_limit_persistent": {
+  "label": "Simulated rate limit (persistent)",
+  "description": "Scheduled events returns 429 from page 2 onward; the retry budget is exhausted and results are partial.",
+  "inject": [
+   {
+    "route": "GET /scheduled_events",
+    "calls": "from:2",
+    "status": 429,
+    "headers": {
+     "X-RateLimit-Limit": "500",
+     "X-RateLimit-Remaining": "0",
+     "X-RateLimit-Reset": "60"
+    },
+    "body": {
+     "title": "Too Many Requests",
+     "message": "Rate limit exceeded"
+    }
+   }
+  ]
+ },
+ "missing_field": {
+  "label": "Record missing a required field",
+  "description": "One membership record arrives without user.email.",
+  "inject": [],
+  "mutate": [
+   {
+    "route": "GET /organization_memberships",
+    "index": 3,
+    "delete": "user.email"
+   }
+  ]
+ },
+ "timeout": {
+  "label": "Vendor timeout (persistent)",
+  "description": "Scheduled events times out from page 2 onward; page 1 is kept as a partial result.",
+  "inject": [
+   {
+    "route": "GET /scheduled_events",
+    "calls": "from:2",
+    "raise": "timeout"
+   }
+  ]
+ },
+ "bad_json_shape": {
+  "label": "Unexpected response shape",
+  "description": "Page 2 of scheduled events is valid JSON but a list instead of an object.",
+  "inject": [
+   {
+    "route": "GET /scheduled_events",
+    "calls": [
+     2
+    ],
+    "status": 200,
+    "raw_body": "[\"unexpected\"]"
+   }
+  ]
+ },
+ "duplicate_row": {
+  "label": "Duplicate row (same count)",
+  "description": "One event is returned twice and another is lost, so the count still matches.",
+  "inject": [],
+  "mutate": [
+   {
+    "route": "GET /scheduled_events",
+    "index": 6,
+    "replace_with": 2
+   }
+  ]
+ }
+}

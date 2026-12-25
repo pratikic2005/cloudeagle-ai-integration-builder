@@ -1,0 +1,101 @@
+{
+  "vendor": "calendly",
+  "display_name": "Calendly",
+  "supplied_source": "https://developer.calendly.com/api-docs/4b402d5ab3edd-calendly-developer",
+  "allowed_doc_hosts": ["developer.calendly.com"],
+  "api_base_url": "https://api.calendly.com",
+  "secret_ref": "CALENDLY_TOKEN",
+  "pages": [
+    {"key": "me", "title": "Get current user", "url": "https://developer.calendly.com/api-docs/calendly-api/users/get-current-user.md"},
+    {"key": "memberships", "title": "List organization memberships", "url": "https://developer.calendly.com/api-docs/calendly-api/organizations/list-organization-memberships.md"},
+    {"key": "events", "title": "List scheduled events", "url": "https://developer.calendly.com/api-docs/calendly-api/scheduled-events/list-scheduled-events.md"},
+    {"key": "activity_log", "url": "https://developer.calendly.com/api-docs/calendly-api/activity-log/list-activity-log-entries.md"},
+    {"key": "rate_limits", "url": "https://developer.calendly.com/api-docs/overview/rate-limits.md"},
+    {"key": "pat", "url": "https://developer.calendly.com/docs/authentication/how-to-authenticate-with-personal-access-tokens.md"},
+    {"key": "scopes", "url": "https://developer.calendly.com/docs/authentication/scopes.md"},
+    {"key": "org_reporting", "url": "https://developer.calendly.com/docs/api-guides/track-and-report-on-all-scheduled-events-across-your-organization.md"}
+  ],
+  "approved_read_endpoints": [
+    "GET /users/me",
+    "GET /organization_memberships",
+    "GET /scheduled_events"
+  ],
+  "endpoint_scopes": {
+    "GET /users/me": "users:read",
+    "GET /organization_memberships": "organizations:read",
+    "GET /scheduled_events": "scheduled_events:read"
+  },
+  "pagination": {
+    "token_param": "page_token",
+    "next_token_field": "pagination.next_page_token",
+    "end_values": [null]
+  },
+  "denied_fields": [
+    "meeting_notes_plain", "meeting_notes_html", "event_guests", "location",
+    "calendar_event", "cancellation", "avatar_url"
+  ],
+  "denied_query_params": ["invitee_email", "email"],
+  "context_values": {
+    "organization_uri": "Organization URI of the token owner's current organization"
+  },
+  "datasets": {
+    "users": {
+      "label": "Users",
+      "icon": "users",
+      "admin_description": "People who belong to your organization in the vendor app, with their role.",
+      "meaning": "Every member of the customer's organization (not just the token owner). One record per membership.",
+      "required_outputs": {
+        "user_uri": "Stable unique identifier of the user",
+        "name": "Display name of the user",
+        "email": "Email address of the user",
+        "role": "The user's role in the organization"
+      },
+      "optional_outputs": {
+        "membership_created_at": "When the user joined the organization",
+        "timezone": "User's time zone"
+      },
+      "require_tokens": {"{organization_uri}": "Users must be listed for the whole organization."}
+    },
+    "scheduled_events": {
+      "label": "Usage: scheduled events",
+      "icon": "calendar",
+      "admin_description": "Scheduling activity: meetings scheduled with members of your organization, within a time window. This is the usage signal the vendor documents; it is not login or seat-activity data.",
+      "meaning": "Organization-wide scheduled meetings whose start time falls inside the requested UTC window [window_start, window_end). Must cover all members, not only the token owner.",
+      "required_outputs": {
+        "event_uri": "Stable unique identifier of the event",
+        "name": "Event name",
+        "status": "Whether the event is active or canceled",
+        "start_time": "Event start time (UTC)",
+        "end_time": "Event end time (UTC)",
+        "host_user_uris": "Identifiers of the organization users hosting the event (list)"
+      },
+      "optional_outputs": {
+        "event_type": "Event type identifier",
+        "invitees_active": "Number of active invitees",
+        "created_at": "When the event was booked"
+      },
+      "windowed": true,
+      "require_tokens": {"{organization_uri}": "Usage must be organization-wide; without the organization filter the vendor may return only the token owner's events."}
+    }
+  },
+  "credential_presets": {
+    "full": {"label": "Admin token with users:read, organizations:read, scheduled_events:read",
+             "scopes": ["users:read", "organizations:read", "scheduled_events:read"]},
+    "missing_events_scope": {"label": "Token missing scheduled_events:read (simulated misconfiguration)",
+                             "scopes": ["users:read", "organizations:read"]}
+  },
+  "ui": {
+    "tagline": "Users and usage",
+    "scope_note": "Whole organization, so the token needs an organization admin or owner.",
+    "context_check": "Organization context resolved",
+    "token_help": "Ask a Calendly organization admin/owner to create a personal access token with scopes {scopes} (Profile → Developer → Personal access tokens), store it in the {secret_ref} secret, then retest.",
+    "lab_docs": ["me", "memberships", "events"],
+    "lab_presets": [
+      {"ids": ["memberships#organizationmembershipuser"], "title": "Hide the user field definitions",
+       "text": "The model can no longer prove where a user's name and email come from. The connector should be blocked."},
+      {"ids": ["events#event"], "title": "Hide the event field definitions",
+       "text": "Event fields lose their evidence. The connector should be blocked."}
+    ]
+  },
+  "notes": "Calendly policy and product definitions. Generic components read this file; adding a vendor means adding a profile, a documentation snapshot and a test fixture (see docs/ADDING_A_VENDOR.md)."
+}

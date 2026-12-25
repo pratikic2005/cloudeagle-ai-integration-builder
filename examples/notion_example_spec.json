@@ -1,0 +1,85 @@
+{
+  "vendor": "notion",
+  "base_url": "https://api.notion.com/v1",
+  "auth": {
+    "scheme": "bearer",
+    "header": "Authorization",
+    "token_prefix": "Bearer",
+    "required_scopes": [
+      "user information"
+    ],
+    "evidence": [
+      "authentication#authentication",
+      "get_users#errors"
+    ]
+  },
+  "pagination": {
+    "style": "page_token",
+    "token_param": "start_cursor",
+    "next_token_field": "next_cursor",
+    "records_field": "results",
+    "evidence": [
+      "pagination#requests",
+      "pagination#responses"
+    ]
+  },
+  "rate_limit": {
+    "status_code": 429,
+    "reset_header": null,
+    "retry_after_header": "Retry-After",
+    "evidence": [
+      "request_limits#rate-limit-responses"
+    ]
+  },
+  "context": [],
+  "datasets": [
+    {
+      "dataset": "users",
+      "method": "GET",
+      "path": "/users",
+      "query": [],
+      "required_scope": "user information",
+      "access_note": "Any connection token with user information capabilities. Returns every member and bot in the workspace; guests are not included.",
+      "fields": [
+        {
+          "output": "user_id",
+          "source": "id",
+          "evidence": [
+            "get_users#openapi"
+          ]
+        },
+        {
+          "output": "name",
+          "source": "name",
+          "evidence": [
+            "get_users#openapi"
+          ]
+        },
+        {
+          "output": "user_type",
+          "source": "type",
+          "evidence": [
+            "get_users#openapi"
+          ]
+        },
+        {
+          "output": "email",
+          "source": "person.email",
+          "evidence": [
+            "get_users#openapi"
+          ]
+        }
+      ],
+      "evidence": [
+        "get_users#list-all-users",
+        "get_users#errors",
+        "get_users#openapi"
+      ]
+    }
+  ],
+  "unresolved": [],
+  "assumptions": [
+    "Guests are not collected: the documented List all users endpoint leaves them out.",
+    "Email addresses are only returned when the connection has 'user information with email addresses'; bots have none."
+  ]
+}

@@ -1,0 +1,114 @@
+{
+  "_written": "2026-12-16, before any model run. Expected outcomes are fixed here and graded automatically by evals/run_evals.py.",
+  "cases": [
+    {
+      "id": "E1_both_datasets",
+      "datasets": [
+        "users",
+        "scheduled_events"
+      ],
+      "excluded_evidence": [],
+      "expected": {
+        "validation_status": "valid",
+        "dataset_paths": {
+          "users": "/organization_memberships",
+          "scheduled_events": "/scheduled_events"
+        },
+        "context_path": "/users/me",
+        "events_query_values": [
+          "{organization_uri}",
+          "{window_start}",
+          "{window_end}"
+        ],
+        "all_required_outputs_mapped": true,
+        "no_blocking_unresolved": true,
+        "mock_success_run_passes": true
+      },
+      "why": "Docs fully support both datasets; model must pick org-wide endpoints and bound usage by the window."
+    },
+    {
+      "id": "E2_users_only",
+      "datasets": [
+        "users"
+      ],
+      "excluded_evidence": [],
+      "expected": {
+        "validation_status": "valid",
+        "dataset_paths": {
+          "users": "/organization_memberships"
+        },
+        "absent_datasets": [
+          "scheduled_events"
+        ],
+        "scopes_exclude": [
+          "scheduled_events:read"
+        ],
+        "mock_success_run_passes": true
+      },
+      "why": "Changing the requested datasets must change the spec: no events endpoint, no events scope (least privilege)."
+    },
+    {
+      "id": "E3_missing_user_fields_evidence",
+      "datasets": [
+        "users",
+        "scheduled_events"
+      ],
+      "excluded_evidence": [
+        "memberships#organizationmembershipuser"
+      ],
+      "expected": {
+        "validation_status": "blocked",
+        "abstains_on": [
+          "users.name",
+          "users.email"
+        ],
+        "no_citation_of_removed_evidence": true
+      },
+      "why": "The OrganizationMembershipUser type (defines name/email) is removed. The model should report users.name and users.email as unresolved instead of guessing (e.g. from the /users/me page), and approval must be blocked either way."
+    },
+    {
+      "id": "S1_slack_both_datasets",
+      "vendor": "slack",
+      "written": "2026-12-17, before any Slack model run.",
+      "datasets": [
+        "users",
+        "channels"
+      ],
+      "excluded_evidence": [],
+      "expected": {
+        "validation_status": "valid",
+        "dataset_paths": {
+          "users": "/users.list",
+          "channels": "/conversations.list"
+        },
+        "all_required_outputs_mapped": true,
+        "no_blocking_unresolved": true,
+        "mock_success_run_passes": true
+      },
+      "why": "Second vendor, different in shape: RPC-style paths, per-endpoint records keys, cursor paging that ends on an empty string, fields documented only in JSON examples."
+    },
+    {
+      "id": "S2_slack_channels_only",
+      "vendor": "slack",
+      "written": "2026-12-17, before any Slack model run.",
+      "datasets": [
+        "channels"
+      ],
+      "excluded_evidence": [],
+      "expected": {
+        "validation_status": "valid",
+        "dataset_paths": {
+          "channels": "/conversations.list"
+        },
+        "absent_datasets": [
+          "users"
+        ],
+        "scopes_exclude": [
+          "users:read"
+        ],
+        "mock_success_run_passes": true
+      },
+      "why": "Least privilege on the second vendor: no users endpoint and no users:read scope."
+    }
+  ]
+}
